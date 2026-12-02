@@ -1,0 +1,4 @@
+Metode,Top-3,Avg Win Rate (%),Peran Seimbang (%)
+Baseline 2 (Terpopuler Map),79.0%,50.23%,89.9%
+Pilihan Asli Pemain Pro,100.0% (Ground Truth),50.31%,99.5%
+Sistem Rekomendasi Kami (RF + Aturan),85.4%,50.33%,100.0%

@@ -6,9 +6,9 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-# ==============================================================================
-# KONFIGURASI HALAMAN (TRACKER.GG VALORANT ESPORTS THEME)
-# ==============================================================================
+import rekomendasi as rk   # fungsi bersama dengan notebook 03 (skor gabungan, aturan peran)
+
+
 st.set_page_config(
     page_title="Valorant Tracker | Draft AI Recommender",
     page_icon=None,
@@ -16,7 +16,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed"
 )
 
-# Custom CSS: Authentic Tracker.gg Valorant UI
+# Custom CSS: Tracker.gg Valorant UI
 st.markdown("""
 <style>
     /* Sembunyikan sidebar dan kontrolnya */
@@ -305,10 +305,45 @@ st.markdown("""
         color: #FFFFFF !important;
         background-color: #1A2334 !important;
     }
+
+    /* Lebar penuh lewat CSS (tidak memakai use_container_width, yang berubah antar versi Streamlit) */
+    .stButton > button { width: 100% !important; }
+    div[data-testid="stPopover"] > button { width: 100% !important; }
+    [data-testid="stImage"] img { width: 100%; }
+
+    /* Pengganti ikon agent bila gambar tidak tersedia */
+    .avatar-ph {
+        display: flex; align-items: center; justify-content: center;
+        border-radius: 50%; border: 1.5px solid #2D3748;
+        background: #1A2332; color: #CBD5E1; font-weight: 800; font-size: 14px;
+        margin: 0 auto 4px auto;
+    }
+
+    /* Lineup lengkap yang disarankan */
+    .lineup-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+    .lineup-chip {
+        background: #141A25; border: 1px solid #232C3C; border-radius: 6px;
+        padding: 8px 10px; min-width: 92px; text-align: center;
+    }
+    .lineup-name { font-size: 12px; font-weight: 800; color: #FFFFFF; margin-top: 2px; }
+    .lineup-tag { font-size: 8px; font-weight: 800; letter-spacing: 0.6px; color: #FF4655; margin-top: 3px; }
+    .score-note { font-size: 10px; color: #8B97A8; margin: 2px 0 8px 0; letter-spacing: 0.3px; }
 </style>
 """, unsafe_allow_html=True)
 
 HASIL_DIR = Path("hasil")
+
+# ==============================================================================
+# PENGATURAN REKOMENDASI
+# Nilai di bawah adalah nilai awal. Bila hasil notebook 03 tersedia (config_rekomendasi.json),
+# bobot, batas minimum match, top-k, dan aturan peran dibaca dari sana.
+# ==============================================================================
+TOP_K = 3                  # jumlah rekomendasi yang ditampilkan (proposal: top-3)
+K_SMOOTH = 10              # penghalusan win rate (sama dengan notebook)
+MIN_MATCH = 15             # batas minimum jumlah match agar win rate dipakai
+ALPHA_DEFAULT = 0.20       # bobot win rate optimal hasil validasi 2025
+PERAN_WAJIB = list(rk.PERAN_WAJIB)
+MAKS_PERAN = dict(rk.MAKS_PERAN)
 
 # ==============================================================================
 # LOAD MODEL & ASSETS
@@ -317,18 +352,17 @@ HASIL_DIR = Path("hasil")
 def load_assets():
     with open(HASIL_DIR / "meta_model.json", "r", encoding="utf-8") as f:
         meta = json.load(f)
-    
+
     if (HASIL_DIR / "model_final_2023_2026.joblib").exists():
         model = joblib.load(HASIL_DIR / "model_final_2023_2026.joblib")
     else:
         model = joblib.load(HASIL_DIR / "model_terbaik_2023_2025.joblib")
-        
+
     df_wr = pd.read_csv(HASIL_DIR / "winrate_agent_per_map.csv")
     df_role = pd.read_csv(HASIL_DIR / "peran_agent.csv")
-    
     df_wr_full = df_wr.merge(df_role, left_on="Agent", right_on="agent", how="left").drop(columns=["agent"])
-    df_wr_full["win_rate_halus"] = (df_wr_full["Total Wins By Map"] + 10 * 0.5) / (df_wr_full["dimainkan"] + 10)
-    
+    df_wr_full["win_rate_halus"] = (df_wr_full["Total Wins By Map"] + K_SMOOTH * 0.5) / (df_wr_full["dimainkan"] + K_SMOOTH)
+
     gambar_data = {"agents": {}, "maps": {}}
     if (HASIL_DIR / "gambar_valorant_local.json").exists():
         with open(HASIL_DIR / "gambar_valorant_local.json", "r", encoding="utf-8") as f:
@@ -336,11 +370,21 @@ def load_assets():
     elif (HASIL_DIR / "gambar_valorant.json").exists():
         with open(HASIL_DIR / "gambar_valorant.json", "r", encoding="utf-8") as f:
             gambar_data = json.load(f)
-            
-    return meta, model, df_wr_full, gambar_data
+
+    config = {}
+    if (HASIL_DIR / "config_rekomendasi.json").exists():
+        with open(HASIL_DIR / "config_rekomendasi.json", "r", encoding="utf-8") as f:
+            config = json.load(f)
+
+    matriks = None
+    if (HASIL_DIR / "matriks_final.npz").exists():
+        z = np.load(HASIL_DIR / "matriks_final.npz")
+        matriks = (z["wr_halus"], z["n_main"])
+
+    return meta, model, df_wr_full, gambar_data, config, matriks
 
 try:
-    meta, model, df_wr_full, GAMBAR = load_assets()
+    meta, model, df_wr_full, GAMBAR, CONFIG, MATRIKS = load_assets()
     AGENTS = meta["AGENTS"]
     MAPS = meta["MAPS"]
     FITUR = meta["FITUR"]
@@ -351,6 +395,28 @@ except Exception as e:
     st.error(f"Gagal memuat aset model dari folder 'hasil/': {e}")
     st.stop()
 
+ALPHA_DEFAULT = min(max(float(CONFIG.get("alpha", ALPHA_DEFAULT)), 0.0), 0.6)
+MIN_MATCH = int(CONFIG.get("min_match", MIN_MATCH))
+TOP_K = int(CONFIG.get("top_k", TOP_K))
+PERAN_WAJIB = list(CONFIG.get("peran_wajib", PERAN_WAJIB))
+MAKS_PERAN = dict(CONFIG.get("maks_peran", MAKS_PERAN))
+
+ROLE_IDX = np.array([PERAN.index(ROLE_DICT[a]) for a in AGENTS])
+
+# Matriks win rate halus dan jumlah dimainkan (map x agent), dari notebook 03 bila ada
+if MATRIKS is not None:
+    WR_HALUS, N_MAIN = MATRIKS
+else:
+    WR_HALUS, N_MAIN = np.full((NM, NA), 0.5), np.zeros((NM, NA))
+    for r in df_wr_full.itertuples():
+        if r.Map in MAPS and r.Agent in AGENTS:
+            WR_HALUS[MAPS.index(r.Map), AGENTS.index(r.Agent)] = r.win_rate_halus
+            N_MAIN[MAPS.index(r.Map), AGENTS.index(r.Agent)] = r.dimainkan
+
+# (map, agent) -> (win rate halus, jumlah dimainkan), untuk tampilan
+WR_LOOKUP = {(mp, ag): (float(WR_HALUS[i, j]), int(N_MAIN[i, j]))
+             for i, mp in enumerate(MAPS) for j, ag in enumerate(AGENTS)}
+
 # Warna Peran Resmi Tracker.gg
 ROLE_COLORS = {
     "Duelist": "#FF4655",     # Merah Duelist
@@ -359,6 +425,58 @@ ROLE_COLORS = {
     "Sentinel": "#2EC4B6"     # Hijau Teal Sentinel
 }
 
+# ==============================================================================
+# LOGIKA REKOMENDASI (memakai fungsi yang sama dengan notebook 03)
+# ==============================================================================
+def bangun_x(map_name, picked):
+    """Fitur dasar satu situasi (1 x 46), susunannya sama dengan data latih."""
+    x = np.zeros((1, len(FITUR)), dtype=np.float32)
+    x[0, MAPS.index(map_name)] = 1.0
+    x[0, NM + NA] = len(picked)
+    for ag in picked:
+        x[0, NM + AGENTS.index(ag)] = 1.0
+        x[0, NM + NA + 1 + PERAN.index(ROLE_DICT[ag])] += 1.0
+    return x
+
+def hitung_rekomendasi(map_name, picked, alpha, aturan_peran):
+    """Urutan kandidat agent untuk slot berikutnya.
+
+    Model memberi probabilitas, lalu rk.skor_gabungan menerapkan aturan peran dan menggabungkannya dengan
+    win rate halus di map ini: skor = (1 - alpha) * skor model + alpha * win rate (keduanya diskalakan 0-1).
+    """
+    x = bangun_x(map_name, picked)
+    P = rk.proba_penuh(model, x, NA)
+    skor, Pn, WR = rk.skor_gabungan(P, x, NM, NA, ROLE_IDX, PERAN, WR_HALUS, N_MAIN, alpha, MIN_MATCH, aturan_peran,
+                                    PERAN_WAJIB, MAKS_PERAN)
+    hasil = []
+    for i in np.argsort(-skor[0]):
+        if not np.isfinite(skor[0, i]):
+            continue
+        s = float(skor[0, i])
+        s_tampil = s - 10.0 if s >= 5.0 else s          # bonus prioritas peran tidak ikut ditampilkan
+        hasil.append((int(i), s_tampil, float(Pn[0, i]), float(WR[0, i])))
+
+    counts = {p: 0 for p in PERAN}
+    for ag in picked:
+        counts[ROLE_DICT[ag]] += 1
+    penuh = [p for p, batas in MAKS_PERAN.items() if counts.get(p, 0) >= batas] if aturan_peran else []
+    wajib_kosong = [p for p in PERAN_WAJIB if counts.get(p, 0) == 0] if aturan_peran else []
+    prioritas = bool(wajib_kosong) and (5 - len(picked)) <= len(wajib_kosong)
+    info = {"penuh": penuh, "wajib_kosong": wajib_kosong, "prioritas": prioritas, "counts": counts}
+    return hasil, info
+
+@st.cache_data(show_spinner=False)
+def susun_lineup(map_name, picked, alpha, aturan_peran):
+    """Mengisi slot kosong satu per satu dengan agent teratas, sampai 5 agent."""
+    lineup = list(picked)
+    while len(lineup) < 5:
+        hasil, _ = hitung_rekomendasi(map_name, lineup, alpha, aturan_peran)
+        lineup.append(AGENTS[hasil[0][0]])
+    return lineup
+
+# ==============================================================================
+# FUNGSI BANTU TAMPILAN
+# ==============================================================================
 @st.cache_data
 def get_base64_data_uri(file_path):
     if not file_path:
@@ -370,26 +488,29 @@ def get_base64_data_uri(file_path):
         ext = p.suffix.lstrip(".").lower()
         mime = "image/webp" if ext == "webp" else f"image/{ext}"
         return f"data:{mime};base64,{encoded}"
-    return str(file_path)
+    return str(file_path) if str(file_path).startswith("http") else ""
+
+def _gambar_valid(path):
+    """Kembalikan path/URL hanya bila file benar-benar ada (supaya st.image tidak error)."""
+    if not path:
+        return None
+    if str(path).startswith("http"):
+        return str(path)
+    if Path(path).exists():
+        return str(Path(path))
+    return None
 
 def get_agent_icon(agent_name):
     ag_data = GAMBAR.get("agents", {}).get(agent_name.lower(), {})
-    path = ag_data.get("icon")
-    return get_base64_data_uri(path)
+    return get_base64_data_uri(ag_data.get("icon"))
 
 def get_agent_portrait(agent_name):
     ag_data = GAMBAR.get("agents", {}).get(agent_name.lower(), {})
-    path = ag_data.get("portrait") or ag_data.get("icon")
-    if path and Path(path).exists():
-        return str(Path(path))
-    return path
+    return _gambar_valid(ag_data.get("portrait") or ag_data.get("icon"))
 
 def get_map_splash(map_name):
     m_data = GAMBAR.get("maps", {}).get(map_name, {})
-    path = m_data.get("splash")
-    if path and Path(path).exists():
-        return str(Path(path))
-    return path
+    return _gambar_valid(m_data.get("splash"))
 
 def format_agent_name(name):
     if not name:
@@ -398,9 +519,17 @@ def format_agent_name(name):
         return "KAY/O"
     return name.capitalize()
 
-# Inisialisasi Session State Formasi Tim
+def agent_img_html(agent_name, size, color, square=False):
+    """Ikon agent; bila gambar tidak ada, tampilkan lingkaran dengan huruf pertama."""
+    icon = get_agent_icon(agent_name)
+    if icon:
+        radius = "4px" if square else "50%"
+        return f"<img src='{icon}' width='{size}' class='tracker-slot-avatar' style='border-color:{color}; border-radius:{radius};'>"
+    return f"<div class='avatar-ph' style='width:{size}px; height:{size}px; border-color:{color};'>{format_agent_name(agent_name)[:1]}</div>"
+
+# Inisialisasi Session State Formasi Tim (awal: kosong, hanya map yang wajib dipilih)
 if "picked_multiselect" not in st.session_state:
-    st.session_state["picked_multiselect"] = ["jett", "killjoy"] if {"jett", "killjoy"}.issubset(set(AGENTS)) else []
+    st.session_state["picked_multiselect"] = []
 
 def add_agent_to_roster(ag):
     curr = list(st.session_state.get("picked_multiselect", []))
@@ -415,11 +544,18 @@ def remove_agent_from_roster(ag):
 def reset_roster():
     st.session_state["picked_multiselect"] = []
 
+def pilih_dari_popover(i):
+    """Dipanggil saat agent dipilih lewat popover slot kosong (callback, jadi aman mengubah session state)."""
+    ag = st.session_state.get(f"sel_cand_slot_{i}")
+    if ag:
+        add_agent_to_roster(ag)
+    st.session_state[f"sel_cand_slot_{i}"] = None
+
 # ==============================================================================
 # HEADER TRACKER.GG (100% KHUSUS VALORANT)
 # ==============================================================================
 st.markdown(
-    f"""
+    """
     <div class="tracker-hero">
         <div class="hero-left">
             <svg width="34" height="26" viewBox="0 0 100 80" fill="#FF4655" style="filter: drop-shadow(0 0 6px rgba(255,70,85,0.4));">
@@ -446,73 +582,67 @@ st.markdown(
 # 3. NAVIGASI TAB TRACKER.GG
 # ==============================================================================
 tab_rekomendasi, tab_leaderboard, tab_profil, tab_tentang = st.tabs([
-    "Draft Recommender", 
-    "Map Agent Tier & WR", 
-    "Agent Performance", 
+    "Draft Recommender",
+    "Map Agent Tier & WR",
+    "Agent Performance",
     "Model Insights"
 ])
 
 # ==============================================================================
-# TAB 1: DRAFT RECOMMENDER (TRACKER.GG SPLIT-SCREEN DASHBOARD)
+# TAB 1: DRAFT RECOMMENDER
 # ==============================================================================
 with tab_rekomendasi:
-    # Dua Kolom Seimbang: Kiri (Team Setup 52%) & Kanan (Live Recommendations 48%)
     col_setup, col_recs = st.columns([5.2, 4.8], gap="large")
-    
+
     # --------------------------------------------------------------------------
     # KOLOM KIRI: SETUP TIM & FORMASI
     # --------------------------------------------------------------------------
     with col_setup:
-        # Pilihan Peta dengan Banner Kompak
         col_m_ctrl, col_m_img = st.columns([2.0, 1.2], vertical_alignment="center")
         with col_m_ctrl:
-            st.markdown("<div style='font-size:11px; font-weight:800; letter-spacing:0.8px; color:#8B97A8; text-transform:uppercase; margin-bottom:4px;'>COMPETITIVE MAP POOL</div>", unsafe_allow_html=True)
+            st.markdown("<div style='font-size:11px; font-weight:800; letter-spacing:0.8px; color:#8B97A8; text-transform:uppercase; margin-bottom:4px;'>COMPETITIVE MAP POOL (WAJIB)</div>", unsafe_allow_html=True)
             selected_map = st.selectbox(
-                "Map Selection:", 
-                MAPS, 
+                "Map Selection:",
+                MAPS,
                 index=MAPS.index("Ascent") if "Ascent" in MAPS else 0,
                 label_visibility="collapsed"
             )
         with col_m_img:
             map_img = get_map_splash(selected_map)
             if map_img:
-                st.image(map_img, use_container_width=True)
+                st.image(map_img)
 
-        # Multi-select Input Agen Tim
         st.markdown("<div style='margin-top:6px;'></div>", unsafe_allow_html=True)
-        st.markdown("<div style='font-size:11px; font-weight:800; letter-spacing:0.8px; color:#8B97A8; text-transform:uppercase; margin-bottom:4px;'>CURRENT TEAM ROSTER (MAX 5 PICKS)</div>", unsafe_allow_html=True)
+        st.markdown("<div style='font-size:11px; font-weight:800; letter-spacing:0.8px; color:#8B97A8; text-transform:uppercase; margin-bottom:4px;'>CURRENT TEAM ROSTER (OPSIONAL, MAX 5)</div>", unsafe_allow_html=True)
         current_picked = st.multiselect(
             "Select Picked Agents:",
             options=sorted(AGENTS),
             key="picked_multiselect",
             max_selections=5,
+            format_func=format_agent_name,
             label_visibility="collapsed"
         )
-        
+
         k_picked = len(current_picked)
         slot_sisa = 5 - k_picked
-        
-        # 5 Kotak Slot Formasi Tim ala Tracker.gg
+
         slot_cols = st.columns(5)
         roles_current = {"Duelist": 0, "Initiator": 0, "Controller": 0, "Sentinel": 0}
-        
         for ag in current_picked:
             r = ROLE_DICT.get(ag)
             if r in roles_current:
                 roles_current[r] += 1
-                
+
         for i in range(5):
             with slot_cols[i]:
                 if i < k_picked:
                     ag_name = current_picked[i]
                     ag_role = ROLE_DICT.get(ag_name, "-")
-                    ag_icon = get_agent_icon(ag_name)
                     r_color = ROLE_COLORS.get(ag_role, "#64748B")
-                    
                     st.markdown(
                         f"""
                         <div class='tracker-slot' style='border-top: 3px solid {r_color};'>
-                            <img src='{ag_icon}' width='38' class='tracker-slot-avatar' style='border-color:{r_color};'><br>
+                            {agent_img_html(ag_name, 38, r_color)}
                             <span class='tracker-slot-name'>{format_agent_name(ag_name)}</span><br>
                             <span class='tracker-role-pill' style='background-color:{r_color};'>{ag_role}</span>
                         </div>
@@ -523,8 +653,7 @@ with tab_rekomendasi:
                         "✕ Hapus",
                         key=f"btn_del_slot_{ag_name}_{i}",
                         on_click=remove_agent_from_roster,
-                        args=(ag_name,),
-                        use_container_width=True
+                        args=(ag_name,)
                     )
                 else:
                     st.markdown(
@@ -537,23 +666,21 @@ with tab_rekomendasi:
                         """,
                         unsafe_allow_html=True
                     )
-                    with st.popover("+ Pilih", key=f"pop_vacant_slot_{i}", use_container_width=True):
+                    with st.popover(f"+ Pilih #{i+1}"):
                         st.markdown(f"<div style='font-size:11px; font-weight:800; color:#CBD5E1; text-transform:uppercase; margin-bottom:6px;'>PILIH AGEN SLOT #{i+1}</div>", unsafe_allow_html=True)
                         available_for_slot = [a for a in sorted(AGENTS) if a not in current_picked]
-                        chosen_agent = st.selectbox(
+                        st.selectbox(
                             f"Pilih Agen Slot #{i+1}:",
                             available_for_slot,
                             index=None,
                             placeholder="Cari nama agen...",
                             format_func=lambda a: f"{format_agent_name(a)} ({ROLE_DICT.get(a, '-')})",
                             key=f"sel_cand_slot_{i}",
+                            on_change=pilih_dari_popover,
+                            args=(i,),
                             label_visibility="collapsed"
                         )
-                        if chosen_agent:
-                            add_agent_to_roster(chosen_agent)
-                            st.rerun()
-                    
-        # Segmented Role Composition Status
+
         st.markdown(
             f"""
             <div class='comp-bar'>
@@ -566,122 +693,94 @@ with tab_rekomendasi:
             unsafe_allow_html=True
         )
 
-        st.markdown("<div style='margin-top:14px;'></div>", unsafe_allow_html=True)
-        prioritas_role = st.toggle("Prioritize Missing Roles", value=True)
-        top_k = 5
-            
+        # Aturan peran dan bobot win rate otomatis memakai hasil eksperimen optimal
+        aturan_peran = True
+        alpha = ALPHA_DEFAULT
+
         if k_picked > 0:
-            st.button("RESET ROSTER", on_click=reset_roster, use_container_width=True)
+            st.markdown("<div style='margin-top:14px;'></div>", unsafe_allow_html=True)
+            st.button("RESET ROSTER", on_click=reset_roster)
 
     # --------------------------------------------------------------------------
-    # KOLOM KANAN: LIVE AI RECOMMENDATIONS (TRACKER.GG LEADERBOARD STYLE)
+    # KOLOM KANAN: REKOMENDASI
     # --------------------------------------------------------------------------
     with col_recs:
         st.markdown(
             f"""
             <div class='tracker-card-header'>
-                <span>TOP 5 AI RECOMMENDATIONS</span>
+                <span>TOP {TOP_K} AI RECOMMENDATIONS</span>
                 <span>REMAINING SLOTS: <b style='color:#FF4655;'>{slot_sisa}</b> / 5</span>
             </div>
             """,
             unsafe_allow_html=True
         )
-        
+
         if k_picked >= 5:
             st.markdown(
                 f"""
                 <div class='tracker-callout' style='border-left-color: #10B981;'>
                     <b>TEAM FORMATION COMPLETE (5/5 AGENTS)</b><br>
-                    All 5 roster slots are locked for <b>{selected_map}</b>. Full draft synergy analysis is ready.
+                    All 5 roster slots are locked for <b>{selected_map}</b>.
                 </div>
                 """,
                 unsafe_allow_html=True
             )
             team_summary = []
             for ag in current_picked:
-                wr_row = df_wr_full[(df_wr_full["Map"] == selected_map) & (df_wr_full["Agent"] == ag)]
-                wr_val = (wr_row.iloc[0]["win_rate_halus"] * 100) if not wr_row.empty else 50.0
-                matches_cnt = wr_row.iloc[0]["dimainkan"] if not wr_row.empty else 0
+                wr_val, matches_cnt = WR_LOOKUP.get((selected_map, ag), (0.5, 0))
                 team_summary.append({
                     "Agent": format_agent_name(ag),
                     "Role": ROLE_DICT.get(ag, "-"),
-                    "Map Win Rate (%)": f"{wr_val:.1f}%",
+                    "Map Win Rate (%)": f"{wr_val * 100:.1f}%",
                     "VCT Matches": matches_cnt
                 })
             st.markdown("<div style='font-size:11px; font-weight:800; letter-spacing:0.8px; color:#8B97A8; text-transform:uppercase; margin-top:10px; margin-bottom:6px;'>LOCKED ROSTER STATS ON THIS MAP</div>", unsafe_allow_html=True)
-            st.dataframe(pd.DataFrame(team_summary), hide_index=True, use_container_width=True)
+            st.dataframe(pd.DataFrame(team_summary), hide_index=True)
         else:
-            # Model Predict Probs
-            x = np.zeros((1, len(FITUR)), dtype=np.float32)
-            x[0, MAPS.index(selected_map)] = 1.0
-            x[0, NM + NA] = k_picked
-            for ag in current_picked:
-                x[0, NM + AGENTS.index(ag)] = 1.0
-                r_idx = PERAN.index(ROLE_DICT[ag])
-                x[0, NM + NA + 1 + r_idx] += 1.0
+            hasil, info = hitung_rekomendasi(selected_map, current_picked, alpha, aturan_peran)
 
-            prob = np.zeros(NA)
-            prob[model.classes_] = model.predict_proba(x)[0]
-            for ag in current_picked:
-                prob[AGENTS.index(ag)] = -1.0
-
-            role_kosong = [p for p, c in roles_current.items() if c == 0]
-
-            if prioritas_role and len(role_kosong) > 0 and slot_sisa <= len(role_kosong):
-                kandidat_prioritas = [idx for idx in np.argsort(-prob) if prob[idx] >= 0 and ROLE_DICT.get(AGENTS[idx]) in role_kosong]
-                kandidat_lain = [idx for idx in np.argsort(-prob) if prob[idx] >= 0 and ROLE_DICT.get(AGENTS[idx]) not in role_kosong]
-                urutan = kandidat_prioritas + kandidat_lain
+            if info["prioritas"]:
                 st.markdown(
-                    f"<div class='tracker-callout tracker-callout-red'><b>ROLE BALANCE PRIORITY:</b> Elevating missing roles (<b>{', '.join(role_kosong)}</b>) due to limited remaining team slots.</div>",
+                    f"<div class='tracker-callout tracker-callout-red'><b>ROLE PRIORITY:</b> peran wajib yang masih kosong (<b>{', '.join(info['wajib_kosong'])}</b>) diprioritaskan karena sisa slot terbatas.</div>",
                     unsafe_allow_html=True
                 )
             else:
-                urutan = [idx for idx in np.argsort(-prob) if prob[idx] >= 0]
+                catatan_penuh = f" Peran penuh: <b>{', '.join(info['penuh'])}</b>." if info["penuh"] else ""
                 st.markdown(
-                    "<div class='tracker-callout'><b>PRO MATCH PREDICTION:</b> Probability ranks driven purely by historical VCT championship team compositions.</div>",
+                    f"<div class='tracker-callout'><b>ROLE RULES ACTIVE:</b> batas maksimum peran diterapkan.{catatan_penuh}</div>",
                     unsafe_allow_html=True
                 )
+            st.markdown(
+                f"<div class='score-note'>SKOR = {(1 - alpha) * 100:.0f}% MODEL + {alpha * 100:.0f}% WIN RATE DI MAP INI</div>",
+                unsafe_allow_html=True
+            )
 
-            top_recs = urutan[:top_k]
-            
-            # Baris Rekomendasi Agen ala Tracker.gg
-            for rank_no, idx in enumerate(top_recs, start=1):
+            for rank_no, (idx, skor, p_n, wr_v) in enumerate(hasil[:TOP_K], start=1):
                 ag_name = AGENTS[idx]
                 ag_role = ROLE_DICT.get(ag_name, "-")
-                skor_pct = prob[idx] * 100
                 r_color = ROLE_COLORS.get(ag_role, "#64748B")
-                ag_icon = get_agent_icon(ag_name)
-                
-                wr_row = df_wr_full[(df_wr_full["Map"] == selected_map) & (df_wr_full["Agent"] == ag_name)]
-                if not wr_row.empty:
-                    wr_h = wr_row.iloc[0]["win_rate_halus"] * 100
-                    main_cnt = wr_row.iloc[0]["dimainkan"]
-                else:
-                    wr_h = 50.0
-                    main_cnt = 0
-                
-                wr_class = "wr-positive" if wr_h >= 50.0 else "wr-average"
-                
+                main_cnt = WR_LOOKUP.get((selected_map, ag_name), (0.5, 0))[1]
+                wr_class = "wr-positive" if wr_v >= 0.5 else "wr-average"
+
                 r_col1, r_col2 = st.columns([3.8, 1.2], vertical_alignment="center")
-                
                 with r_col1:
                     st.markdown(
                         f"""
                         <div class='tracker-rec-row'>
                             <div class='rec-agent-meta'>
                                 <span class='rec-rank-badge rec-rank-{rank_no}'>#{rank_no}</span>
-                                <img src='{ag_icon}' width='40' style='border-radius:4px; border-left:3px solid {r_color};'>
+                                {agent_img_html(ag_name, 40, r_color, square=True)}
                                 <div>
                                     <div style='font-size:14px; font-weight:800; color:#FFFFFF;'>{format_agent_name(ag_name)}</div>
                                     <span class='tracker-role-pill' style='background:{r_color}; font-size:8px;'>{ag_role}</span>
                                 </div>
                             </div>
                             <div class='rec-stats-box'>
-                                <div class='rec-prob-val'>{skor_pct:.1f}%</div>
+                                <div class='rec-prob-val'>{skor * 100:.0f}</div>
                                 <div class='rec-prob-bar-bg'>
-                                    <div class='rec-prob-bar-fill' style='width:{min(skor_pct * 1.5, 100.0):.1f}%;'></div>
+                                    <div class='rec-prob-bar-fill' style='width:{min(skor * 100, 100.0):.1f}%;'></div>
                                 </div>
-                                <div class='rec-wr-text {wr_class}'>{wr_h:.1f}% WR &bull; {main_cnt} M</div>
+                                <div class='rec-wr-text {wr_class}'>Model {p_n * 100:.1f}% &bull; {wr_v * 100:.1f}% WR &bull; {main_cnt} M</div>
                             </div>
                         </div>
                         """,
@@ -692,78 +791,97 @@ with tab_rekomendasi:
                         "+ PICK",
                         key=f"btn_pick_{ag_name}",
                         on_click=add_agent_to_roster,
-                        args=(ag_name,),
-                        use_container_width=True
+                        args=(ag_name,)
                     )
 
-            # Collapsible Full Stats Table
-            with st.expander("DETAILED PROBABILITY MATRIX", expanded=False):
+            # Lineup lengkap yang disarankan (slot kosong diisi satu per satu)
+            lineup = susun_lineup(selected_map, tuple(current_picked), alpha, aturan_peran)
+            chips = ""
+            for ag in lineup:
+                r = ROLE_DICT.get(ag, "-")
+                warna = ROLE_COLORS.get(r, "#64748B")
+                baru = ag not in current_picked
+                tepi = "#FF4655" if baru else "#232C3C"
+                tag = "<div class='lineup-tag'>SUGGESTED</div>" if baru else ""
+                chips += (
+                    f"<div class='lineup-chip' style='border-color:{tepi}; border-top:3px solid {warna};'>"
+                    f"{agent_img_html(ag, 30, warna)}"
+                    f"<div class='lineup-name'>{format_agent_name(ag)}</div>"
+                    f"<span class='tracker-role-pill' style='background:{warna};'>{r}</span>{tag}</div>"
+                )
+            st.markdown(
+                "<div class='tracker-card-header' style='margin-top:12px;'><span>SUGGESTED FULL LINEUP</span></div>"
+                f"<div class='lineup-row'>{chips}</div>",
+                unsafe_allow_html=True
+            )
+
+            with st.expander("DETAILED SCORE MATRIX", expanded=False):
                 tabel_data = []
-                for r_i, idx in enumerate(urutan[:12], start=1):
+                for r_i, (idx, skor, p_n, wr_v) in enumerate(hasil[:12], start=1):
                     ag = AGENTS[idx]
-                    wr_r = df_wr_full[(df_wr_full["Map"] == selected_map) & (df_wr_full["Agent"] == ag)]
-                    wr_val = (wr_r.iloc[0]["win_rate_halus"] * 100) if not wr_r.empty else 50.0
                     tabel_data.append({
                         "Rank": f"#{r_i}",
                         "Agent": format_agent_name(ag),
                         "Role": ROLE_DICT.get(ag, "-"),
-                        "AI Score (%)": round(prob[idx] * 100, 2),
-                        "Map Win Rate (%)": round(wr_val, 2)
+                        "Model (%)": round(p_n * 100, 2),
+                        "Map Win Rate (%)": round(wr_v * 100, 2),
+                        "Score": round(skor * 100, 1)
                     })
-                st.dataframe(pd.DataFrame(tabel_data), hide_index=True, use_container_width=True)
+                st.dataframe(pd.DataFrame(tabel_data), hide_index=True)
 
 # ==============================================================================
 # TAB 2: MAP AGENT TIER & WIN RATE
 # ==============================================================================
 with tab_leaderboard:
     st.markdown("<div class='tracker-card-header'><span>MAP PERFORMANCE & AGENT WIN RATES</span></div>", unsafe_allow_html=True)
-    
+
     col_lb_ctrl1, col_lb_ctrl2 = st.columns([1.5, 2])
     with col_lb_ctrl1:
         map_lb = st.selectbox("Select Map Pool:", MAPS, key="lb_map")
     with col_lb_ctrl2:
         min_main_lb = st.slider("Minimum Matches Filter:", min_value=1, max_value=50, value=5)
-    
+
     sub_map = df_wr_full[df_wr_full["Map"] == map_lb].copy()
     sub_map = sub_map[sub_map["dimainkan"] >= min_main_lb].sort_values("win_rate_halus", ascending=False).reset_index(drop=True)
     sub_map["Peringkat"] = range(1, len(sub_map) + 1)
-    
+
     col_chart, col_tbl = st.columns([1.8, 2.2], gap="medium")
     with col_chart:
         st.markdown(f"<div style='font-size:12px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-bottom:6px;'>TOP 10 WIN RATES ON {map_lb.upper()}</div>", unsafe_allow_html=True)
         top10_plot = sub_map.head(10)[["Agent", "win_rate_halus"]].copy()
+        top10_plot["Agent"] = top10_plot["Agent"].apply(format_agent_name)
         top10_plot["WR (%)"] = top10_plot["win_rate_halus"] * 100
         st.bar_chart(data=top10_plot.set_index("Agent")["WR (%)"], height=280)
-        
+
     with col_tbl:
         st.markdown("<div style='font-size:12px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-bottom:6px;'>LEADERBOARD TABLE</div>", unsafe_allow_html=True)
         table_lb = sub_map[["Peringkat", "Agent", "peran", "dimainkan", "win_rate_halus"]].copy()
-        table_lb.columns = ["Rank", "Agent", "Role", "Matches", "Bayes WR (%)"]
+        table_lb.columns = ["Rank", "Agent", "Role", "Matches", "Win Rate Halus (%)"]
         table_lb["Agent"] = table_lb["Agent"].apply(format_agent_name)
-        table_lb["Bayes WR (%)"] = (table_lb["Bayes WR (%)"] * 100).round(2)
-        st.dataframe(table_lb, hide_index=True, use_container_width=True, height=280)
+        table_lb["Win Rate Halus (%)"] = (table_lb["Win Rate Halus (%)"] * 100).round(2)
+        st.dataframe(table_lb, hide_index=True, height=280)
 
 # ==============================================================================
 # TAB 3: AGENT PERFORMANCE PROFILE
 # ==============================================================================
 with tab_profil:
     st.markdown("<div class='tracker-card-header'><span>INDIVIDUAL AGENT METRICS</span></div>", unsafe_allow_html=True)
-    
+
     selected_agent = st.selectbox(
-        "Select Agent:", 
-        sorted(AGENTS), 
+        "Select Agent:",
+        sorted(AGENTS),
         index=sorted(AGENTS).index("jett") if "jett" in AGENTS else 0,
         format_func=format_agent_name,
         label_visibility="collapsed"
     )
-    
+
     col_ag_pic, col_ag_info = st.columns([1, 3], gap="medium")
-    
+
     with col_ag_pic:
         ag_portrait = get_agent_portrait(selected_agent)
         if ag_portrait:
-            st.image(ag_portrait, use_container_width=True)
-            
+            st.image(ag_portrait)
+
     with col_ag_info:
         sub_agent = df_wr_full[df_wr_full["Agent"] == selected_agent].sort_values("win_rate_halus", ascending=False).reset_index(drop=True)
         total_played = sub_agent["dimainkan"].sum()
@@ -771,7 +889,7 @@ with tab_profil:
         overall_wr = (total_won / total_played * 100) if total_played > 0 else 0.0
         ag_role = ROLE_DICT.get(selected_agent, "-")
         r_badge_col = ROLE_COLORS.get(ag_role, "#64748B")
-        
+
         st.markdown(
             f"""
             <div style='display:flex; align-items:center; gap:12px; margin-bottom:10px;'>
@@ -781,12 +899,12 @@ with tab_profil:
             """,
             unsafe_allow_html=True
         )
-        
+
         m_c1, m_c2, m_c3 = st.columns(3)
         m_c1.metric("Total Matches (VCT)", f"{total_played:,}")
         m_c2.metric("Total Wins", f"{total_won:,}")
         m_c3.metric("Global Win Rate", f"{overall_wr:.2f}%")
-        
+
         st.markdown("<div style='font-size:11px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-top:10px; margin-bottom:4px;'>MAP WIN RATE BREAKDOWN</div>", unsafe_allow_html=True)
         sub_agent_chart = sub_agent[["Map", "win_rate_halus"]].copy()
         sub_agent_chart["Win Rate (%)"] = sub_agent_chart["win_rate_halus"] * 100
@@ -795,53 +913,78 @@ with tab_profil:
 # ==============================================================================
 # TAB 4: MODEL INSIGHTS & BATASAN MODEL
 # ==============================================================================
+NAMA_MODEL = {"LR": "Logistic Regression", "RF": "Random Forest", "MLP": "MLP"}
+
+def baca_tabel(nama, **kw):
+    p = HASIL_DIR / nama
+    return pd.read_csv(p, **kw) if p.exists() else None
+
 with tab_tentang:
-    st.markdown("<div class='tracker-card-header'><span>MACHINE LEARNING ARCHITECTURE, DATASET & LIMITATIONS</span></div>", unsafe_allow_html=True)
-    
+    st.markdown("<div class='tracker-card-header'><span>MODEL, DATASET & LIMITATIONS</span></div>", unsafe_allow_html=True)
+
     col_t1, col_t2 = st.columns([1, 1], gap="large")
-    
+
     with col_t1:
+        nama_model = NAMA_MODEL.get(CONFIG.get("model", ""), CONFIG.get("model", "model terbaik"))
+        fs = CONFIG.get("seleksi_fitur", {})
         st.markdown(
-            r"""
-            #### Arsitektur Model & Metodologi
-            Sistem ini memprediksi pemilihan agen berikutnya pada fase *draft pick* berbasis analisis pola sinergi tim dan preferensi peta dari turnamen resmi **VCT 2023–2026**.
-            
-            * **Model Terbaik:** Random Forest Classifier (Multi-Label Probabilistic)
-            * **Top-3 Accuracy:** **85.0%** (Mengungguli baseline acak 26.6% dan baseline map 79.0%)
-            * **Top-1 Accuracy:** **65.3%**
-            * **Macro-F1 Score:** **0.261**
-            * **Dimensi Fitur (46 Kolom):**
-              - 12 Fitur Peta (*One-Hot Encoding*)
-              - 29 Fitur Agen Terpilih (*Binary Multi-Hot*)
-              - 1 Fitur Jumlah Agen Terpilih (*Draft Progress*)
-              - 4 Fitur Hitungan Peran Tim (*Duelist, Initiator, Controller, Sentinel*)
+            f"""#### Model dan Metodologi
+Sistem merekomendasikan agent berikutnya pada fase pemilihan agent, berdasarkan pola komposisi tim pada turnamen **VCT 2023–2026**.
 
-            #### Dataset & Ekspansi Data
-            * **Komposisi Valid:** 8.192 tim kompetitif turnamen VCT (5 agen unik per tim).
-            * **Ekspansi Situasi Draft:** Tiap komposisi diekspansi menjadi 31 kombinasi situasi ($k = 0 \dots 4$ agen diketahui), menghasilkan lebih dari **500.000 sampel latih**.
-            
-            #### Bayesian Laplace Smoothing
-            Win rate peta dihaluskan untuk mencegah distorsi pada sampel sedikit:
-            $$\text{Win Rate Halus} = \frac{\text{Total Wins} + 10 \times 0.5}{\text{Total Matches} + 10}$$
-            """
+- **Jenis model:** klasifikasi multi-kelas (*Two-Stage Architecture*). Satu situasi punya beberapa jawaban yang sama-sama benar, yaitu agent-agent sisa di komposisi aslinya.
+- **Model terpilih:** {nama_model}, dengan hyperparameter disetel lewat validasi berurutan (latih 2023 diuji 2024, lalu latih 2023–2024 diuji 2025) dan unggul pada evaluasi *out-of-time* 2026. Seleksi fitur: {fs.get('metode', '-')}, k = {fs.get('k', '-')}.
+- **Evaluasi:** model dilatih dengan data 2023–2025 dan diuji pada 2026. Model yang dipakai aplikasi ini dilatih ulang dengan data 2023–2026, jadi tabel di bawah adalah perkiraan dari model yang dievaluasi, bukan model yang persis sama.
+- **Top-1 dan top-3:** benar bila tebakan teratas (atau salah satu dari tiga teratas) ada di sisa komposisi asli.
+- **Fitur model (46 fitur):** one-hot map (12), multi-hot agent yang sudah dipilih (29), jumlah agent yang sudah dipilih (1), dan hitungan peran (4). Statistik *win rate* dipisahkan ke tahap *re-ranking* pasca-model."""
         )
-        
-    with col_t2:
+        t3 = baca_tabel("hasil_top3.csv", index_col=0)
+        t1 = baca_tabel("hasil_top1.csv", index_col=0)
+        if t3 is not None:
+            st.markdown("<div style='font-size:11px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-top:8px;'>TOP-3 (UJI 2026), PER JUMLAH AGENT DIKETAHUI</div>", unsafe_allow_html=True)
+            st.dataframe(t3)
+        if t1 is not None:
+            st.markdown("<div style='font-size:11px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-top:8px;'>TOP-1 (UJI 2026)</div>", unsafe_allow_html=True)
+            st.dataframe(t1)
+        tq = baca_tabel("hasil_kualitas_rekomendasi.csv")
+        if tq is not None:
+            st.markdown("<div style='font-size:11px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-top:8px;'>KUALITAS REKOMENDASI (UJI 2026)</div>", unsafe_allow_html=True)
+            st.dataframe(tq, hide_index=True)
+        if t3 is None and t1 is None:
+            st.info("Tabel hasil evaluasi belum ditemukan di folder 'hasil/'. Jalankan notebook 03.")
+
         st.markdown(
-            """
-            #### Batasan Model (Model Limitations)
-            Pengguna disarankan memahami beberapa batasan inheren dari model machine learning ini:
+            f"""#### Dataset
+- **8.192 komposisi** tim (5 agent berbeda per tim).
+- Tiap komposisi dikembangkan menjadi 31 situasi (0 sampai 4 agent diketahui), lalu tiap agent sisa menjadi satu sampel latih.
 
-            1. **Perbedaan Meta Pro VCT vs Ranked Match Publik**  
-               Model dilatih menggunakan data turnamen pro VCT di mana strategi mengutamakan koordinasi tim, set-piece utilitas, dan komunikasi suara terstruktur (seperti KAY/O, Breach, Sova). Pada mode Ranked publik (Solo/Duo Queue), gaya bermain cenderung lebih mengandalkan duel mandiri (seperti Reyna atau Iso) yang di level turnamen pro jarang digunakan.
+#### Cara Rekomendasi Disusun
+1. Model memberi probabilitas untuk tiap agent yang belum dipilih.
+2. **Aturan peran:** agent dari peran yang sudah penuh (Duelist maksimal 2) dibuang, dan peran wajib ({', '.join(PERAN_WAJIB)}) yang masih kosong diprioritaskan saat sisa slot sebanyak peran wajib yang kosong. Batas ini diambil dari komposisi tim profesional pada hasil EDA.
+3. **Skor akhir** = (1 − bobot) × skor model + bobot × win rate halus di map terpilih. Keduanya diskalakan 0–1 di antara kandidat. Win rate hanya dipakai bila agent dimainkan minimal **{MIN_MATCH}** kali di map itu, selain itu dianggap netral.
+4. **Lineup lengkap** disusun dengan mengisi slot kosong satu per satu memakai agent teratas."""
+        )
+        st.markdown(
+            r"""Win rate dihaluskan agar sampel kecil tidak menyesatkan:
+$$\text{Win Rate Halus} = \frac{\text{Menang} + 10 \times 0{,}5}{\text{Dimainkan} + 10}$$"""
+        )
 
-            2. **Dinamika Pembaruan Patch (Patch Drift)**  
-               Riot Games secara berkala merilis patch update yang mengubah kekuatan agen (buff/nerf) dan layout peta. Dataset mencakup data turnamen rentang 2023 hingga 2026 yang merefleksikan tren rata-rata historis, bukan kondisi patch spesifik minggu berjalan.
+    with col_t2:
+        bobot_eksperimen = (
+            f"5. **Bobot win rate ({ALPHA_DEFAULT:g}) ditentukan lewat eksperimen** pada data validasi 2025, dengan batas penurunan top-3 yang dipilih kelompok. Aturan peran diambil dari hasil EDA."
+            if CONFIG else
+            "5. **Bobot win rate dan aturan peran dipilih manual** dan belum dievaluasi secara terpisah."
+        )
+        st.markdown(
+            f"""#### Batasan
+1. **Data turnamen profesional.** Model dilatih dari pertandingan VCT dan belum diuji pada data ranked publik, yang pola pemilihan agent-nya bisa berbeda.
 
-            3. **Tantangan Cold-Start pada Agen & Peta Baru**  
-               Agen yang baru dirilis (seperti Waylay, Tejo, Miks, Veto) atau peta baru (seperti Abyss, Corrode) memiliki jumlah pertandingan kompetitif yang jauh lebih sedikit dibanding agen veteran (seperti Jett, Omen, Killjoy). Hal ini membuat estimasi probabilitas agen baru cenderung lebih konservatif.
+2. **Meta berubah.** Agent dan peta berubah dari waktu ke waktu (patch, agent baru, rotasi peta). Data mencerminkan tren historis, bukan kondisi patch terkini.
 
-            4. **Faktor Subjektif Pemain & Counter-Picking**  
-               Model memberikan rekomendasi murni berdasarkan statistik sinergi tim dan peta. Model tidak memperhitungkan tingkat kenyamanan individual pemain (*comfort pick* / *player mastery*), strategi melawan agen musuh (*enemy counter-pick*), maupun urutan giliran menyerang/bertahan (*Attacker/Defender first*).
-            """
+3. **Agent dan peta dengan data sedikit.** Veto dan Miks hanya ada di data 2026, dan peta Corrode punya data paling sedikit, sehingga rekomendasi untuk mereka kurang andal.
+
+4. **Win rate dipengaruhi kekuatan tim**, tidak hanya komposisi agent, dan bisa berisik bila sampel kecil.
+
+{bobot_eksperimen}
+
+6. **Faktor yang tidak dimodelkan:** kenyamanan pemain dengan agent tertentu, counter-pick terhadap agent lawan, dan urutan menyerang atau bertahan."""
         )

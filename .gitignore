@@ -1,7 +1,25 @@
-# Data mentah dari Kaggle (diunduh sendiri, jangan di-commit)
-all_ids/
-vct_20*/
-*.zip
-*.csv
-.ipynb_checkpoints/
+# Python & Jupyter
 __pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Arsip zip mentah
+*.zip
+
+# Dataset mentah 2021-2022 (>100 MB per file, tidak dipakai di pemodelan 2023-2026)
+vct_2021/
+vct_2022/

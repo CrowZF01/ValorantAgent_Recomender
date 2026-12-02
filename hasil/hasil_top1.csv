@@ -1,0 +1,7 @@
+,0 diketahui,1 diketahui,2 diketahui,3 diketahui,4 diketahui,Semua
+Acak (teori),0.172,0.143,0.111,0.077,0.04,0.109
+Baseline 1 (Umum),0.513,0.467,0.401,0.306,0.175,0.349
+Baseline 2 (Per Map),0.748,0.703,0.62,0.492,0.301,0.545
+Logistic Regression,0.693,0.701,0.667,0.605,0.416,0.613
+Random Forest,0.748,0.739,0.71,0.63,0.473,0.652
+MLP (Neural Net),0.817,0.749,0.638,0.543,0.412,0.595

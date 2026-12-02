@@ -1,0 +1,23 @@
+{
+  "model": "RF",
+  "parameter": {
+    "n_estimators": 100,
+    "min_samples_leaf": 10
+  },
+  "seleksi_fitur": {
+    "metode": "Fitur Lengkap (46)",
+    "k": 46
+  },
+  "alpha": 0.2,
+  "min_match": 15,
+  "k_smooth": 10,
+  "top_k": 3,
+  "peran_wajib": [
+    "Controller",
+    "Initiator",
+    "Duelist"
+  ],
+  "maks_peran": {
+    "Duelist": 2
+  }
+}
