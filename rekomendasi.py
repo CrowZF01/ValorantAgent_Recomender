@@ -1,13 +1,11 @@
-"""Modul bersama untuk notebook (03) dan aplikasi (app.py).
+"""Modul bersama untuk notebook (4_Valo_Model.ipynb) dan aplikasi (app.py).
 
 Isinya mengikuti Bagian E proposal:
-  - TambahFiturMap : fitur kandidat "pick rate dan win rate agent pada map tersebut" (E.i)
   - skor_gabungan  : aturan keseimbangan peran dan skor akhir berbobot (E.iv langkah 3 dan 4)
   - isi_lineup     : mengisi slot kosong satu per satu sampai 5 agent (E.iv langkah 5)
 Dipakai oleh notebook dan aplikasi supaya logikanya identik.
 """
 import numpy as np
-from sklearn.base import BaseEstimator, TransformerMixin
 
 # Aturan peran dari hasil EDA:
 #   Controller ada di 100% komposisi, Initiator ~99,8%, hanya ~1,7% tanpa Duelist -> WAJIB
@@ -15,29 +13,6 @@ from sklearn.base import BaseEstimator, TransformerMixin
 #   Komposisi pro tidak pernah memuat 3 Duelist atau lebih -> batas maksimum 2
 PERAN_WAJIB = ["Controller", "Initiator", "Duelist"]
 MAKS_PERAN = {"Duelist": 2}
-
-
-class TambahFiturMap(BaseEstimator, TransformerMixin):
-    """Menambah fitur pick rate dan win rate semua agent pada map terpilih, lalu (opsional) memilih kolom tertentu.
-
-    Input harus berupa fitur dasar (map, agent terpilih, jumlah diketahui, hitungan peran).
-    Matriks pick_rate dan win_rate berukuran (jumlah map x jumlah agent) dan dihitung dari data latih saja.
-    """
-    def __init__(self, n_dasar=46, n_map=12, pick_rate=None, win_rate=None, idx=None):
-        self.n_dasar = n_dasar
-        self.n_map = n_map
-        self.pick_rate = pick_rate
-        self.win_rate = win_rate
-        self.idx = idx
-
-    def fit(self, X, y=None):
-        return self
-
-    def transform(self, X):
-        X = np.asarray(X)
-        m = X[:, :self.n_map].argmax(axis=1)
-        gab = np.hstack([X[:, :self.n_dasar], self.pick_rate[m], self.win_rate[m]]).astype(np.float32)
-        return gab if self.idx is None else gab[:, self.idx]
 
 
 def proba_penuh(model, X, n_agent):

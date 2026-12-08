@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-import rekomendasi as rk   # fungsi bersama dengan notebook 03 (skor gabungan, aturan peran)
+import rekomendasi as rk   # fungsi bersama dengan 4_Valo_Model.ipynb (skor gabungan, aturan peran)
 
 
 st.set_page_config(
@@ -335,7 +335,7 @@ HASIL_DIR = Path("hasil")
 
 # ==============================================================================
 # PENGATURAN REKOMENDASI
-# Nilai di bawah adalah nilai awal. Bila hasil notebook 03 tersedia (config_rekomendasi.json),
+# Nilai di bawah adalah nilai awal. Bila hasil 4_Valo_Model.ipynb tersedia (config_rekomendasi.json),
 # bobot, batas minimum match, top-k, dan aturan peran dibaca dari sana.
 # ==============================================================================
 TOP_K = 3                  # jumlah rekomendasi yang ditampilkan (proposal: top-3)
@@ -358,10 +358,16 @@ def load_assets():
     else:
         model = joblib.load(HASIL_DIR / "model_terbaik_2023_2025.joblib")
 
+    config = {}
+    if (HASIL_DIR / "config_rekomendasi.json").exists():
+        with open(HASIL_DIR / "config_rekomendasi.json", "r", encoding="utf-8") as f:
+            config = json.load(f)
+    k_smooth = int(config.get("k_smooth", K_SMOOTH))
+
     df_wr = pd.read_csv(HASIL_DIR / "winrate_agent_per_map.csv")
     df_role = pd.read_csv(HASIL_DIR / "peran_agent.csv")
     df_wr_full = df_wr.merge(df_role, left_on="Agent", right_on="agent", how="left").drop(columns=["agent"])
-    df_wr_full["win_rate_halus"] = (df_wr_full["Total Wins By Map"] + K_SMOOTH * 0.5) / (df_wr_full["dimainkan"] + K_SMOOTH)
+    df_wr_full["win_rate_halus"] = (df_wr_full["Total Wins By Map"] + k_smooth * 0.5) / (df_wr_full["dimainkan"] + k_smooth)
 
     gambar_data = {"agents": {}, "maps": {}}
     if (HASIL_DIR / "gambar_valorant_local.json").exists():
@@ -370,11 +376,6 @@ def load_assets():
     elif (HASIL_DIR / "gambar_valorant.json").exists():
         with open(HASIL_DIR / "gambar_valorant.json", "r", encoding="utf-8") as f:
             gambar_data = json.load(f)
-
-    config = {}
-    if (HASIL_DIR / "config_rekomendasi.json").exists():
-        with open(HASIL_DIR / "config_rekomendasi.json", "r", encoding="utf-8") as f:
-            config = json.load(f)
 
     matriks = None
     if (HASIL_DIR / "matriks_final.npz").exists():
@@ -396,6 +397,7 @@ except Exception as e:
     st.stop()
 
 ALPHA_DEFAULT = min(max(float(CONFIG.get("alpha", ALPHA_DEFAULT)), 0.0), 0.6)
+K_SMOOTH = int(CONFIG.get("k_smooth", K_SMOOTH))
 MIN_MATCH = int(CONFIG.get("min_match", MIN_MATCH))
 TOP_K = int(CONFIG.get("top_k", TOP_K))
 PERAN_WAJIB = list(CONFIG.get("peran_wajib", PERAN_WAJIB))
@@ -403,7 +405,7 @@ MAKS_PERAN = dict(CONFIG.get("maks_peran", MAKS_PERAN))
 
 ROLE_IDX = np.array([PERAN.index(ROLE_DICT[a]) for a in AGENTS])
 
-# Matriks win rate halus dan jumlah dimainkan (map x agent), dari notebook 03 bila ada
+# Matriks win rate halus dan jumlah dimainkan (map x agent), dari 4_Valo_Model.ipynb bila ada
 if MATRIKS is not None:
     WR_HALUS, N_MAIN = MATRIKS
 else:
@@ -426,7 +428,7 @@ ROLE_COLORS = {
 }
 
 # ==============================================================================
-# LOGIKA REKOMENDASI (memakai fungsi yang sama dengan notebook 03)
+# LOGIKA REKOMENDASI (memakai fungsi yang sama dengan 4_Valo_Model.ipynb)
 # ==============================================================================
 def bangun_x(map_name, picked):
     """Fitur dasar satu situasi (1 x 46), susunannya sama dengan data latih."""
@@ -819,10 +821,13 @@ with tab_rekomendasi:
                 tabel_data = []
                 for r_i, (idx, skor, p_n, wr_v) in enumerate(hasil[:12], start=1):
                     ag = AGENTS[idx]
+                    ag_role = ROLE_DICT.get(ag, "-")
+                    is_prio = info["prioritas"] and ag_role in info["wajib_kosong"]
                     tabel_data.append({
                         "Rank": f"#{r_i}",
                         "Agent": format_agent_name(ag),
-                        "Role": ROLE_DICT.get(ag, "-"),
+                        "Role": ag_role,
+                        "Priority": "Wajib" if is_prio else "-",
                         "Model (%)": round(p_n * 100, 2),
                         "Map Win Rate (%)": round(wr_v * 100, 2),
                         "Score": round(skor * 100, 1)
@@ -950,7 +955,7 @@ Sistem merekomendasikan agent berikutnya pada fase pemilihan agent, berdasarkan 
             st.markdown("<div style='font-size:11px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-top:8px;'>KUALITAS REKOMENDASI (UJI 2026)</div>", unsafe_allow_html=True)
             st.dataframe(tq, hide_index=True)
         if t3 is None and t1 is None:
-            st.info("Tabel hasil evaluasi belum ditemukan di folder 'hasil/'. Jalankan notebook 03.")
+            st.info("Tabel hasil evaluasi belum ditemukan di folder 'hasil/'. Jalankan 4_Valo_Model.ipynb.")
 
         st.markdown(
             f"""#### Dataset
