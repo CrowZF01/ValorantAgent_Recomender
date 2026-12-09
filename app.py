@@ -583,11 +583,10 @@ st.markdown(
 # ==============================================================================
 # 3. NAVIGASI TAB TRACKER.GG
 # ==============================================================================
-tab_rekomendasi, tab_leaderboard, tab_profil, tab_tentang = st.tabs([
+tab_rekomendasi, tab_leaderboard, tab_profil = st.tabs([
     "Draft Recommender",
     "Map Agent Tier & WR",
-    "Agent Performance",
-    "Model Insights"
+    "Agent Performance"
 ])
 
 # ==============================================================================
@@ -914,82 +913,3 @@ with tab_profil:
         sub_agent_chart = sub_agent[["Map", "win_rate_halus"]].copy()
         sub_agent_chart["Win Rate (%)"] = sub_agent_chart["win_rate_halus"] * 100
         st.bar_chart(data=sub_agent_chart.set_index("Map")["Win Rate (%)"], height=190)
-
-# ==============================================================================
-# TAB 4: MODEL INSIGHTS & BATASAN MODEL
-# ==============================================================================
-NAMA_MODEL = {"LR": "Logistic Regression", "RF": "Random Forest", "MLP": "MLP"}
-
-def baca_tabel(nama, **kw):
-    p = HASIL_DIR / nama
-    return pd.read_csv(p, **kw) if p.exists() else None
-
-with tab_tentang:
-    st.markdown("<div class='tracker-card-header'><span>MODEL, DATASET & LIMITATIONS</span></div>", unsafe_allow_html=True)
-
-    col_t1, col_t2 = st.columns([1, 1], gap="large")
-
-    with col_t1:
-        nama_model = NAMA_MODEL.get(CONFIG.get("model", ""), CONFIG.get("model", "model terbaik"))
-        fs = CONFIG.get("seleksi_fitur", {})
-        st.markdown(
-            f"""#### Model dan Metodologi
-Sistem merekomendasikan agent berikutnya pada fase pemilihan agent, berdasarkan pola komposisi tim pada turnamen **VCT 2023–2026**.
-
-- **Jenis model:** klasifikasi multi-kelas (*Two-Stage Architecture*). Satu situasi punya beberapa jawaban yang sama-sama benar, yaitu agent-agent sisa di komposisi aslinya.
-- **Model terpilih:** {nama_model}, dengan hyperparameter disetel lewat validasi berurutan (latih 2023 diuji 2024, lalu latih 2023–2024 diuji 2025) dan unggul pada evaluasi *out-of-time* 2026. Seleksi fitur: {fs.get('metode', '-')}, k = {fs.get('k', '-')}.
-- **Evaluasi:** model dilatih dengan data 2023–2025 dan diuji pada 2026. Model yang dipakai aplikasi ini dilatih ulang dengan data 2023–2026, jadi tabel di bawah adalah perkiraan dari model yang dievaluasi, bukan model yang persis sama.
-- **Top-1 dan top-3:** benar bila tebakan teratas (atau salah satu dari tiga teratas) ada di sisa komposisi asli.
-- **Fitur model (46 fitur):** one-hot map (12), multi-hot agent yang sudah dipilih (29), jumlah agent yang sudah dipilih (1), dan hitungan peran (4). Statistik *win rate* dipisahkan ke tahap *re-ranking* pasca-model."""
-        )
-        t3 = baca_tabel("hasil_top3.csv", index_col=0)
-        t1 = baca_tabel("hasil_top1.csv", index_col=0)
-        if t3 is not None:
-            st.markdown("<div style='font-size:11px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-top:8px;'>TOP-3 (UJI 2026), PER JUMLAH AGENT DIKETAHUI</div>", unsafe_allow_html=True)
-            st.dataframe(t3)
-        if t1 is not None:
-            st.markdown("<div style='font-size:11px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-top:8px;'>TOP-1 (UJI 2026)</div>", unsafe_allow_html=True)
-            st.dataframe(t1)
-        tq = baca_tabel("hasil_kualitas_rekomendasi.csv")
-        if tq is not None:
-            st.markdown("<div style='font-size:11px; font-weight:800; color:#8B97A8; text-transform:uppercase; margin-top:8px;'>KUALITAS REKOMENDASI (UJI 2026)</div>", unsafe_allow_html=True)
-            st.dataframe(tq, hide_index=True)
-        if t3 is None and t1 is None:
-            st.info("Tabel hasil evaluasi belum ditemukan di folder 'hasil/'. Jalankan 4_Valo_Model.ipynb.")
-
-        st.markdown(
-            f"""#### Dataset
-- **8.192 komposisi** tim (5 agent berbeda per tim).
-- Tiap komposisi dikembangkan menjadi 31 situasi (0 sampai 4 agent diketahui), lalu tiap agent sisa menjadi satu sampel latih.
-
-#### Cara Rekomendasi Disusun
-1. Model memberi probabilitas untuk tiap agent yang belum dipilih.
-2. **Aturan peran:** agent dari peran yang sudah penuh (Duelist maksimal 2) dibuang, dan peran wajib ({', '.join(PERAN_WAJIB)}) yang masih kosong diprioritaskan saat sisa slot sebanyak peran wajib yang kosong. Batas ini diambil dari komposisi tim profesional pada hasil EDA.
-3. **Skor akhir** = (1 − bobot) × skor model + bobot × win rate halus di map terpilih. Keduanya diskalakan 0–1 di antara kandidat. Win rate hanya dipakai bila agent dimainkan minimal **{MIN_MATCH}** kali di map itu, selain itu dianggap netral.
-4. **Lineup lengkap** disusun dengan mengisi slot kosong satu per satu memakai agent teratas."""
-        )
-        st.markdown(
-            r"""Win rate dihaluskan agar sampel kecil tidak menyesatkan:
-$$\text{Win Rate Halus} = \frac{\text{Menang} + 10 \times 0{,}5}{\text{Dimainkan} + 10}$$"""
-        )
-
-    with col_t2:
-        bobot_eksperimen = (
-            f"5. **Bobot win rate ({ALPHA_DEFAULT:g}) ditentukan lewat eksperimen** pada data validasi 2025, dengan batas penurunan top-3 yang dipilih kelompok. Aturan peran diambil dari hasil EDA."
-            if CONFIG else
-            "5. **Bobot win rate dan aturan peran dipilih manual** dan belum dievaluasi secara terpisah."
-        )
-        st.markdown(
-            f"""#### Batasan
-1. **Data turnamen profesional.** Model dilatih dari pertandingan VCT dan belum diuji pada data ranked publik, yang pola pemilihan agent-nya bisa berbeda.
-
-2. **Meta berubah.** Agent dan peta berubah dari waktu ke waktu (patch, agent baru, rotasi peta). Data mencerminkan tren historis, bukan kondisi patch terkini.
-
-3. **Agent dan peta dengan data sedikit.** Veto dan Miks hanya ada di data 2026, dan peta Corrode punya data paling sedikit, sehingga rekomendasi untuk mereka kurang andal.
-
-4. **Win rate dipengaruhi kekuatan tim**, tidak hanya komposisi agent, dan bisa berisik bila sampel kecil.
-
-{bobot_eksperimen}
-
-6. **Faktor yang tidak dimodelkan:** kenyamanan pemain dengan agent tertentu, counter-pick terhadap agent lawan, dan urutan menyerang atau bertahan."""
-        )
