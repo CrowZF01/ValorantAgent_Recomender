@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, 
 import { displayName, loadMap, loadMeta, ROLES, scores, type Evidence, type Meta, type Role } from "@/lib/model";
 import { explain } from "@/lib/reasons";
 import { ripple, useReducedMotion } from "./hooks";
+import { sfx } from "./sound";
 
 const SNAP = { type: "spring", stiffness: 520, damping: 34, mass: 0.8 } as const;
 const EASE = [0.2, 0.8, 0.2, 1] as const;
@@ -69,8 +70,12 @@ export function Draft() {
   useEffect(() => setFocus(0), [recs]);
 
   const pick = useCallback((id: number) => {
-    setPicks((cur) => (cur.includes(id) ? cur.filter((x) => x !== id) : cur.length < 5 ? [...cur, id] : cur));
-  }, []);
+    if (picks.includes(id)) { sfx.remove(); setPicks(picks.filter((x) => x !== id)); return; }
+    if (picks.length >= 5) return;
+    sfx.lock();
+    if (meta) sfx.voice(meta.agent[id].nama);
+    setPicks([...picks, id]);
+  }, [meta, picks]);
 
   const complete = () => {
     if (!ready || filling) return;
@@ -80,6 +85,7 @@ export function Draft() {
       if (cur.length >= 5) { setFilling(false); return; }
       const p = scores(data.bytes, cur, meta.agent.length, meta.skala);
       cur = [...cur, p.indexOf(Math.max(...p))];
+      sfx.lock();
       setPicks(cur);
       fillTimer.current = window.setTimeout(step, reduced ? 0 : 320);
     };
@@ -94,6 +100,7 @@ export function Draft() {
   // Label kecil yang mengikuti kursor di atas tile agent
   const tagShow = (text: string) => (e: PointerEvent<HTMLElement>) => {
     if (e.pointerType !== "mouse" || !tag.current) return;
+    sfx.hover();
     tag.current.textContent = text;
     tag.current.classList.add("is-on");
     tagMove(e);
@@ -124,7 +131,7 @@ export function Draft() {
           const on = m.file === map;
           return (
             <button key={m.file} className={`map-card${on ? " is-on" : ""}${m.aktif ? "" : " is-off"}`}
-              aria-pressed={on} onPointerDown={ripple} onClick={() => setMap(m.file)}
+              aria-pressed={on} onPointerEnter={sfx.hover} onPointerDown={ripple} onClick={() => { if (m.file !== map) sfx.map(); setMap(m.file); }}
               title={m.aktif ? `${m.komposisi.toLocaleString()} pro lineups` : "Not in the current pro map pool"}>
               <img src={mapThumb(m.file)} alt="" loading="lazy" />
               <span className="map-label">{m.nama}</span>
@@ -168,7 +175,7 @@ export function Draft() {
                   return (
                     <li key={r.id}>
                       <button className={`rank-row${i === focus ? " is-on" : ""}`} style={{ "--role": ROLE_COLOR[a.peran] } as CSSProperties}
-                        onPointerEnter={() => setFocus(i)} onFocus={() => setFocus(i)} onPointerDown={ripple} onClick={() => pick(r.id)}
+                        onPointerEnter={() => { if (i !== focus) sfx.hover(); setFocus(i); }} onFocus={() => setFocus(i)} onPointerDown={ripple} onClick={() => pick(r.id)}
                         aria-label={`Lock in ${displayName(a.nama)}, ranked ${i + 1}, ${Math.round(r.p * 100)} percent`}>
                         <span className="rank-n">{i + 1}</span>
                         <span className="rank-name">{displayName(a.nama)}</span>
@@ -219,8 +226,8 @@ export function Draft() {
           })}
         </ol>
         <div className="lineup-actions">
-          <button className="btn btn-ghost" onPointerDown={ripple} onClick={() => setPicks([])} disabled={!picks.length}>Clear</button>
-          <button className="btn btn-ghost" onPointerDown={ripple} onClick={share}>{copied ? "Link copied" : "Copy link"}</button>
+          <button className="btn btn-ghost" onPointerDown={ripple} onClick={() => { sfx.remove(); setPicks([]); }} disabled={!picks.length}>Clear</button>
+          <button className="btn btn-ghost" onPointerDown={ripple} onClick={() => { sfx.click(); void share(); }}>{copied ? "Link copied" : "Copy link"}</button>
         </div>
       </section>
 
@@ -230,7 +237,7 @@ export function Draft() {
             {(["All", ...ROLES] as const).map((r) => (
               <button key={r} className={`filter${role === r ? " is-on" : ""}`} aria-pressed={role === r}
                 style={r === "All" ? undefined : ({ "--role": ROLE_COLOR[r] } as CSSProperties)}
-                onPointerDown={ripple} onClick={() => setRole(r)}>{r}</button>
+                onPointerDown={ripple} onClick={() => { sfx.click(); setRole(r); }}>{r}</button>
             ))}
           </div>
           <p className="muted">Numbers on a portrait match the ranked picks above.</p>

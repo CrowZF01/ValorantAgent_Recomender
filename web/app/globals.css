@@ -29,24 +29,10 @@ a { color: inherit; }
 /* ---------- Background: pecahan kaca ---------- */
 .shards { position: fixed; inset: 0; z-index: 0; overflow: hidden;
   background: radial-gradient(circle at 25% 35%, #ff4f5e 0, #b8182c 22%, #4a0914 55%, #1a0509 85%); }
-.shards svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.shards-light { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease;
-  background: radial-gradient(260px circle at var(--lx, 50%) var(--ly, 50%), rgb(255 120 130 / .9), rgb(255 79 94 / .35) 40%, transparent 70%); }
-.shards-light.is-on { opacity: 1; }
-.hit { fill: transparent; pointer-events: all; }
-.shard { pointer-events: none; stroke: rgb(255 79 94 / .12); stroke-width: 1; transform-box: fill-box; transform-origin: center;
-  transition: transform 1.1s var(--ease), fill .8s ease, filter .8s ease, stroke .8s ease; }
-.cell:hover .shard { transform: scale(.74) rotate(-4deg); fill: #1C1217; stroke: var(--signal); stroke-width: 1.5;
-  filter: drop-shadow(0 0 16px rgb(255 79 94 / .95)) drop-shadow(0 0 4px #ff8a94); transition-duration: .22s; }
-.cracks { pointer-events: none; }
-.crack { stroke: var(--signal); stroke-width: 1.5; opacity: .25; filter: drop-shadow(0 0 6px var(--signal)); animation: crack 6s ease-in-out infinite; }
-@keyframes crack { 50% { opacity: .95; } }
-.drift { animation: drift 18s ease-in-out infinite alternate; }
-@keyframes drift { to { transform: translate(-8px, 6px); } }
+.shards canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 
-/* Konten di atas background: area kosong meneruskan kursor ke pecahan */
-.pass { position: relative; z-index: 1; pointer-events: none; }
-.pass :is(a, button, summary, details, input, select, label, .reasons, .hero-body p, .ranks) { pointer-events: auto; }
+/* Konten di atas background */
+.pass { position: relative; z-index: 1; }
 
 /* ---------- Header ---------- */
 .top { height: 68px; display: flex; align-items: center; gap: 40px; padding: 0 var(--pad);
@@ -65,6 +51,8 @@ a { color: inherit; }
 @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgb(95 208 160 / .6); } 100% { box-shadow: 0 0 0 8px rgb(95 208 160 / 0); } }
 .icon-btn { width: 38px; height: 38px; display: grid; place-items: center; flex: none; border: 1px solid var(--rule); background: #121F2C; color: var(--steel); transition: color .15s, background .15s; }
 .icon-btn:hover { color: var(--bone); background: #1A2938; }
+.icon-btn { cursor: pointer; }
+.icon-btn.is-muted { color: var(--mute); }
 
 /* ---------- Tombol ---------- */
 .btn { position: relative; overflow: hidden; padding: 12px 22px; border: 1px solid transparent; background: none; font-weight: 600; cursor: pointer;
