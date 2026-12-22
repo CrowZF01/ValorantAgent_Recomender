@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from pipeline import data, evaluasi, model
+from pipeline import data, ekspor, evaluasi, model
 from pipeline.fitur import Fitur
 
 AGENTS = ["jett", "omen", "sova", "cypher", "raze", "viper", "fade"]
@@ -90,3 +90,22 @@ def test_sama_dengan_hasil_notebook():
     lama = lama[(lama["Stage"] != "Showmatch") & (lama["Match Type"] != "All-Star Match")]
     kunci = lambda d, ag: sorted(zip(*(d[k] for k in data.KUNCI), ag))
     assert kunci(komp, komp["agents"].map(tuple)) == kunci(lama, lama["agents"].str.split("|").map(tuple))
+
+
+def test_nomor_kombinasi_sesuai_urutan():
+    semua = ekspor.semua_kombinasi(29)
+    assert len(semua) == 27841
+    assert [ekspor.nomor_kombinasi(c, 29) for c in semua] == list(range(27841))
+    assert ekspor.nomor_kombinasi([5, 2], 29) == ekspor.nomor_kombinasi([2, 5], 29)
+
+
+def test_skor_ekspor_sama_dengan_model(fitur):
+    komp = komposisi(*[("Bind", A, 0)] * 20, *[("Bind", B, 3)] * 20)
+    rf = model.latih(fitur, komp, 3)
+    X, _ = fitur.buat_situasi(komp[-1:])
+    kombinasi = ekspor.semua_kombinasi(fitur.n_agent)
+    Xk = ekspor.fitur_kombinasi(fitur, kombinasi, MAPS.index("Bind"))
+    nomor = [ekspor.nomor_kombinasi(np.flatnonzero(b), fitur.n_agent) for b in fitur.sudah_dipilih(X)]
+    assert (Xk[nomor] == X).all()
+    P = model.skor_model(rf, fitur, Xk)
+    assert np.abs((ekspor.ke_byte(P) / ekspor.SKALA) ** 2 - P).max() < 0.009

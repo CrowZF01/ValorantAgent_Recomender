@@ -10,6 +10,7 @@ Dari folder utama proyek:
 pip install -r requirements.txt pytest
 python -m pipeline periksa     # baca dan periksa data mentah
 python -m pipeline evaluasi    # uji ulang semua periode 2026 (beberapa menit)
+python -m pipeline ekspor      # buat file untuk website di web/public/model
 python -m pytest               # tes
 ```
 
@@ -51,6 +52,26 @@ Pengaturan dipilih pada 10 periode dari Stage 1 2024 sampai Champions 2025, tanp
 
 Win rate tidak menaikkan akurasi, jadi cukup ditampilkan sebagai informasi. Gabungan tiga model sedikit lebih baik,
 tetapi selisihnya terlalu kecil untuk kerumitannya.
+
+## File untuk website
+
+`ekspor` melatih model pada semua data, lalu menghitung jawaban untuk semua 27.841 kombinasi 0-4 agent di tiap map.
+Website cukup memuat satu file (sekitar 460 KB) untuk map yang dipilih, tanpa server model.
+
+- `meta.json`: agent, peran, map aktif, turnamen terakhir, dan akurasi.
+- `skor/<map>.bin.gz`: skor semua kombinasi. Formatnya dijelaskan di awal `ekspor.py`.
+- `komposisi/<map>.json`: komposisi pro 6 bulan terakhir, bahan untuk alasan dan contoh pertandingan.
+
+Nilai dibulatkan agar file kecil. Pada 3.000 draft acak, 3 agent teratasnya sama dengan model asli di 96% kasus.
+Sisanya hanya bertukar antara agent yang nilainya hampir sama (selisih di bawah 0,5 poin persen).
+
+Data sumber mencatat tim NRG sebagai "Mega Minors" pada 131 map. Ekspor memakai nama dari `Match Name`.
+
+## Memperbarui data
+
+1. Ganti isi folder `vct_2026` dengan versi terbaru dataset Kaggle.
+2. Tambahkan turnamen baru ke `kalender.json`.
+3. Jalankan `periksa`, `evaluasi`, lalu `ekspor`.
 
 ## Keterbatasan
 

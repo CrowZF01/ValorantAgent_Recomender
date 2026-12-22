@@ -1,0 +1,268 @@
+{
+ "dibuat": "2026-12-22T03:21:45+00:00",
+ "turnamen_terakhir": [
+  "Valorant Masters London 2026"
+ ],
+ "jumlah_komposisi": 8184,
+ "jendela_bulan": 6,
+ "skala": 128,
+ "agent": [
+  {
+   "nama": "astra",
+   "peran": "Controller",
+   "dipakai": 1529
+  },
+  {
+   "nama": "breach",
+   "peran": "Initiator",
+   "dipakai": 1671
+  },
+  {
+   "nama": "brimstone",
+   "peran": "Controller",
+   "dipakai": 1106
+  },
+  {
+   "nama": "chamber",
+   "peran": "Sentinel",
+   "dipakai": 446
+  },
+  {
+   "nama": "clove",
+   "peran": "Controller",
+   "dipakai": 76
+  },
+  {
+   "nama": "cypher",
+   "peran": "Sentinel",
+   "dipakai": 2264
+  },
+  {
+   "nama": "deadlock",
+   "peran": "Sentinel",
+   "dipakai": 286
+  },
+  {
+   "nama": "fade",
+   "peran": "Initiator",
+   "dipakai": 2093
+  },
+  {
+   "nama": "gekko",
+   "peran": "Initiator",
+   "dipakai": 789
+  },
+  {
+   "nama": "harbor",
+   "peran": "Controller",
+   "dipakai": 561
+  },
+  {
+   "nama": "iso",
+   "peran": "Duelist",
+   "dipakai": 160
+  },
+  {
+   "nama": "jett",
+   "peran": "Duelist",
+   "dipakai": 2647
+  },
+  {
+   "nama": "kayo",
+   "peran": "Initiator",
+   "dipakai": 1626
+  },
+  {
+   "nama": "killjoy",
+   "peran": "Sentinel",
+   "dipakai": 2533
+  },
+  {
+   "nama": "miks",
+   "peran": "Controller",
+   "dipakai": 2
+  },
+  {
+   "nama": "neon",
+   "peran": "Duelist",
+   "dipakai": 1869
+  },
+  {
+   "nama": "omen",
+   "peran": "Controller",
+   "dipakai": 4739
+  },
+  {
+   "nama": "phoenix",
+   "peran": "Duelist",
+   "dipakai": 347
+  },
+  {
+   "nama": "raze",
+   "peran": "Duelist",
+   "dipakai": 2815
+  },
+  {
+   "nama": "reyna",
+   "peran": "Duelist",
+   "dipakai": 74
+  },
+  {
+   "nama": "sage",
+   "peran": "Sentinel",
+   "dipakai": 387
+  },
+  {
+   "nama": "skye",
+   "peran": "Initiator",
+   "dipakai": 1677
+  },
+  {
+   "nama": "sova",
+   "peran": "Initiator",
+   "dipakai": 3127
+  },
+  {
+   "nama": "tejo",
+   "peran": "Initiator",
+   "dipakai": 886
+  },
+  {
+   "nama": "veto",
+   "peran": "Sentinel",
+   "dipakai": 75
+  },
+  {
+   "nama": "viper",
+   "peran": "Controller",
+   "dipakai": 4029
+  },
+  {
+   "nama": "vyse",
+   "peran": "Sentinel",
+   "dipakai": 836
+  },
+  {
+   "nama": "waylay",
+   "peran": "Duelist",
+   "dipakai": 666
+  },
+  {
+   "nama": "yoru",
+   "peran": "Duelist",
+   "dipakai": 1604
+  }
+ ],
+ "map": [
+  {
+   "nama": "Abyss",
+   "file": "abyss",
+   "aktif": false,
+   "komposisi": 286,
+   "terbaru": 126
+  },
+  {
+   "nama": "Ascent",
+   "file": "ascent",
+   "aktif": true,
+   "komposisi": 840,
+   "terbaru": 50
+  },
+  {
+   "nama": "Bind",
+   "file": "bind",
+   "aktif": true,
+   "komposisi": 846,
+   "terbaru": 178
+  },
+  {
+   "nama": "Breeze",
+   "file": "breeze",
+   "aktif": true,
+   "komposisi": 398,
+   "terbaru": 238
+  },
+  {
+   "nama": "Corrode",
+   "file": "corrode",
+   "aktif": false,
+   "komposisi": 230,
+   "terbaru": 90
+  },
+  {
+   "nama": "Fracture",
+   "file": "fracture",
+   "aktif": true,
+   "komposisi": 476,
+   "terbaru": 114
+  },
+  {
+   "nama": "Haven",
+   "file": "haven",
+   "aktif": true,
+   "komposisi": 974,
+   "terbaru": 264
+  },
+  {
+   "nama": "Icebox",
+   "file": "icebox",
+   "aktif": false,
+   "komposisi": 640,
+   "terbaru": 0
+  },
+  {
+   "nama": "Lotus",
+   "file": "lotus",
+   "aktif": true,
+   "komposisi": 1344,
+   "terbaru": 200
+  },
+  {
+   "nama": "Pearl",
+   "file": "pearl",
+   "aktif": true,
+   "komposisi": 634,
+   "terbaru": 224
+  },
+  {
+   "nama": "Split",
+   "file": "split",
+   "aktif": true,
+   "komposisi": 982,
+   "terbaru": 288
+  },
+  {
+   "nama": "Sunset",
+   "file": "sunset",
+   "aktif": false,
+   "komposisi": 534,
+   "terbaru": 0
+  }
+ ],
+ "akurasi": {
+  "terpopuler per map": {
+   "top1": 59.1,
+   "top3": 79.5,
+   "top1_sisa1": 32.8,
+   "top3_sisa1": 52.1
+  },
+  "lama, tanpa pembaruan": {
+   "top1": 64.5,
+   "top3": 85.3,
+   "top1_sisa1": 46.9,
+   "top3_sisa1": 66.1
+  },
+  "lama, dilatih ulang": {
+   "top1": 67.3,
+   "top3": 87.3,
+   "top1_sisa1": 50.4,
+   "top3_sisa1": 71.3
+  },
+  "baru": {
+   "top1": 70.3,
+   "top3": 88.8,
+   "top1_sisa1": 53.7,
+   "top3_sisa1": 75.0
+  }
+ }
+}
