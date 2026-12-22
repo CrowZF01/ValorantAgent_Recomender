@@ -141,7 +141,7 @@ export function Draft() {
         })}
       </nav>
 
-      <section className="hero" aria-label={`Best next pick on ${mapInfo.nama}`}>
+      <section className={`hero${picks.length >= 5 ? " is-full-team" : ""}`} aria-label={`Best next pick on ${mapInfo.nama}`}>
         <AnimatePresence initial={false}>
           <motion.img key={map} className="hero-map" src={mapArt(map)} alt="" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }}
             initial={reduced ? false : { opacity: 0, scale: 1.04 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }}
@@ -161,27 +161,26 @@ export function Draft() {
           )}
         </AnimatePresence>
 
+        {picks.length >= 5 && (
+          <ol className="hero-team" aria-label={`Your lineup on ${mapInfo.nama}`}>
+            {picks.map((id, i) => {
+              const a = agents[id];
+              return (
+                <motion.li key={id} style={{ "--role": ROLE_COLOR[a.peran], "--z": i === 2 ? 5 : 4 - Math.abs(i - 2) } as CSSProperties}
+                  initial={reduced ? false : { opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.5, ease: EASE, delay: reduced ? 0 : i * 0.08 }}>
+                  <img src={portrait(a.nama)} alt="" />
+                  <span className="hero-team-label"><b>{displayName(a.nama)}</b><small>{a.peran}</small></span>
+                </motion.li>
+              );
+            })}
+          </ol>
+        )}
         <div className={`hero-body${picks.length >= 5 ? " is-full" : ""}`}>
           <p className="hero-lead">{lead}</p>
           {!mapInfo.aktif && <p className="pool-note">{mapInfo.nama} is out of the pro map pool, so these picks rely on older games.</p>}
           {!ready ? <p className="muted">Loading {mapInfo.nama}</p> : picks.length >= 5 ? (
-            <>
-              <ol className="team" aria-label={`Your lineup on ${mapInfo.nama}`}>
-                {picks.map((id, i) => {
-                  const a = agents[id];
-                  return (
-                    <motion.li key={id} className="team-card" style={{ "--role": ROLE_COLOR[a.peran] } as CSSProperties}
-                      initial={reduced ? false : { opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }}
-                      transition={{ duration: 0.5, ease: EASE, delay: reduced ? 0 : i * 0.08 }}>
-                      <img src={portrait(a.nama)} alt="" />
-                      <span className="team-name">{displayName(a.nama)}</span>
-                      <span className="team-role">{a.peran}</span>
-                    </motion.li>
-                  );
-                })}
-              </ol>
-              <p className="hero-done">Click an agent in your lineup to swap it out, or copy the link to share this lineup.</p>
-            </>
+<p className="hero-done">Click an agent in your lineup to swap it out, or copy the link to share this lineup.</p>
           ) : (
             <>
               <ol className="ranks">
@@ -194,7 +193,7 @@ export function Draft() {
                         aria-pressed={i === focus}
                         aria-label={`Show ${displayName(a.nama)}, ranked ${i + 1}, ${Math.round(r.p * 100)} percent`}>
                         <span className="rank-n">{i + 1}</span>
-                        <span className="rank-name">{displayName(a.nama)}</span>
+                        <span className="rank-name" style={{ "--len": displayName(a.nama).length } as CSSProperties}>{displayName(a.nama)}</span>
                         {i === focus && <span className="rank-role">{a.peran}</span>}
                         <span className="rank-pct">{Math.round(r.p * 100)}%</span>
                       </button>

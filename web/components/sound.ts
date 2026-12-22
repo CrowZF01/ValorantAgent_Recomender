@@ -135,14 +135,22 @@ export function onSound(f: (v: boolean) => void) {
 // ---------------- Musik ambient ----------------
 const BPM = 84;
 const BEAT = 60 / BPM;
-// Progresi orisinal, 2 bar per akor: [bass, nada pad...] dalam nomor MIDI
-const CHORDS = [
-  [38, 50, 53, 57, 60, 64],
-  [34, 46, 50, 53, 57, 62],
-  [43, 46, 50, 53, 57, 62],
-  [45, 45, 50, 52, 57, 64],
+// Dua progresi orisinal (2 bar per akor) yang dipakai bergantian: [bass, nada pad...] dalam nomor MIDI
+const PROG = [
+  [[38, 50, 53, 57, 60, 64], [34, 46, 50, 53, 57, 62], [43, 46, 50, 53, 57, 62], [45, 45, 50, 52, 57, 64]],
+  [[38, 50, 53, 57, 62, 64], [41, 48, 53, 57, 60, 64], [36, 48, 52, 55, 59, 62], [45, 49, 52, 57, 61, 64]],
 ];
-const ARP = [0, 2, 4, 3, 1, 4, 2, 5];
+// Pola arpeggio berganti tiap putaran supaya tidak terdengar berulang
+const ARPS = [[0, 2, 4, 3, 1, 4, 2, 5], [4, 3, 2, 0, 2, 3, 4, 5], [0, 4, 2, 5, 1, 3, 2, 4]];
+// Bagian lagu per 8 bar: pad saja, + bass, + hi-hat & arpeggio, penuh, lalu jeda tipis
+const SECTIONS = [
+  { bass: false, hat: false, arp: false },
+  { bass: true, hat: false, arp: false },
+  { bass: true, hat: true, arp: true },
+  { bass: true, hat: true, arp: true },
+  { bass: false, hat: false, arp: true },
+  { bass: true, hat: true, arp: false },
+];
 const hz = (m: number) => 440 * 2 ** ((m - 69) / 12);
 
 let bus: GainNode | null = null;
@@ -228,14 +236,22 @@ function hat(a: AudioContext, t: number) {
 // Menjadwalkan nada sedikit di depan agar tempo tetap rapi
 function schedule() {
   const a = ctx!;
+  // Setelah tab kembali aktif, jangan menumpuk nada yang tertinggal
+  if (nextTime < a.currentTime - 0.2) nextTime = a.currentTime + 0.05;
   while (nextTime < a.currentTime + 0.4) {
-    const beat = step % 32;              // 8 bar per putaran
-    const chord = CHORDS[Math.floor(beat / 8)];
+    const bar = Math.floor(step / 4);
+    const cycle = Math.floor(bar / 8);            // satu putaran = 8 bar
+    const beat = step % 32;
+    const prog = PROG[cycle % 2 === 1 && cycle % 4 !== 3 ? 1 : 0];
+    const sec = SECTIONS[cycle % SECTIONS.length];
+    const arp = ARPS[cycle % ARPS.length];
+    const chord = prog[Math.floor(beat / 8)];
     if (beat % 8 === 0) pad(a, chord.slice(1), nextTime, BEAT * 8);
-    pluck(a, hz(chord[0] - 12), nextTime, BEAT * 0.9, beat % 4 === 0 ? 0.16 : 0.09, "sine");
-    hat(a, nextTime + BEAT / 2);
-    if (step >= 32 && beat % 2 === 1) {
-      const n = chord[1 + ARP[(step >> 1) % ARP.length]] + 12;
+    if (sec.bass) pluck(a, hz(chord[0] - 12), nextTime, BEAT * 0.9, beat % 4 === 0 ? 0.16 : 0.09, "sine");
+    else if (beat % 8 === 0) pluck(a, hz(chord[0] - 12), nextTime, BEAT * 3, 0.12, "sine");
+    if (sec.hat) hat(a, nextTime + BEAT / 2);
+    if (sec.arp && beat % 2 === 1) {
+      const n = chord[1 + arp[(step >> 1) % arp.length]] + 12;
       pluck(a, hz(n), nextTime + BEAT / 2, BEAT * 1.4, 0.035, "triangle", true);
     }
     nextTime += BEAT;
@@ -275,7 +291,7 @@ export function initMusic() {
   const vis = () => {
     if (!ctx) return;
     if (document.hidden) void ctx.suspend();
-    else if (on) void ctx.resume();
+    else if (on) { void ctx.resume(); if (playing) { clearInterval(timer); timer = window.setInterval(schedule, 100); } }
   };
   document.addEventListener("visibilitychange", vis);
   return () => {
