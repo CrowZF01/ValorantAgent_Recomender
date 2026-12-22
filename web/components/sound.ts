@@ -183,13 +183,13 @@ function pad(a: AudioContext, notes: number[], t: number, dur: number) {
   const f = a.createBiquadFilter();
   f.type = "lowpass";
   f.Q.value = 2;
-  f.frequency.setValueAtTime(500, t);
-  f.frequency.linearRampToValueAtTime(1300, t + dur * 0.5);
-  f.frequency.linearRampToValueAtTime(600, t + dur);
+  f.frequency.setValueAtTime(900, t);
+  f.frequency.linearRampToValueAtTime(2400, t + dur * 0.5);
+  f.frequency.linearRampToValueAtTime(1100, t + dur);
   const g = a.createGain();
   g.gain.setValueAtTime(0.0001, t);
-  g.gain.linearRampToValueAtTime(0.05, t + 1.6);
-  g.gain.setValueAtTime(0.05, t + dur - 1.2);
+  g.gain.linearRampToValueAtTime(0.075, t + 1.6);
+  g.gain.setValueAtTime(0.075, t + dur - 1.2);
   g.gain.linearRampToValueAtTime(0.0001, t + dur + 0.6);
   f.connect(g).connect(bus!);
   for (const n of notes) for (const det of [-7, 7]) {
@@ -227,7 +227,7 @@ function hat(a: AudioContext, t: number) {
   f.type = "highpass";
   f.frequency.value = 7000;
   const g = a.createGain();
-  g.gain.setValueAtTime(0.018, t);
+  g.gain.setValueAtTime(0.007, t);
   g.gain.exponentialRampToValueAtTime(0.0001, t + 0.05);
   s.connect(f).connect(g).connect(bus!);
   s.start(t);
@@ -247,12 +247,15 @@ function schedule() {
     const arp = ARPS[cycle % ARPS.length];
     const chord = prog[Math.floor(beat / 8)];
     if (beat % 8 === 0) pad(a, chord.slice(1), nextTime, BEAT * 8);
-    if (sec.bass) pluck(a, hz(chord[0] - 12), nextTime, BEAT * 0.9, beat % 4 === 0 ? 0.16 : 0.09, "sine");
-    else if (beat % 8 === 0) pluck(a, hz(chord[0] - 12), nextTime, BEAT * 3, 0.12, "sine");
-    if (sec.hat) hat(a, nextTime + BEAT / 2);
+    if (sec.bass) {
+      pluck(a, hz(chord[0]), nextTime, BEAT * 0.9, beat % 4 === 0 ? 0.16 : 0.1, "sine");
+      pluck(a, hz(chord[0] + 12), nextTime, BEAT * 0.5, beat % 4 === 0 ? 0.04 : 0.025, "triangle");
+    } else if (beat % 8 === 0) pluck(a, hz(chord[0]), nextTime, BEAT * 3, 0.13, "sine");
+    if (sec.hat && beat % 2 === 1) hat(a, nextTime + BEAT / 2);
     if (sec.arp && beat % 2 === 1) {
-      const n = chord[1 + arp[(step >> 1) % arp.length]] + 12;
-      pluck(a, hz(n), nextTime + BEAT / 2, BEAT * 1.4, 0.035, "triangle", true);
+      const pad = chord.length - 1;                 // jumlah nada pad (5)
+      const n = chord[1 + (arp[(step >> 1) % arp.length] % pad)] + 12;
+      pluck(a, hz(n), nextTime + BEAT / 2, BEAT * 1.4, 0.055, "triangle", true);
     }
     nextTime += BEAT;
     step++;
