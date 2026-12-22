@@ -23,3 +23,7 @@ desktop.ini
 # Dataset mentah 2021-2022 (>100 MB per file, tidak dipakai di pemodelan 2023-2026)
 vct_2021/
 vct_2022/
+
+# Catatan Markdown (README utama tetap ikut di GitHub)
+*.md
+!/README.md
