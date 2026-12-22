@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "npx serve out"
+    "start": "npx serve out",
+    "images": "node scripts/hd-images.mjs"
   },
   "dependencies": {
     "@fontsource/barlow": "^5.3.1",
@@ -19,6 +20,7 @@
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "sharp": "^0.34.5",
     "typescript": "^5"
   }
 }

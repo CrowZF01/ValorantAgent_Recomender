@@ -11,6 +11,7 @@ const ROLE_COLOR: Record<Role, string> = { Duelist: "#F59E5B", Initiator: "#5FD0
 const icon = (n: string) => `/img/icons/${n}.webp`;
 const portrait = (n: string) => `/img/portraits/${n}.webp`;
 const mapArt = (f: string) => `/img/maps/${f}.webp`;
+const mapThumb = (f: string) => `/img/maps/thumb/${f}.webp`;
 
 function listNames(names: string[]) {
   if (names.length < 2) return names.join("");
@@ -125,7 +126,7 @@ export function Draft() {
             <button key={m.file} className={`map-card${on ? " is-on" : ""}${m.aktif ? "" : " is-off"}`}
               aria-pressed={on} onPointerDown={ripple} onClick={() => setMap(m.file)}
               title={m.aktif ? `${m.komposisi.toLocaleString()} pro lineups` : "Not in the current pro map pool"}>
-              <img src={mapArt(m.file)} alt="" loading="lazy" />
+              <img src={mapThumb(m.file)} alt="" loading="lazy" />
               <span className="map-label">{m.nama}</span>
               {!m.aktif && <span className="map-off">Off pool</span>}
               {on && <motion.span layoutId="map-ink" className="map-ink" transition={SNAP} />}
