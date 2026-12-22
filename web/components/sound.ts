@@ -288,9 +288,16 @@ export function stopMusic() {
 
 /** Musik mulai setelah interaksi pertama, dan berhenti sementara saat tab disembunyikan. */
 export function initMusic() {
-  const first = () => { if (on) startMusic(); };
-  addEventListener("pointerdown", first, { once: true });
-  addEventListener("keydown", first, { once: true });
+  // Coba langsung putar saat halaman dibuka. Browser biasanya menahan suara sampai ada
+  // klik/tombol pertama; begitu itu terjadi, musik yang sudah disiapkan langsung jalan.
+  if (on) startMusic();
+  const first = () => {
+    if (!on) return;
+    if (ctx?.state === "suspended") void ctx.resume();
+    startMusic();
+  };
+  const events = ["pointerdown", "pointerup", "keydown", "touchend"] as const;
+  events.forEach((e) => addEventListener(e, first, { once: true }));
   const vis = () => {
     if (!ctx) return;
     if (document.hidden) void ctx.suspend();
@@ -298,8 +305,7 @@ export function initMusic() {
   };
   document.addEventListener("visibilitychange", vis);
   return () => {
-    removeEventListener("pointerdown", first);
-    removeEventListener("keydown", first);
+    events.forEach((e) => removeEventListener(e, first));
     document.removeEventListener("visibilitychange", vis);
   };
 }

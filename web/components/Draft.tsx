@@ -149,7 +149,7 @@ export function Draft() {
         </AnimatePresence>
         <div className="hero-shade" />
         <AnimatePresence initial={false} mode="popLayout">
-          <motion.p key={mapInfo.nama} className="hero-word" aria-hidden="true"
+          <motion.p key={mapInfo.nama} className="hero-word" aria-hidden="true" style={{ "--wlen": mapInfo.nama.length } as CSSProperties}
             initial={reduced ? false : { opacity: 0, y: -30 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 30 }}
             transition={{ duration: 0.5, ease: EASE }}>{mapInfo.nama}</motion.p>
         </AnimatePresence>
