@@ -1,0 +1,255 @@
+{
+ "catatan": "Bulan adalah perkiraan awal turnamen (mis. 6.5 = pertengahan Juni), karena data mentah tidak memuat tanggal. Ganti dengan tanggal pertandingan asli setelah data GRID tersedia.",
+ "turnamen": [
+  {
+   "turnamen": "Champions Tour 2023: Lock-In Sao Paulo",
+   "tahun": 2023,
+   "bulan": 2.0
+  },
+  {
+   "turnamen": "Champions Tour 2023: Americas League",
+   "tahun": 2023,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "Champions Tour 2023: EMEA League",
+   "tahun": 2023,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "Champions Tour 2023: Pacific League",
+   "tahun": 2023,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "Champions Tour 2023: Masters Tokyo",
+   "tahun": 2023,
+   "bulan": 6.5
+  },
+  {
+   "turnamen": "Champions Tour 2023: Americas Last Chance Qualifier",
+   "tahun": 2023,
+   "bulan": 7.5
+  },
+  {
+   "turnamen": "Champions Tour 2023: Champions China Qualifier",
+   "tahun": 2023,
+   "bulan": 7.5
+  },
+  {
+   "turnamen": "Champions Tour 2023: EMEA Last Chance Qualifier",
+   "tahun": 2023,
+   "bulan": 7.5
+  },
+  {
+   "turnamen": "Champions Tour 2023: Pacific Last Chance Qualifier",
+   "tahun": 2023,
+   "bulan": 7.5
+  },
+  {
+   "turnamen": "Valorant Champions 2023",
+   "tahun": 2023,
+   "bulan": 8.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: Americas Kickoff",
+   "tahun": 2024,
+   "bulan": 2.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: China Kickoff",
+   "tahun": 2024,
+   "bulan": 2.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: EMEA Kickoff",
+   "tahun": 2024,
+   "bulan": 2.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: Pacific Kickoff",
+   "tahun": 2024,
+   "bulan": 2.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: Masters Madrid",
+   "tahun": 2024,
+   "bulan": 3.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: Americas Stage 1",
+   "tahun": 2024,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: China Stage 1",
+   "tahun": 2024,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: EMEA Stage 1",
+   "tahun": 2024,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: Pacific Stage 1",
+   "tahun": 2024,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "Champions Tour 2024: Masters Shanghai",
+   "tahun": 2024,
+   "bulan": 5.8
+  },
+  {
+   "turnamen": "Champions Tour 2024: Americas Stage 2",
+   "tahun": 2024,
+   "bulan": 7.2
+  },
+  {
+   "turnamen": "Champions Tour 2024: China Stage 2",
+   "tahun": 2024,
+   "bulan": 7.2
+  },
+  {
+   "turnamen": "Champions Tour 2024: EMEA Stage 2",
+   "tahun": 2024,
+   "bulan": 7.2
+  },
+  {
+   "turnamen": "Champions Tour 2024: Pacific Stage 2",
+   "tahun": 2024,
+   "bulan": 7.2
+  },
+  {
+   "turnamen": "Valorant Champions 2024",
+   "tahun": 2024,
+   "bulan": 8.5
+  },
+  {
+   "turnamen": "VCT 2025: Americas Kickoff",
+   "tahun": 2025,
+   "bulan": 1.5
+  },
+  {
+   "turnamen": "VCT 2025: China Kickoff",
+   "tahun": 2025,
+   "bulan": 1.5
+  },
+  {
+   "turnamen": "VCT 2025: EMEA Kickoff",
+   "tahun": 2025,
+   "bulan": 1.5
+  },
+  {
+   "turnamen": "VCT 2025: Pacific Kickoff",
+   "tahun": 2025,
+   "bulan": 1.5
+  },
+  {
+   "turnamen": "Valorant Masters Bangkok 2025",
+   "tahun": 2025,
+   "bulan": 2.8
+  },
+  {
+   "turnamen": "VCT 2025: Americas Stage 1",
+   "tahun": 2025,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "VCT 2025: China Stage 1",
+   "tahun": 2025,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "VCT 2025: EMEA Stage 1",
+   "tahun": 2025,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "VCT 2025: Pacific Stage 1",
+   "tahun": 2025,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "Valorant Masters Toronto 2025",
+   "tahun": 2025,
+   "bulan": 6.5
+  },
+  {
+   "turnamen": "VCT 2025: Americas Stage 2",
+   "tahun": 2025,
+   "bulan": 8.0
+  },
+  {
+   "turnamen": "VCT 2025: China Stage 2",
+   "tahun": 2025,
+   "bulan": 8.0
+  },
+  {
+   "turnamen": "VCT 2025: EMEA Stage 2",
+   "tahun": 2025,
+   "bulan": 8.0
+  },
+  {
+   "turnamen": "VCT 2025: Pacific Stage 2",
+   "tahun": 2025,
+   "bulan": 8.0
+  },
+  {
+   "turnamen": "Valorant Champions 2025",
+   "tahun": 2025,
+   "bulan": 9.6
+  },
+  {
+   "turnamen": "VCT 2026: Americas Kickoff",
+   "tahun": 2026,
+   "bulan": 1.5
+  },
+  {
+   "turnamen": "VCT 2026: China Kickoff",
+   "tahun": 2026,
+   "bulan": 1.5
+  },
+  {
+   "turnamen": "VCT 2026: EMEA Kickoff",
+   "tahun": 2026,
+   "bulan": 1.5
+  },
+  {
+   "turnamen": "VCT 2026: Pacific Kickoff",
+   "tahun": 2026,
+   "bulan": 1.5
+  },
+  {
+   "turnamen": "Valorant Masters Santiago 2026",
+   "tahun": 2026,
+   "bulan": 3.0
+  },
+  {
+   "turnamen": "VCT 2026: Americas Stage 1",
+   "tahun": 2026,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "VCT 2026: China Stage 1",
+   "tahun": 2026,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "VCT 2026: EMEA Stage 1",
+   "tahun": 2026,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "VCT 2026: Pacific Stage 1",
+   "tahun": 2026,
+   "bulan": 4.5
+  },
+  {
+   "turnamen": "Valorant Masters London 2026",
+   "tahun": 2026,
+   "bulan": 6.5
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+import numpy as np
+import pandas as pd
+import pytest
+
+from pipeline import data, evaluasi, model
+from pipeline.fitur import Fitur
+
+AGENTS = ["jett", "omen", "sova", "cypher", "raze", "viper", "fade"]
+ROLE = dict(zip(AGENTS, ["Duelist", "Controller", "Initiator", "Sentinel", "Duelist", "Controller", "Initiator"]))
+PERAN = ["Duelist", "Initiator", "Controller", "Sentinel"]
+MAPS = ["Ascent", "Bind"]
+
+
+@pytest.fixture
+def fitur():
+    return Fitur(AGENTS, MAPS, PERAN, ROLE)
+
+
+def komposisi(*baris):
+    return pd.DataFrame([{"Tournament": "T", "Stage": "S", "Match Type": "R", "Match Name": f"M{i}", "Map": m,
+                          "Team": "A", "agents": a, "bulan": b} for i, (m, a, b) in enumerate(baris)])
+
+
+A = ["jett", "omen", "sova", "cypher", "raze"]
+B = ["jett", "viper", "fade", "cypher", "raze"]
+
+
+def test_situasi_lengkap_dan_konsisten(fitur):
+    X, sisa = fitur.buat_situasi(komposisi(("Bind", A, 1), ("Ascent", B, 1)))
+    assert X.shape == (62, 2 + 7 + 1 + 4)
+    tahu = fitur.sudah_dipilih(X)
+    assert not (tahu & sisa).any()                              # jawaban tidak pernah bocor ke fitur
+    assert ((tahu | sisa).sum(axis=1) == 5).all()
+    assert (fitur.jumlah_diketahui(X) == tahu.sum(axis=1)).all()
+    assert (X[:, -4:].sum(axis=1) == tahu.sum(axis=1)).all()    # hitungan peran cocok
+    assert X[:31, 1].all() and X[31:, 0].all()
+
+
+def test_bobot_waktu():
+    w = model.bobot_waktu([0, 3, 6], 6, 3)
+    assert w[2] / w[1] == pytest.approx(2) and w[1] / w[0] == pytest.approx(2)
+    assert w.mean() == pytest.approx(1)
+    assert (model.bobot_waktu([0, 5], 6, None) == 1).all()
+    with pytest.raises(ValueError):
+        model.bobot_waktu([7], 6, 3)                            # data masa depan ditolak
+
+
+def test_model_condong_ke_data_baru(fitur):
+    komp = komposisi(*[("Bind", A, 0)] * 30, *[("Bind", B, 12)] * 30)
+    X, _ = fitur.buat_situasi(komposisi(("Bind", B, 12)))
+    P = model.skor_model(model.latih(fitur, komp, 13), fitur, X[:1])
+    assert P[0, AGENTS.index("viper")] > P[0, AGENTS.index("omen")]
+    assert P.sum() == pytest.approx(1)
+
+
+def test_agent_terpilih_tidak_direkomendasikan(fitur):
+    komp = komposisi(*[("Bind", A, 0)] * 20)
+    X, _ = fitur.buat_situasi(komp[:1])
+    P = model.skor_model(model.latih(fitur, komp, 1), fitur, X)
+    assert (P[fitur.sudah_dipilih(X)] == 0).all()
+
+
+@pytest.mark.parametrize("rusak, pesan", [
+    (komposisi(("Bind", ["jett"] * 5, 1)), "5 agent berbeda"),
+    (komposisi(("Bind", A[:4] + ["baru"], 1)), "agent tidak dikenal"),
+    (komposisi(("MapBaru", A, 1)), "map tidak dikenal"),
+    (pd.concat([komposisi(("Bind", A, 1))] * 2), "dua kali"),
+])
+def test_data_rusak_ditolak(rusak, pesan):
+    with pytest.raises(data.DataTidakValid, match=pesan):
+        data.periksa(rusak, AGENTS, MAPS)
+
+
+def test_data_berkurang_ditolak():
+    with pytest.raises(data.DataTidakValid, match="turun"):
+        data.periksa(komposisi(("Bind", A, 1)), AGENTS, MAPS, minimal=2)
+
+
+def test_syarat_terbit():
+    pop = {"top3": .78}
+    assert evaluasi.boleh_terbit({"top3": .87}, {"top3": .875}, pop)[0]
+    assert not evaluasi.boleh_terbit({"top3": .85}, {"top3": .87}, pop)[0]
+    assert not evaluasi.boleh_terbit({"top3": .77}, {"top3": .77}, pop)[0]
+
+
+@pytest.mark.skipif(not (data.AKAR / "vct_2026").exists(), reason="data mentah tidak tersedia")
+def test_sama_dengan_hasil_notebook():
+    komp = data.baca_komposisi()
+    lama = pd.read_csv(data.AKAR / "hasil" / "komposisi_valid_2023_2026.csv", keep_default_na=False)
+    lama = lama[(lama["Stage"] != "Showmatch") & (lama["Match Type"] != "All-Star Match")]
+    kunci = lambda d, ag: sorted(zip(*(d[k] for k in data.KUNCI), ag))
+    assert kunci(komp, komp["agents"].map(tuple)) == kunci(lama, lama["agents"].str.split("|").map(tuple))
