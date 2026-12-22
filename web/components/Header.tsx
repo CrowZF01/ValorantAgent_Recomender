@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { loadMeta, type Meta } from "@/lib/model";
-import { onSound, setSound, soundOn } from "./sound";
+import { initMusic, onSound, setSound, soundOn } from "./sound";
 
 function ago(iso: string) {
   const days = Math.floor((Date.now() - new Date(iso).getTime()) / 864e5);
@@ -16,6 +16,7 @@ export function Header() {
   useEffect(() => { loadMeta().then(setMeta, () => {}); }, []);
   const [sound, setSoundState] = useState(true);
   useEffect(() => { setSoundState(soundOn()); return onSound(setSoundState); }, []);
+  useEffect(() => initMusic(), []);
   const link = (href: string, label: string) => {
     const on = path === href || (href !== "/" && path.startsWith(href));
     return <Link href={href} className={`nav-link${on ? " is-on" : ""}`} aria-current={on ? "page" : undefined}>{label}</Link>;

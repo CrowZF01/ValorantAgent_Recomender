@@ -73,9 +73,8 @@ export function Draft() {
     if (picks.includes(id)) { sfx.remove(); setPicks(picks.filter((x) => x !== id)); return; }
     if (picks.length >= 5) return;
     sfx.lock();
-    if (meta) sfx.voice(meta.agent[id].nama);
     setPicks([...picks, id]);
-  }, [meta, picks]);
+  }, [picks]);
 
   const complete = () => {
     if (!ready || filling) return;
@@ -133,7 +132,7 @@ export function Draft() {
             <button key={m.file} className={`map-card${on ? " is-on" : ""}${m.aktif ? "" : " is-off"}`}
               aria-pressed={on} onPointerEnter={sfx.hover} onPointerDown={ripple} onClick={() => { if (m.file !== map) sfx.map(); setMap(m.file); }}
               title={m.aktif ? `${m.komposisi.toLocaleString()} pro lineups` : "Not in the current pro map pool"}>
-              <img src={mapThumb(m.file)} alt="" loading="lazy" />
+              <img src={mapThumb(m.file)} alt="" loading="lazy" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }} />
               <span className="map-label">{m.nama}</span>
               {!m.aktif && <span className="map-off">Off pool</span>}
               {on && <motion.span layoutId="map-ink" className="map-ink" transition={SNAP} />}
@@ -144,7 +143,7 @@ export function Draft() {
 
       <section className="hero" aria-label={`Best next pick on ${mapInfo.nama}`}>
         <AnimatePresence initial={false}>
-          <motion.img key={map} className="hero-map" src={mapArt(map)} alt=""
+          <motion.img key={map} className="hero-map" src={mapArt(map)} alt="" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }}
             initial={reduced ? false : { opacity: 0, scale: 1.04 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }}
             transition={{ duration: 0.6, ease: EASE }} />
         </AnimatePresence>

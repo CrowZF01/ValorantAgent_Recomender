@@ -27,3 +27,6 @@ vct_2022/
 # Catatan Markdown (README utama tetap ikut di GitHub)
 *.md
 !/README.md
+
+# Cadangan data sebelum update
+_data_lama/

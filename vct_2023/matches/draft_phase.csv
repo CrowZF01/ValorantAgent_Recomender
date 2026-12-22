@@ -5,12 +5,12 @@ Valorant Champions 2023,Group Stage,Opening (D),Team Liquid vs Natus Vincere,Nat
 Valorant Champions 2023,Group Stage,Opening (D),Team Liquid vs Natus Vincere,Team Liquid,pick,Bind
 Valorant Champions 2023,Group Stage,Opening (D),Team Liquid vs Natus Vincere,Natus Vincere,ban,Lotus
 Valorant Champions 2023,Group Stage,Opening (D),Team Liquid vs Natus Vincere,Team Liquid,ban,Ascent
-Valorant Champions 2023,Group Stage,Opening (D),DRX vs LOUD,LOUD,ban,Fracture
-Valorant Champions 2023,Group Stage,Opening (D),DRX vs LOUD,DRX,ban,Bind
-Valorant Champions 2023,Group Stage,Opening (D),DRX vs LOUD,LOUD,pick,Lotus
-Valorant Champions 2023,Group Stage,Opening (D),DRX vs LOUD,DRX,pick,Split
-Valorant Champions 2023,Group Stage,Opening (D),DRX vs LOUD,LOUD,ban,Haven
-Valorant Champions 2023,Group Stage,Opening (D),DRX vs LOUD,DRX,ban,Pearl
+Valorant Champions 2023,Group Stage,Opening (D),KIWOOM DRX vs LOUD,LOUD,ban,Fracture
+Valorant Champions 2023,Group Stage,Opening (D),KIWOOM DRX vs LOUD,KIWOOM DRX,ban,Bind
+Valorant Champions 2023,Group Stage,Opening (D),KIWOOM DRX vs LOUD,LOUD,pick,Lotus
+Valorant Champions 2023,Group Stage,Opening (D),KIWOOM DRX vs LOUD,KIWOOM DRX,pick,Split
+Valorant Champions 2023,Group Stage,Opening (D),KIWOOM DRX vs LOUD,LOUD,ban,Haven
+Valorant Champions 2023,Group Stage,Opening (D),KIWOOM DRX vs LOUD,KIWOOM DRX,ban,Pearl
 Valorant Champions 2023,Group Stage,Opening (B),FUT Esports vs T1,T1,ban,Split
 Valorant Champions 2023,Group Stage,Opening (B),FUT Esports vs T1,FUT Esports,ban,Fracture
 Valorant Champions 2023,Group Stage,Opening (B),FUT Esports vs T1,T1,pick,Pearl
@@ -23,18 +23,18 @@ Valorant Champions 2023,Group Stage,Opening (B),Evil Geniuses vs FunPlus Phoenix
 Valorant Champions 2023,Group Stage,Opening (B),Evil Geniuses vs FunPlus Phoenix,FunPlus Phoenix,pick,Pearl
 Valorant Champions 2023,Group Stage,Opening (B),Evil Geniuses vs FunPlus Phoenix,Evil Geniuses,ban,Haven
 Valorant Champions 2023,Group Stage,Opening (B),Evil Geniuses vs FunPlus Phoenix,FunPlus Phoenix,ban,Split
-Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs DRX,Natus Vincere,ban,Haven
-Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs DRX,DRX,ban,Pearl
-Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs DRX,Natus Vincere,pick,Bind
-Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs DRX,DRX,pick,Split
-Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs DRX,Natus Vincere,ban,Ascent
-Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs DRX,DRX,ban,Fracture
-Valorant Champions 2023,Group Stage,Opening (C),NRG Esports vs Bilibili Gaming,Bilibili Gaming,ban,Haven
-Valorant Champions 2023,Group Stage,Opening (C),NRG Esports vs Bilibili Gaming,NRG Esports,ban,Ascent
-Valorant Champions 2023,Group Stage,Opening (C),NRG Esports vs Bilibili Gaming,Bilibili Gaming,pick,Lotus
-Valorant Champions 2023,Group Stage,Opening (C),NRG Esports vs Bilibili Gaming,NRG Esports,pick,Split
-Valorant Champions 2023,Group Stage,Opening (C),NRG Esports vs Bilibili Gaming,Bilibili Gaming,ban,Bind
-Valorant Champions 2023,Group Stage,Opening (C),NRG Esports vs Bilibili Gaming,NRG Esports,ban,Fracture
+Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs KIWOOM DRX,Natus Vincere,ban,Haven
+Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs KIWOOM DRX,KIWOOM DRX,ban,Pearl
+Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs KIWOOM DRX,Natus Vincere,pick,Bind
+Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs KIWOOM DRX,KIWOOM DRX,pick,Split
+Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs KIWOOM DRX,Natus Vincere,ban,Ascent
+Valorant Champions 2023,Group Stage,Winner's (D),Natus Vincere vs KIWOOM DRX,KIWOOM DRX,ban,Fracture
+Valorant Champions 2023,Group Stage,Opening (C),NRG vs Bilibili Gaming,Bilibili Gaming,ban,Haven
+Valorant Champions 2023,Group Stage,Opening (C),NRG vs Bilibili Gaming,Mega Minors,ban,Ascent
+Valorant Champions 2023,Group Stage,Opening (C),NRG vs Bilibili Gaming,Bilibili Gaming,pick,Lotus
+Valorant Champions 2023,Group Stage,Opening (C),NRG vs Bilibili Gaming,Mega Minors,pick,Split
+Valorant Champions 2023,Group Stage,Opening (C),NRG vs Bilibili Gaming,Bilibili Gaming,ban,Bind
+Valorant Champions 2023,Group Stage,Opening (C),NRG vs Bilibili Gaming,Mega Minors,ban,Fracture
 Valorant Champions 2023,Group Stage,Opening (C),FNATIC vs ZETA DIVISION,ZETA DIVISION,ban,Bind
 Valorant Champions 2023,Group Stage,Opening (C),FNATIC vs ZETA DIVISION,FNATIC,ban,Pearl
 Valorant Champions 2023,Group Stage,Opening (C),FNATIC vs ZETA DIVISION,ZETA DIVISION,pick,Fracture
@@ -89,12 +89,12 @@ Valorant Champions 2023,Group Stage,Elimination (A),KRÜ Esports vs Giants Gamin
 Valorant Champions 2023,Group Stage,Elimination (A),KRÜ Esports vs Giants Gaming,Giants Gaming,pick,Pearl
 Valorant Champions 2023,Group Stage,Elimination (A),KRÜ Esports vs Giants Gaming,KRÜ Esports,ban,Haven
 Valorant Champions 2023,Group Stage,Elimination (A),KRÜ Esports vs Giants Gaming,Giants Gaming,ban,Bind
-Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG Esports,ZETA DIVISION,ban,Pearl
-Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG Esports,NRG Esports,ban,Fracture
-Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG Esports,ZETA DIVISION,pick,Bind
-Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG Esports,NRG Esports,pick,Haven
-Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG Esports,ZETA DIVISION,ban,Ascent
-Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG Esports,NRG Esports,ban,Lotus
+Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG,ZETA DIVISION,ban,Pearl
+Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG,Mega Minors,ban,Fracture
+Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG,ZETA DIVISION,pick,Bind
+Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG,Mega Minors,pick,Haven
+Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG,ZETA DIVISION,ban,Ascent
+Valorant Champions 2023,Group Stage,Elimination (C),ZETA DIVISION vs NRG,Mega Minors,ban,Lotus
 Valorant Champions 2023,Group Stage,Decider (D),Natus Vincere vs LOUD,Natus Vincere,ban,Haven
 Valorant Champions 2023,Group Stage,Decider (D),Natus Vincere vs LOUD,LOUD,ban,Fracture
 Valorant Champions 2023,Group Stage,Decider (D),Natus Vincere vs LOUD,Natus Vincere,pick,Pearl
@@ -113,12 +113,12 @@ Valorant Champions 2023,Group Stage,Decider (A),EDward Gaming vs Giants Gaming,G
 Valorant Champions 2023,Group Stage,Decider (A),EDward Gaming vs Giants Gaming,EDward Gaming,pick,Fracture
 Valorant Champions 2023,Group Stage,Decider (A),EDward Gaming vs Giants Gaming,Giants Gaming,ban,Haven
 Valorant Champions 2023,Group Stage,Decider (A),EDward Gaming vs Giants Gaming,EDward Gaming,ban,Ascent
-Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG Esports,NRG Esports,ban,Split
-Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG Esports,Bilibili Gaming,ban,Haven
-Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG Esports,NRG Esports,pick,Bind
-Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG Esports,Bilibili Gaming,pick,Ascent
-Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG Esports,NRG Esports,ban,Pearl
-Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG Esports,Bilibili Gaming,ban,Fracture
+Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG,Mega Minors,ban,Split
+Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG,Bilibili Gaming,ban,Haven
+Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG,Mega Minors,pick,Bind
+Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG,Bilibili Gaming,pick,Ascent
+Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG,Mega Minors,ban,Pearl
+Valorant Champions 2023,Group Stage,Decider (C),Bilibili Gaming vs NRG,Bilibili Gaming,ban,Fracture
 Valorant Champions 2023,Playoffs,Upper Quarterfinals,FNATIC vs LOUD,LOUD,ban,Fracture
 Valorant Champions 2023,Playoffs,Upper Quarterfinals,FNATIC vs LOUD,FNATIC,ban,Pearl
 Valorant Champions 2023,Playoffs,Upper Quarterfinals,FNATIC vs LOUD,LOUD,pick,Ascent
@@ -131,12 +131,12 @@ Valorant Champions 2023,Playoffs,Upper Quarterfinals,Paper Rex vs FUT Esports,FU
 Valorant Champions 2023,Playoffs,Upper Quarterfinals,Paper Rex vs FUT Esports,Paper Rex,pick,Pearl
 Valorant Champions 2023,Playoffs,Upper Quarterfinals,Paper Rex vs FUT Esports,FUT Esports,ban,Bind
 Valorant Champions 2023,Playoffs,Upper Quarterfinals,Paper Rex vs FUT Esports,Paper Rex,ban,Lotus
-Valorant Champions 2023,Playoffs,Upper Quarterfinals,DRX vs Bilibili Gaming,Bilibili Gaming,ban,Fracture
-Valorant Champions 2023,Playoffs,Upper Quarterfinals,DRX vs Bilibili Gaming,DRX,ban,Bind
-Valorant Champions 2023,Playoffs,Upper Quarterfinals,DRX vs Bilibili Gaming,Bilibili Gaming,pick,Lotus
-Valorant Champions 2023,Playoffs,Upper Quarterfinals,DRX vs Bilibili Gaming,DRX,pick,Haven
-Valorant Champions 2023,Playoffs,Upper Quarterfinals,DRX vs Bilibili Gaming,Bilibili Gaming,ban,Split
-Valorant Champions 2023,Playoffs,Upper Quarterfinals,DRX vs Bilibili Gaming,DRX,ban,Ascent
+Valorant Champions 2023,Playoffs,Upper Quarterfinals,KIWOOM DRX vs Bilibili Gaming,Bilibili Gaming,ban,Fracture
+Valorant Champions 2023,Playoffs,Upper Quarterfinals,KIWOOM DRX vs Bilibili Gaming,KIWOOM DRX,ban,Bind
+Valorant Champions 2023,Playoffs,Upper Quarterfinals,KIWOOM DRX vs Bilibili Gaming,Bilibili Gaming,pick,Lotus
+Valorant Champions 2023,Playoffs,Upper Quarterfinals,KIWOOM DRX vs Bilibili Gaming,KIWOOM DRX,pick,Haven
+Valorant Champions 2023,Playoffs,Upper Quarterfinals,KIWOOM DRX vs Bilibili Gaming,Bilibili Gaming,ban,Split
+Valorant Champions 2023,Playoffs,Upper Quarterfinals,KIWOOM DRX vs Bilibili Gaming,KIWOOM DRX,ban,Ascent
 Valorant Champions 2023,Playoffs,Upper Quarterfinals,Evil Geniuses vs EDward Gaming,EDward Gaming,ban,Fracture
 Valorant Champions 2023,Playoffs,Upper Quarterfinals,Evil Geniuses vs EDward Gaming,Evil Geniuses,ban,Haven
 Valorant Champions 2023,Playoffs,Upper Quarterfinals,Evil Geniuses vs EDward Gaming,EDward Gaming,pick,Split
@@ -161,24 +161,24 @@ Valorant Champions 2023,Playoffs,Upper Semifinals,LOUD vs Paper Rex,LOUD,pick,Lo
 Valorant Champions 2023,Playoffs,Upper Semifinals,LOUD vs Paper Rex,Paper Rex,pick,Split
 Valorant Champions 2023,Playoffs,Upper Semifinals,LOUD vs Paper Rex,LOUD,ban,Bind
 Valorant Champions 2023,Playoffs,Upper Semifinals,LOUD vs Paper Rex,Paper Rex,ban,Ascent
-Valorant Champions 2023,Playoffs,Upper Semifinals,DRX vs Evil Geniuses,Evil Geniuses,ban,Haven
-Valorant Champions 2023,Playoffs,Upper Semifinals,DRX vs Evil Geniuses,DRX,ban,Ascent
-Valorant Champions 2023,Playoffs,Upper Semifinals,DRX vs Evil Geniuses,Evil Geniuses,pick,Fracture
-Valorant Champions 2023,Playoffs,Upper Semifinals,DRX vs Evil Geniuses,DRX,pick,Lotus
-Valorant Champions 2023,Playoffs,Upper Semifinals,DRX vs Evil Geniuses,Evil Geniuses,ban,Bind
-Valorant Champions 2023,Playoffs,Upper Semifinals,DRX vs Evil Geniuses,DRX,ban,Pearl
+Valorant Champions 2023,Playoffs,Upper Semifinals,KIWOOM DRX vs Evil Geniuses,Evil Geniuses,ban,Haven
+Valorant Champions 2023,Playoffs,Upper Semifinals,KIWOOM DRX vs Evil Geniuses,KIWOOM DRX,ban,Ascent
+Valorant Champions 2023,Playoffs,Upper Semifinals,KIWOOM DRX vs Evil Geniuses,Evil Geniuses,pick,Fracture
+Valorant Champions 2023,Playoffs,Upper Semifinals,KIWOOM DRX vs Evil Geniuses,KIWOOM DRX,pick,Lotus
+Valorant Champions 2023,Playoffs,Upper Semifinals,KIWOOM DRX vs Evil Geniuses,Evil Geniuses,ban,Bind
+Valorant Champions 2023,Playoffs,Upper Semifinals,KIWOOM DRX vs Evil Geniuses,KIWOOM DRX,ban,Pearl
 Valorant Champions 2023,Playoffs,Lower Round 2,LOUD vs EDward Gaming,EDward Gaming,ban,Lotus
 Valorant Champions 2023,Playoffs,Lower Round 2,LOUD vs EDward Gaming,LOUD,ban,Fracture
 Valorant Champions 2023,Playoffs,Lower Round 2,LOUD vs EDward Gaming,EDward Gaming,pick,Bind
 Valorant Champions 2023,Playoffs,Lower Round 2,LOUD vs EDward Gaming,LOUD,pick,Ascent
 Valorant Champions 2023,Playoffs,Lower Round 2,LOUD vs EDward Gaming,EDward Gaming,ban,Pearl
 Valorant Champions 2023,Playoffs,Lower Round 2,LOUD vs EDward Gaming,LOUD,ban,Split
-Valorant Champions 2023,Playoffs,Lower Round 2,DRX vs FNATIC,FNATIC,ban,Pearl
-Valorant Champions 2023,Playoffs,Lower Round 2,DRX vs FNATIC,DRX,ban,Lotus
-Valorant Champions 2023,Playoffs,Lower Round 2,DRX vs FNATIC,FNATIC,pick,Bind
-Valorant Champions 2023,Playoffs,Lower Round 2,DRX vs FNATIC,DRX,pick,Haven
-Valorant Champions 2023,Playoffs,Lower Round 2,DRX vs FNATIC,FNATIC,ban,Ascent
-Valorant Champions 2023,Playoffs,Lower Round 2,DRX vs FNATIC,DRX,ban,Fracture
+Valorant Champions 2023,Playoffs,Lower Round 2,KIWOOM DRX vs FNATIC,FNATIC,ban,Pearl
+Valorant Champions 2023,Playoffs,Lower Round 2,KIWOOM DRX vs FNATIC,KIWOOM DRX,ban,Lotus
+Valorant Champions 2023,Playoffs,Lower Round 2,KIWOOM DRX vs FNATIC,FNATIC,pick,Bind
+Valorant Champions 2023,Playoffs,Lower Round 2,KIWOOM DRX vs FNATIC,KIWOOM DRX,pick,Haven
+Valorant Champions 2023,Playoffs,Lower Round 2,KIWOOM DRX vs FNATIC,FNATIC,ban,Ascent
+Valorant Champions 2023,Playoffs,Lower Round 2,KIWOOM DRX vs FNATIC,KIWOOM DRX,ban,Fracture
 Valorant Champions 2023,Playoffs,Upper Final,Paper Rex vs Evil Geniuses,Evil Geniuses,ban,Split
 Valorant Champions 2023,Playoffs,Upper Final,Paper Rex vs Evil Geniuses,Paper Rex,ban,Fracture
 Valorant Champions 2023,Playoffs,Upper Final,Paper Rex vs Evil Geniuses,Evil Geniuses,pick,Ascent
@@ -305,24 +305,24 @@ Champions Tour 2023: EMEA Last Chance Qualifier,Playoffs,Grand Final,Giants Gami
 Champions Tour 2023: EMEA Last Chance Qualifier,Playoffs,Grand Final,Giants Gaming vs Natus Vincere,Natus Vincere,pick,Lotus
 Champions Tour 2023: EMEA Last Chance Qualifier,Playoffs,Grand Final,Giants Gaming vs Natus Vincere,Giants Gaming,pick,Haven
 Champions Tour 2023: EMEA Last Chance Qualifier,Playoffs,Grand Final,Giants Gaming vs Natus Vincere,Natus Vincere,pick,Ascent
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,Talon Esports vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Haven
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,Talon Esports vs DetonatioN FocusMe,Talon Esports,ban,Split
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,Talon Esports vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Fracture
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,Talon Esports vs DetonatioN FocusMe,Talon Esports,pick,Ascent
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,Talon Esports vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Lotus
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,Talon Esports vs DetonatioN FocusMe,Talon Esports,ban,Bind
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,TALON vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Haven
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,TALON vs DetonatioN FocusMe,TALON,ban,Split
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,TALON vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Fracture
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,TALON vs DetonatioN FocusMe,TALON,pick,Ascent
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,TALON vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Lotus
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Round 1,TALON vs DetonatioN FocusMe,TALON,ban,Bind
 Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Rex Regum Qeon vs Global Esports,Global Esports,ban,Haven
 Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Rex Regum Qeon vs Global Esports,Rex Regum Qeon,ban,Lotus
 Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Rex Regum Qeon vs Global Esports,Global Esports,pick,Split
 Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Rex Regum Qeon vs Global Esports,Rex Regum Qeon,pick,Ascent
 Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Rex Regum Qeon vs Global Esports,Global Esports,ban,Fracture
 Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Rex Regum Qeon vs Global Esports,Rex Regum Qeon,ban,Pearl
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs Talon Esports,Talon Esports,ban,Bind
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs Talon Esports,Gen.G,ban,Fracture
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs Talon Esports,Talon Esports,pick,Pearl
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs Talon Esports,Gen.G,pick,Split
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs Talon Esports,Talon Esports,ban,Ascent
-Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs Talon Esports,Gen.G,ban,Lotus
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs TALON,TALON,ban,Bind
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs TALON,Gen.G,ban,Fracture
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs TALON,TALON,pick,Pearl
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs TALON,Gen.G,pick,Split
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs TALON,TALON,ban,Ascent
+Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Quarterfinals,Gen.G vs TALON,Gen.G,ban,Lotus
 Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Semifinals,ZETA DIVISION vs Rex Regum Qeon,Rex Regum Qeon,ban,Lotus
 Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Semifinals,ZETA DIVISION vs Rex Regum Qeon,ZETA DIVISION,ban,Bind
 Champions Tour 2023: Pacific Last Chance Qualifier,Main Event,Upper Semifinals,ZETA DIVISION vs Rex Regum Qeon,Rex Regum Qeon,pick,Haven
@@ -582,36 +582,36 @@ Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),FUT Esports vs Evil G
 Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),FUT Esports vs Evil Geniuses,FUT Esports,pick,Lotus
 Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),FUT Esports vs Evil Geniuses,Evil Geniuses,ban,Haven
 Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),FUT Esports vs Evil Geniuses,FUT Esports,ban,Ascent
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),DRX vs Attacking Soul Esports,Attacking Soul Esports,ban,Split
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),DRX vs Attacking Soul Esports,DRX,ban,Lotus
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),DRX vs Attacking Soul Esports,Attacking Soul Esports,pick,Fracture
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),DRX vs Attacking Soul Esports,DRX,pick,Pearl
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),DRX vs Attacking Soul Esports,Attacking Soul Esports,ban,Bind
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),DRX vs Attacking Soul Esports,DRX,ban,Haven
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),KIWOOM DRX vs Attacking Soul Esports,Attacking Soul Esports,ban,Split
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),KIWOOM DRX vs Attacking Soul Esports,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),KIWOOM DRX vs Attacking Soul Esports,Attacking Soul Esports,pick,Fracture
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),KIWOOM DRX vs Attacking Soul Esports,KIWOOM DRX,pick,Pearl
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),KIWOOM DRX vs Attacking Soul Esports,Attacking Soul Esports,ban,Bind
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (B),KIWOOM DRX vs Attacking Soul Esports,KIWOOM DRX,ban,Haven
 Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),EDward Gaming vs T1,T1,ban,Split
 Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),EDward Gaming vs T1,EDward Gaming,ban,Ascent
 Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),EDward Gaming vs T1,T1,pick,Fracture
 Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),EDward Gaming vs T1,EDward Gaming,pick,Haven
 Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),EDward Gaming vs T1,T1,ban,Bind
 Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),EDward Gaming vs T1,EDward Gaming,ban,Lotus
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG Esports vs Natus Vincere,Natus Vincere,ban,Haven
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG Esports vs Natus Vincere,NRG Esports,ban,Fracture
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG Esports vs Natus Vincere,Natus Vincere,pick,Ascent
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG Esports vs Natus Vincere,NRG Esports,pick,Lotus
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG Esports vs Natus Vincere,Natus Vincere,ban,Bind
-Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG Esports vs Natus Vincere,NRG Esports,ban,Pearl
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),DRX vs Evil Geniuses,Evil Geniuses,ban,Bind
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),DRX vs Evil Geniuses,DRX,ban,Lotus
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),DRX vs Evil Geniuses,Evil Geniuses,pick,Fracture
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),DRX vs Evil Geniuses,DRX,pick,Ascent
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),DRX vs Evil Geniuses,Evil Geniuses,ban,Haven
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),DRX vs Evil Geniuses,DRX,ban,Split
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG Esports vs T1,T1,ban,Split
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG Esports vs T1,NRG Esports,ban,Fracture
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG Esports vs T1,T1,pick,Lotus
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG Esports vs T1,NRG Esports,pick,Bind
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG Esports vs T1,T1,ban,Haven
-Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG Esports vs T1,NRG Esports,ban,Ascent
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG vs Natus Vincere,Natus Vincere,ban,Haven
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG vs Natus Vincere,Mega Minors,ban,Fracture
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG vs Natus Vincere,Natus Vincere,pick,Ascent
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG vs Natus Vincere,Mega Minors,pick,Lotus
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG vs Natus Vincere,Natus Vincere,ban,Bind
+Champions Tour 2023: Masters Tokyo,Group Stage,Opening (A),NRG vs Natus Vincere,Mega Minors,ban,Pearl
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),KIWOOM DRX vs Evil Geniuses,Evil Geniuses,ban,Bind
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),KIWOOM DRX vs Evil Geniuses,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),KIWOOM DRX vs Evil Geniuses,Evil Geniuses,pick,Fracture
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),KIWOOM DRX vs Evil Geniuses,KIWOOM DRX,pick,Ascent
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),KIWOOM DRX vs Evil Geniuses,Evil Geniuses,ban,Haven
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (B),KIWOOM DRX vs Evil Geniuses,KIWOOM DRX,ban,Split
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG vs T1,T1,ban,Split
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG vs T1,Mega Minors,ban,Fracture
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG vs T1,T1,pick,Lotus
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG vs T1,Mega Minors,pick,Bind
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG vs T1,T1,ban,Haven
+Champions Tour 2023: Masters Tokyo,Group Stage,Winner's (A),NRG vs T1,Mega Minors,ban,Ascent
 Champions Tour 2023: Masters Tokyo,Group Stage,Elimination (B),Attacking Soul Esports vs FUT Esports,FUT Esports,ban,Fracture
 Champions Tour 2023: Masters Tokyo,Group Stage,Elimination (B),Attacking Soul Esports vs FUT Esports,Attacking Soul Esports,ban,Pearl
 Champions Tour 2023: Masters Tokyo,Group Stage,Elimination (B),Attacking Soul Esports vs FUT Esports,FUT Esports,pick,Haven
@@ -624,12 +624,12 @@ Champions Tour 2023: Masters Tokyo,Group Stage,Elimination (A),Natus Vincere vs 
 Champions Tour 2023: Masters Tokyo,Group Stage,Elimination (A),Natus Vincere vs EDward Gaming,EDward Gaming,pick,Bind
 Champions Tour 2023: Masters Tokyo,Group Stage,Elimination (A),Natus Vincere vs EDward Gaming,Natus Vincere,ban,Split
 Champions Tour 2023: Masters Tokyo,Group Stage,Elimination (A),Natus Vincere vs EDward Gaming,EDward Gaming,ban,Fracture
-Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),DRX vs FUT Esports,FUT Esports,ban,Split
-Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),DRX vs FUT Esports,DRX,ban,Lotus
-Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),DRX vs FUT Esports,FUT Esports,pick,Bind
-Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),DRX vs FUT Esports,DRX,pick,Fracture
-Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),DRX vs FUT Esports,FUT Esports,ban,Pearl
-Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),DRX vs FUT Esports,DRX,ban,Ascent
+Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),KIWOOM DRX vs FUT Esports,FUT Esports,ban,Split
+Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),KIWOOM DRX vs FUT Esports,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),KIWOOM DRX vs FUT Esports,FUT Esports,pick,Bind
+Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),KIWOOM DRX vs FUT Esports,KIWOOM DRX,pick,Fracture
+Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),KIWOOM DRX vs FUT Esports,FUT Esports,ban,Pearl
+Champions Tour 2023: Masters Tokyo,Group Stage,Decider (B),KIWOOM DRX vs FUT Esports,KIWOOM DRX,ban,Ascent
 Champions Tour 2023: Masters Tokyo,Group Stage,Decider (A),T1 vs EDward Gaming,T1,ban,Split
 Champions Tour 2023: Masters Tokyo,Group Stage,Decider (A),T1 vs EDward Gaming,EDward Gaming,ban,Ascent
 Champions Tour 2023: Masters Tokyo,Group Stage,Decider (A),T1 vs EDward Gaming,T1,pick,Fracture
@@ -648,30 +648,30 @@ Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Team Liquid vs E
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Team Liquid vs EDward Gaming,Team Liquid,pick,Split
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Team Liquid vs EDward Gaming,EDward Gaming,ban,Bind
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Team Liquid vs EDward Gaming,Team Liquid,ban,Fracture
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG Esports,FNATIC,ban,Pearl
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG Esports,NRG Esports,ban,Lotus
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG Esports,FNATIC,pick,Fracture
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG Esports,NRG Esports,pick,Bind
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG Esports,FNATIC,ban,Haven
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG Esports,NRG Esports,ban,Ascent
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs DRX,Paper Rex,ban,Haven
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs DRX,DRX,pick,Split
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs DRX,Paper Rex,pick,Bind
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs DRX,DRX,ban,Ascent
-Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs DRX,Paper Rex,ban,Pearl
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG,FNATIC,ban,Pearl
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG,Mega Minors,ban,Lotus
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG,FNATIC,pick,Fracture
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG,Mega Minors,pick,Bind
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG,FNATIC,ban,Haven
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,FNATIC vs NRG,Mega Minors,ban,Ascent
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs KIWOOM DRX,Paper Rex,ban,Haven
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs KIWOOM DRX,KIWOOM DRX,pick,Split
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs KIWOOM DRX,Paper Rex,pick,Bind
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs KIWOOM DRX,KIWOOM DRX,ban,Ascent
+Champions Tour 2023: Masters Tokyo,Playoffs,Upper Quarterfinals,Paper Rex vs KIWOOM DRX,Paper Rex,ban,Pearl
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,EDward Gaming vs LOUD,LOUD,ban,Pearl
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,EDward Gaming vs LOUD,EDward Gaming,ban,Ascent
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,EDward Gaming vs LOUD,LOUD,pick,Lotus
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,EDward Gaming vs LOUD,EDward Gaming,pick,Fracture
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,EDward Gaming vs LOUD,LOUD,ban,Split
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,EDward Gaming vs LOUD,EDward Gaming,ban,Haven
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,DRX vs NRG Esports,DRX,ban,Lotus
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,DRX vs NRG Esports,NRG Esports,ban,Fracture
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,DRX vs NRG Esports,DRX,pick,Pearl
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,DRX vs NRG Esports,NRG Esports,pick,Haven
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,DRX vs NRG Esports,DRX,ban,Bind
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,DRX vs NRG Esports,NRG Esports,ban,Ascent
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,KIWOOM DRX vs NRG,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,KIWOOM DRX vs NRG,Mega Minors,ban,Fracture
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,KIWOOM DRX vs NRG,KIWOOM DRX,pick,Pearl
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,KIWOOM DRX vs NRG,Mega Minors,pick,Haven
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,KIWOOM DRX vs NRG,KIWOOM DRX,ban,Bind
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 1,KIWOOM DRX vs NRG,Mega Minors,ban,Ascent
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Semifinals,Team Liquid vs Evil Geniuses,Evil Geniuses,ban,Bind
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Semifinals,Team Liquid vs Evil Geniuses,Team Liquid,ban,Pearl
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Semifinals,Team Liquid vs Evil Geniuses,Evil Geniuses,pick,Fracture
@@ -684,12 +684,12 @@ Champions Tour 2023: Masters Tokyo,Playoffs,Upper Semifinals,Paper Rex vs FNATIC
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Semifinals,Paper Rex vs FNATIC,Paper Rex,pick,Bind
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Semifinals,Paper Rex vs FNATIC,FNATIC,ban,Fracture
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Semifinals,Paper Rex vs FNATIC,Paper Rex,ban,Ascent
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG Esports,NRG Esports,ban,Fracture
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG Esports,Team Liquid,ban,Pearl
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG Esports,NRG Esports,pick,Haven
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG Esports,Team Liquid,pick,Ascent
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG Esports,NRG Esports,ban,Lotus
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG Esports,Team Liquid,ban,Bind
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG,Mega Minors,ban,Fracture
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG,Team Liquid,ban,Pearl
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG,Mega Minors,pick,Haven
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG,Team Liquid,pick,Ascent
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG,Mega Minors,ban,Lotus
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Team Liquid vs NRG,Team Liquid,ban,Bind
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Paper Rex vs EDward Gaming,EDward Gaming,ban,Ascent
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Paper Rex vs EDward Gaming,Paper Rex,ban,Haven
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 2,Paper Rex vs EDward Gaming,EDward Gaming,pick,Fracture
@@ -702,12 +702,12 @@ Champions Tour 2023: Masters Tokyo,Playoffs,Upper Final,FNATIC vs Evil Geniuses,
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Final,FNATIC vs Evil Geniuses,Evil Geniuses,pick,Fracture
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Final,FNATIC vs Evil Geniuses,FNATIC,ban,Ascent
 Champions Tour 2023: Masters Tokyo,Playoffs,Upper Final,FNATIC vs Evil Geniuses,Evil Geniuses,ban,Haven
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG Esports vs Paper Rex,NRG Esports,ban,Fracture
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG Esports vs Paper Rex,Paper Rex,ban,Haven
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG Esports vs Paper Rex,NRG Esports,pick,Pearl
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG Esports vs Paper Rex,Paper Rex,pick,Lotus
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG Esports vs Paper Rex,NRG Esports,ban,Ascent
-Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG Esports vs Paper Rex,Paper Rex,ban,Split
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG vs Paper Rex,Mega Minors,ban,Fracture
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG vs Paper Rex,Paper Rex,ban,Haven
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG vs Paper Rex,Mega Minors,pick,Pearl
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG vs Paper Rex,Paper Rex,pick,Lotus
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG vs Paper Rex,Mega Minors,ban,Ascent
+Champions Tour 2023: Masters Tokyo,Playoffs,Lower Round 3,NRG vs Paper Rex,Paper Rex,ban,Split
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Final,Evil Geniuses vs Paper Rex,Evil Geniuses,ban,Bind
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Final,Evil Geniuses vs Paper Rex,Paper Rex,ban,Haven
 Champions Tour 2023: Masters Tokyo,Playoffs,Lower Final,Evil Geniuses vs Paper Rex,Evil Geniuses,pick,Fracture
@@ -744,12 +744,12 @@ Champions Tour 2023: Americas League,Regular Season,Week 1,Evil Geniuses vs Clou
 Champions Tour 2023: Americas League,Regular Season,Week 1,Evil Geniuses vs Cloud9,Cloud9,pick,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 1,Evil Geniuses vs Cloud9,Evil Geniuses,ban,Ascent
 Champions Tour 2023: Americas League,Regular Season,Week 1,Evil Geniuses vs Cloud9,Cloud9,ban,Haven
-Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG Esports,LEVIATÁN,ban,Fracture
-Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG Esports,NRG Esports,ban,Ascent
-Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG Esports,LEVIATÁN,pick,Pearl
-Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG Esports,NRG Esports,pick,Lotus
-Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG Esports,LEVIATÁN,ban,Icebox
-Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG Esports,NRG Esports,ban,Haven
+Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG,LEVIATÁN,ban,Fracture
+Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG,Mega Minors,ban,Ascent
+Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG,LEVIATÁN,pick,Pearl
+Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG,Mega Minors,pick,Lotus
+Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG,LEVIATÁN,ban,Icebox
+Champions Tour 2023: Americas League,Regular Season,Week 1,LEVIATÁN vs NRG,Mega Minors,ban,Haven
 Champions Tour 2023: Americas League,Regular Season,Week 2,Cloud9 vs LOUD,Cloud9,ban,Icebox
 Champions Tour 2023: Americas League,Regular Season,Week 2,Cloud9 vs LOUD,LOUD,ban,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 2,Cloud9 vs LOUD,Cloud9,pick,Split
@@ -762,12 +762,12 @@ Champions Tour 2023: Americas League,Regular Season,Week 2,LEVIATÁN vs FURIA,LE
 Champions Tour 2023: Americas League,Regular Season,Week 2,LEVIATÁN vs FURIA,FURIA,pick,Icebox
 Champions Tour 2023: Americas League,Regular Season,Week 2,LEVIATÁN vs FURIA,LEVIATÁN,ban,Haven
 Champions Tour 2023: Americas League,Regular Season,Week 2,LEVIATÁN vs FURIA,FURIA,ban,Split
-Champions Tour 2023: Americas League,Regular Season,Week 2,NRG Esports vs Sentinels,Sentinels,ban,Haven
-Champions Tour 2023: Americas League,Regular Season,Week 2,NRG Esports vs Sentinels,NRG Esports,ban,Split
-Champions Tour 2023: Americas League,Regular Season,Week 2,NRG Esports vs Sentinels,Sentinels,pick,Lotus
-Champions Tour 2023: Americas League,Regular Season,Week 2,NRG Esports vs Sentinels,NRG Esports,pick,Icebox
-Champions Tour 2023: Americas League,Regular Season,Week 2,NRG Esports vs Sentinels,Sentinels,ban,Ascent
-Champions Tour 2023: Americas League,Regular Season,Week 2,NRG Esports vs Sentinels,NRG Esports,ban,Fracture
+Champions Tour 2023: Americas League,Regular Season,Week 2,NRG vs Sentinels,Sentinels,ban,Haven
+Champions Tour 2023: Americas League,Regular Season,Week 2,NRG vs Sentinels,Mega Minors,ban,Split
+Champions Tour 2023: Americas League,Regular Season,Week 2,NRG vs Sentinels,Sentinels,pick,Lotus
+Champions Tour 2023: Americas League,Regular Season,Week 2,NRG vs Sentinels,Mega Minors,pick,Icebox
+Champions Tour 2023: Americas League,Regular Season,Week 2,NRG vs Sentinels,Sentinels,ban,Ascent
+Champions Tour 2023: Americas League,Regular Season,Week 2,NRG vs Sentinels,Mega Minors,ban,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 2,MIBR vs KRÜ Esports,KRÜ Esports,ban,Icebox
 Champions Tour 2023: Americas League,Regular Season,Week 2,MIBR vs KRÜ Esports,MIBR,ban,Split
 Champions Tour 2023: Americas League,Regular Season,Week 2,MIBR vs KRÜ Esports,KRÜ Esports,pick,Ascent
@@ -786,12 +786,12 @@ Champions Tour 2023: Americas League,Regular Season,Week 3,Cloud9 vs 100 Thieves
 Champions Tour 2023: Americas League,Regular Season,Week 3,Cloud9 vs 100 Thieves,100 Thieves,pick,Ascent
 Champions Tour 2023: Americas League,Regular Season,Week 3,Cloud9 vs 100 Thieves,Cloud9,ban,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 3,Cloud9 vs 100 Thieves,100 Thieves,ban,Split
-Champions Tour 2023: Americas League,Regular Season,Week 3,NRG Esports vs MIBR,NRG Esports,ban,Lotus
-Champions Tour 2023: Americas League,Regular Season,Week 3,NRG Esports vs MIBR,MIBR,ban,Ascent
-Champions Tour 2023: Americas League,Regular Season,Week 3,NRG Esports vs MIBR,NRG Esports,pick,Icebox
-Champions Tour 2023: Americas League,Regular Season,Week 3,NRG Esports vs MIBR,MIBR,pick,Pearl
-Champions Tour 2023: Americas League,Regular Season,Week 3,NRG Esports vs MIBR,NRG Esports,ban,Fracture
-Champions Tour 2023: Americas League,Regular Season,Week 3,NRG Esports vs MIBR,MIBR,ban,Haven
+Champions Tour 2023: Americas League,Regular Season,Week 3,NRG vs MIBR,Mega Minors,ban,Lotus
+Champions Tour 2023: Americas League,Regular Season,Week 3,NRG vs MIBR,MIBR,ban,Ascent
+Champions Tour 2023: Americas League,Regular Season,Week 3,NRG vs MIBR,Mega Minors,pick,Icebox
+Champions Tour 2023: Americas League,Regular Season,Week 3,NRG vs MIBR,MIBR,pick,Pearl
+Champions Tour 2023: Americas League,Regular Season,Week 3,NRG vs MIBR,Mega Minors,ban,Fracture
+Champions Tour 2023: Americas League,Regular Season,Week 3,NRG vs MIBR,MIBR,ban,Haven
 Champions Tour 2023: Americas League,Regular Season,Week 3,LEVIATÁN vs Sentinels,Sentinels,ban,Haven
 Champions Tour 2023: Americas League,Regular Season,Week 3,LEVIATÁN vs Sentinels,LEVIATÁN,ban,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 3,LEVIATÁN vs Sentinels,Sentinels,pick,Split
@@ -834,12 +834,12 @@ Champions Tour 2023: Americas League,Regular Season,Week 4,Evil Geniuses vs FURI
 Champions Tour 2023: Americas League,Regular Season,Week 4,Evil Geniuses vs FURIA,Evil Geniuses,pick,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 4,Evil Geniuses vs FURIA,FURIA,ban,Pearl
 Champions Tour 2023: Americas League,Regular Season,Week 4,Evil Geniuses vs FURIA,Evil Geniuses,ban,Split
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs Cloud9,Cloud9,ban,Icebox
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs Cloud9,NRG Esports,ban,Split
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs Cloud9,Cloud9,pick,Haven
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs Cloud9,NRG Esports,pick,Pearl
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs Cloud9,Cloud9,ban,Lotus
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs Cloud9,NRG Esports,ban,Fracture
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs Cloud9,Cloud9,ban,Icebox
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs Cloud9,Mega Minors,ban,Split
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs Cloud9,Cloud9,pick,Haven
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs Cloud9,Mega Minors,pick,Pearl
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs Cloud9,Cloud9,ban,Lotus
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs Cloud9,Mega Minors,ban,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 4,MIBR vs Sentinels,Sentinels,ban,Icebox
 Champions Tour 2023: Americas League,Regular Season,Week 4,MIBR vs Sentinels,MIBR,ban,Ascent
 Champions Tour 2023: Americas League,Regular Season,Week 4,MIBR vs Sentinels,Sentinels,pick,Pearl
@@ -864,18 +864,18 @@ Champions Tour 2023: Americas League,Regular Season,Week 4,Cloud9 vs FURIA,FURIA
 Champions Tour 2023: Americas League,Regular Season,Week 4,Cloud9 vs FURIA,Cloud9,pick,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 4,Cloud9 vs FURIA,FURIA,ban,Split
 Champions Tour 2023: Americas League,Regular Season,Week 4,Cloud9 vs FURIA,Cloud9,ban,Haven
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs KRÜ Esports,NRG Esports,ban,Split
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs KRÜ Esports,KRÜ Esports,ban,Icebox
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs KRÜ Esports,NRG Esports,pick,Haven
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs KRÜ Esports,KRÜ Esports,pick,Ascent
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs KRÜ Esports,NRG Esports,ban,Fracture
-Champions Tour 2023: Americas League,Regular Season,Week 4,NRG Esports vs KRÜ Esports,KRÜ Esports,ban,Lotus
-Champions Tour 2023: Americas League,Regular Season,Week 5,NRG Esports vs 100 Thieves,NRG Esports,ban,Split
-Champions Tour 2023: Americas League,Regular Season,Week 5,NRG Esports vs 100 Thieves,100 Thieves,ban,Pearl
-Champions Tour 2023: Americas League,Regular Season,Week 5,NRG Esports vs 100 Thieves,NRG Esports,pick,Bind
-Champions Tour 2023: Americas League,Regular Season,Week 5,NRG Esports vs 100 Thieves,100 Thieves,pick,Fracture
-Champions Tour 2023: Americas League,Regular Season,Week 5,NRG Esports vs 100 Thieves,NRG Esports,ban,Ascent
-Champions Tour 2023: Americas League,Regular Season,Week 5,NRG Esports vs 100 Thieves,100 Thieves,ban,Haven
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs KRÜ Esports,Mega Minors,ban,Split
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs KRÜ Esports,KRÜ Esports,ban,Icebox
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs KRÜ Esports,Mega Minors,pick,Haven
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs KRÜ Esports,KRÜ Esports,pick,Ascent
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs KRÜ Esports,Mega Minors,ban,Fracture
+Champions Tour 2023: Americas League,Regular Season,Week 4,NRG vs KRÜ Esports,KRÜ Esports,ban,Lotus
+Champions Tour 2023: Americas League,Regular Season,Week 5,NRG vs 100 Thieves,Mega Minors,ban,Split
+Champions Tour 2023: Americas League,Regular Season,Week 5,NRG vs 100 Thieves,100 Thieves,ban,Pearl
+Champions Tour 2023: Americas League,Regular Season,Week 5,NRG vs 100 Thieves,Mega Minors,pick,Bind
+Champions Tour 2023: Americas League,Regular Season,Week 5,NRG vs 100 Thieves,100 Thieves,pick,Fracture
+Champions Tour 2023: Americas League,Regular Season,Week 5,NRG vs 100 Thieves,Mega Minors,ban,Ascent
+Champions Tour 2023: Americas League,Regular Season,Week 5,NRG vs 100 Thieves,100 Thieves,ban,Haven
 Champions Tour 2023: Americas League,Regular Season,Week 5,MIBR vs FURIA,FURIA,ban,Lotus
 Champions Tour 2023: Americas League,Regular Season,Week 5,MIBR vs FURIA,MIBR,ban,Ascent
 Champions Tour 2023: Americas League,Regular Season,Week 5,MIBR vs FURIA,FURIA,pick,Pearl
@@ -924,12 +924,12 @@ Champions Tour 2023: Americas League,Regular Season,Week 6,LEVIATÁN vs KRÜ Esp
 Champions Tour 2023: Americas League,Regular Season,Week 6,LEVIATÁN vs KRÜ Esports,KRÜ Esports,pick,Split
 Champions Tour 2023: Americas League,Regular Season,Week 6,LEVIATÁN vs KRÜ Esports,LEVIATÁN,ban,Bind
 Champions Tour 2023: Americas League,Regular Season,Week 6,LEVIATÁN vs KRÜ Esports,KRÜ Esports,ban,Ascent
-Champions Tour 2023: Americas League,Regular Season,Week 6,NRG Esports vs FURIA,NRG Esports,ban,Ascent
-Champions Tour 2023: Americas League,Regular Season,Week 6,NRG Esports vs FURIA,FURIA,ban,Lotus
-Champions Tour 2023: Americas League,Regular Season,Week 6,NRG Esports vs FURIA,NRG Esports,pick,Bind
-Champions Tour 2023: Americas League,Regular Season,Week 6,NRG Esports vs FURIA,FURIA,pick,Haven
-Champions Tour 2023: Americas League,Regular Season,Week 6,NRG Esports vs FURIA,NRG Esports,ban,Fracture
-Champions Tour 2023: Americas League,Regular Season,Week 6,NRG Esports vs FURIA,FURIA,ban,Split
+Champions Tour 2023: Americas League,Regular Season,Week 6,NRG vs FURIA,Mega Minors,ban,Ascent
+Champions Tour 2023: Americas League,Regular Season,Week 6,NRG vs FURIA,FURIA,ban,Lotus
+Champions Tour 2023: Americas League,Regular Season,Week 6,NRG vs FURIA,Mega Minors,pick,Bind
+Champions Tour 2023: Americas League,Regular Season,Week 6,NRG vs FURIA,FURIA,pick,Haven
+Champions Tour 2023: Americas League,Regular Season,Week 6,NRG vs FURIA,Mega Minors,ban,Fracture
+Champions Tour 2023: Americas League,Regular Season,Week 6,NRG vs FURIA,FURIA,ban,Split
 Champions Tour 2023: Americas League,Regular Season,Week 7,FURIA vs 100 Thieves,FURIA,ban,Lotus
 Champions Tour 2023: Americas League,Regular Season,Week 7,FURIA vs 100 Thieves,100 Thieves,ban,Ascent
 Champions Tour 2023: Americas League,Regular Season,Week 7,FURIA vs 100 Thieves,FURIA,pick,Pearl
@@ -948,12 +948,12 @@ Champions Tour 2023: Americas League,Regular Season,Week 7,KRÜ Esports vs Senti
 Champions Tour 2023: Americas League,Regular Season,Week 7,KRÜ Esports vs Sentinels,KRÜ Esports,pick,Bind
 Champions Tour 2023: Americas League,Regular Season,Week 7,KRÜ Esports vs Sentinels,Sentinels,ban,Haven
 Champions Tour 2023: Americas League,Regular Season,Week 7,KRÜ Esports vs Sentinels,KRÜ Esports,ban,Split
-Champions Tour 2023: Americas League,Regular Season,Week 7,NRG Esports vs LOUD,LOUD,ban,Bind
-Champions Tour 2023: Americas League,Regular Season,Week 7,NRG Esports vs LOUD,NRG Esports,ban,Ascent
-Champions Tour 2023: Americas League,Regular Season,Week 7,NRG Esports vs LOUD,LOUD,pick,Split
-Champions Tour 2023: Americas League,Regular Season,Week 7,NRG Esports vs LOUD,NRG Esports,pick,Pearl
-Champions Tour 2023: Americas League,Regular Season,Week 7,NRG Esports vs LOUD,LOUD,ban,Fracture
-Champions Tour 2023: Americas League,Regular Season,Week 7,NRG Esports vs LOUD,NRG Esports,ban,Lotus
+Champions Tour 2023: Americas League,Regular Season,Week 7,NRG vs LOUD,LOUD,ban,Bind
+Champions Tour 2023: Americas League,Regular Season,Week 7,NRG vs LOUD,Mega Minors,ban,Ascent
+Champions Tour 2023: Americas League,Regular Season,Week 7,NRG vs LOUD,LOUD,pick,Split
+Champions Tour 2023: Americas League,Regular Season,Week 7,NRG vs LOUD,Mega Minors,pick,Pearl
+Champions Tour 2023: Americas League,Regular Season,Week 7,NRG vs LOUD,LOUD,ban,Fracture
+Champions Tour 2023: Americas League,Regular Season,Week 7,NRG vs LOUD,Mega Minors,ban,Lotus
 Champions Tour 2023: Americas League,Regular Season,Week 7,LEVIATÁN vs Cloud9,Cloud9,ban,Pearl
 Champions Tour 2023: Americas League,Regular Season,Week 7,LEVIATÁN vs Cloud9,LEVIATÁN,ban,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 7,LEVIATÁN vs Cloud9,Cloud9,pick,Lotus
@@ -966,12 +966,12 @@ Champions Tour 2023: Americas League,Regular Season,Week 8,Sentinels vs FURIA,Se
 Champions Tour 2023: Americas League,Regular Season,Week 8,Sentinels vs FURIA,FURIA,pick,Haven
 Champions Tour 2023: Americas League,Regular Season,Week 8,Sentinels vs FURIA,Sentinels,ban,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 8,Sentinels vs FURIA,FURIA,ban,Pearl
-Champions Tour 2023: Americas League,Regular Season,Week 8,NRG Esports vs Evil Geniuses,NRG Esports,ban,Fracture
-Champions Tour 2023: Americas League,Regular Season,Week 8,NRG Esports vs Evil Geniuses,Evil Geniuses,ban,Haven
-Champions Tour 2023: Americas League,Regular Season,Week 8,NRG Esports vs Evil Geniuses,NRG Esports,pick,Bind
-Champions Tour 2023: Americas League,Regular Season,Week 8,NRG Esports vs Evil Geniuses,Evil Geniuses,pick,Split
-Champions Tour 2023: Americas League,Regular Season,Week 8,NRG Esports vs Evil Geniuses,NRG Esports,ban,Lotus
-Champions Tour 2023: Americas League,Regular Season,Week 8,NRG Esports vs Evil Geniuses,Evil Geniuses,ban,Pearl
+Champions Tour 2023: Americas League,Regular Season,Week 8,NRG vs Evil Geniuses,Mega Minors,ban,Fracture
+Champions Tour 2023: Americas League,Regular Season,Week 8,NRG vs Evil Geniuses,Evil Geniuses,ban,Haven
+Champions Tour 2023: Americas League,Regular Season,Week 8,NRG vs Evil Geniuses,Mega Minors,pick,Bind
+Champions Tour 2023: Americas League,Regular Season,Week 8,NRG vs Evil Geniuses,Evil Geniuses,pick,Split
+Champions Tour 2023: Americas League,Regular Season,Week 8,NRG vs Evil Geniuses,Mega Minors,ban,Lotus
+Champions Tour 2023: Americas League,Regular Season,Week 8,NRG vs Evil Geniuses,Evil Geniuses,ban,Pearl
 Champions Tour 2023: Americas League,Regular Season,Week 8,Cloud9 vs KRÜ Esports,Cloud9,ban,Pearl
 Champions Tour 2023: Americas League,Regular Season,Week 8,Cloud9 vs KRÜ Esports,KRÜ Esports,ban,Fracture
 Champions Tour 2023: Americas League,Regular Season,Week 8,Cloud9 vs KRÜ Esports,Cloud9,pick,Lotus
@@ -996,12 +996,12 @@ Champions Tour 2023: Americas League,Playoffs,Upper Round 1,LEVIATÁN vs FURIA,F
 Champions Tour 2023: Americas League,Playoffs,Upper Round 1,LEVIATÁN vs FURIA,LEVIATÁN,pick,Pearl
 Champions Tour 2023: Americas League,Playoffs,Upper Round 1,LEVIATÁN vs FURIA,FURIA,ban,Fracture
 Champions Tour 2023: Americas League,Playoffs,Upper Round 1,LEVIATÁN vs FURIA,LEVIATÁN,ban,Split
-Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG Esports vs Evil Geniuses,NRG Esports,ban,Fracture
-Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG Esports vs Evil Geniuses,Evil Geniuses,ban,Bind
-Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG Esports vs Evil Geniuses,NRG Esports,pick,Haven
-Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG Esports vs Evil Geniuses,Evil Geniuses,pick,Split
-Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG Esports vs Evil Geniuses,NRG Esports,ban,Lotus
-Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG Esports vs Evil Geniuses,Evil Geniuses,ban,Pearl
+Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG vs Evil Geniuses,Mega Minors,ban,Fracture
+Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG vs Evil Geniuses,Evil Geniuses,ban,Bind
+Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG vs Evil Geniuses,Mega Minors,pick,Haven
+Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG vs Evil Geniuses,Evil Geniuses,pick,Split
+Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG vs Evil Geniuses,Mega Minors,ban,Lotus
+Champions Tour 2023: Americas League,Playoffs,Upper Round 1,NRG vs Evil Geniuses,Evil Geniuses,ban,Pearl
 Champions Tour 2023: Americas League,Playoffs,Upper Semifinals,LOUD vs FURIA,FURIA,ban,Lotus
 Champions Tour 2023: Americas League,Playoffs,Upper Semifinals,LOUD vs FURIA,LOUD,ban,Pearl
 Champions Tour 2023: Americas League,Playoffs,Upper Semifinals,LOUD vs FURIA,FURIA,pick,Haven
@@ -1014,12 +1014,12 @@ Champions Tour 2023: Americas League,Playoffs,Upper Semifinals,Cloud9 vs Evil Ge
 Champions Tour 2023: Americas League,Playoffs,Upper Semifinals,Cloud9 vs Evil Geniuses,Cloud9,pick,Bind
 Champions Tour 2023: Americas League,Playoffs,Upper Semifinals,Cloud9 vs Evil Geniuses,Evil Geniuses,ban,Haven
 Champions Tour 2023: Americas League,Playoffs,Upper Semifinals,Cloud9 vs Evil Geniuses,Cloud9,ban,Pearl
-Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG Esports,NRG Esports,ban,Ascent
-Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG Esports,FURIA,ban,Lotus
-Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG Esports,NRG Esports,pick,Bind
-Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG Esports,FURIA,pick,Haven
-Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG Esports,NRG Esports,ban,Fracture
-Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG Esports,FURIA,ban,Pearl
+Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG,Mega Minors,ban,Ascent
+Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG,FURIA,ban,Lotus
+Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG,Mega Minors,pick,Bind
+Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG,FURIA,pick,Haven
+Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG,Mega Minors,ban,Fracture
+Champions Tour 2023: Americas League,Playoffs,Lower Round 1,FURIA vs NRG,FURIA,ban,Pearl
 Champions Tour 2023: Americas League,Playoffs,Lower Round 1,Cloud9 vs LEVIATÁN,LEVIATÁN,ban,Fracture
 Champions Tour 2023: Americas League,Playoffs,Lower Round 1,Cloud9 vs LEVIATÁN,Cloud9,ban,Pearl
 Champions Tour 2023: Americas League,Playoffs,Lower Round 1,Cloud9 vs LEVIATÁN,LEVIATÁN,pick,Haven
@@ -1032,24 +1032,24 @@ Champions Tour 2023: Americas League,Playoffs,Upper Final,LOUD vs Evil Geniuses,
 Champions Tour 2023: Americas League,Playoffs,Upper Final,LOUD vs Evil Geniuses,LOUD,pick,Ascent
 Champions Tour 2023: Americas League,Playoffs,Upper Final,LOUD vs Evil Geniuses,Evil Geniuses,ban,Lotus
 Champions Tour 2023: Americas League,Playoffs,Upper Final,LOUD vs Evil Geniuses,LOUD,ban,Split
-Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG Esports,NRG Esports,ban,Ascent
-Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG Esports,Cloud9,ban,Bind
-Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG Esports,NRG Esports,pick,Pearl
-Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG Esports,Cloud9,pick,Lotus
-Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG Esports,NRG Esports,ban,Fracture
-Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG Esports,Cloud9,ban,Split
-Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG Esports,NRG Esports,ban,Fracture
-Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG Esports,Evil Geniuses,ban,Bind
-Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG Esports,NRG Esports,pick,Haven
-Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG Esports,Evil Geniuses,pick,Ascent
-Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG Esports,NRG Esports,pick,Lotus
-Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG Esports,Evil Geniuses,pick,Split
-Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG Esports,LOUD,ban,Pearl
-Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG Esports,LOUD,ban,Split
-Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG Esports,LOUD,pick,Ascent
-Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG Esports,NRG Esports,pick,Bind
-Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG Esports,LOUD,pick,Fracture
-Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG Esports,NRG Esports,pick,Lotus
+Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG,Mega Minors,ban,Ascent
+Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG,Cloud9,ban,Bind
+Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG,Mega Minors,pick,Pearl
+Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG,Cloud9,pick,Lotus
+Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG,Mega Minors,ban,Fracture
+Champions Tour 2023: Americas League,Playoffs,Lower Round 2,Cloud9 vs NRG,Cloud9,ban,Split
+Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG,Mega Minors,ban,Fracture
+Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG,Evil Geniuses,ban,Bind
+Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG,Mega Minors,pick,Haven
+Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG,Evil Geniuses,pick,Ascent
+Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG,Mega Minors,pick,Lotus
+Champions Tour 2023: Americas League,Playoffs,Lower Final,Evil Geniuses vs NRG,Evil Geniuses,pick,Split
+Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG,LOUD,ban,Pearl
+Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG,LOUD,ban,Split
+Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG,LOUD,pick,Ascent
+Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG,Mega Minors,pick,Bind
+Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG,LOUD,pick,Fracture
+Champions Tour 2023: Americas League,Playoffs,Grand Final,LOUD vs NRG,Mega Minors,pick,Lotus
 Champions Tour 2023: EMEA League,Regular Season,Week 1,KOI vs Natus Vincere,Natus Vincere,ban,Haven
 Champions Tour 2023: EMEA League,Regular Season,Week 1,KOI vs Natus Vincere,KOI,ban,Pearl
 Champions Tour 2023: EMEA League,Regular Season,Week 1,KOI vs Natus Vincere,Natus Vincere,pick,Ascent
@@ -1380,12 +1380,12 @@ Champions Tour 2023: EMEA League,Playoffs,Grand Final,FNATIC vs Team Liquid,FNAT
 Champions Tour 2023: EMEA League,Playoffs,Grand Final,FNATIC vs Team Liquid,Team Liquid,pick,Ascent
 Champions Tour 2023: EMEA League,Playoffs,Grand Final,FNATIC vs Team Liquid,FNATIC,pick,Haven
 Champions Tour 2023: EMEA League,Playoffs,Grand Final,FNATIC vs Team Liquid,Team Liquid,pick,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs DRX,ZETA DIVISION,ban,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs DRX,DRX,pick,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs DRX,ZETA DIVISION,pick,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs DRX,DRX,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs DRX,ZETA DIVISION,ban,Icebox
+Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs KIWOOM DRX,ZETA DIVISION,ban,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs KIWOOM DRX,KIWOOM DRX,pick,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs KIWOOM DRX,ZETA DIVISION,pick,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs KIWOOM DRX,KIWOOM DRX,ban,Split
+Champions Tour 2023: Pacific League,League Play,Week 1,ZETA DIVISION vs KIWOOM DRX,ZETA DIVISION,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 1,T1 vs Global Esports,Global Esports,ban,Fracture
 Champions Tour 2023: Pacific League,League Play,Week 1,T1 vs Global Esports,T1,ban,Split
 Champions Tour 2023: Pacific League,League Play,Week 1,T1 vs Global Esports,Global Esports,pick,Pearl
@@ -1398,12 +1398,12 @@ Champions Tour 2023: Pacific League,League Play,Week 1,Paper Rex vs DetonatioN F
 Champions Tour 2023: Pacific League,League Play,Week 1,Paper Rex vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 1,Paper Rex vs DetonatioN FocusMe,Paper Rex,ban,Haven
 Champions Tour 2023: Pacific League,League Play,Week 1,Paper Rex vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs Talon Esports,Talon Esports,ban,Haven
-Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs Talon Esports,Team Secret,ban,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs Talon Esports,Talon Esports,pick,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs Talon Esports,Team Secret,pick,Icebox
-Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs Talon Esports,Talon Esports,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs Talon Esports,Team Secret,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs TALON,TALON,ban,Haven
+Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs TALON,Team Secret,ban,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs TALON,TALON,pick,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs TALON,Team Secret,pick,Icebox
+Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs TALON,TALON,ban,Split
+Champions Tour 2023: Pacific League,League Play,Week 1,Team Secret vs TALON,Team Secret,ban,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 1,Rex Regum Qeon vs Gen.G,Gen.G,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 1,Rex Regum Qeon vs Gen.G,Rex Regum Qeon,ban,Split
 Champions Tour 2023: Pacific League,League Play,Week 1,Rex Regum Qeon vs Gen.G,Gen.G,pick,Fracture
@@ -1416,12 +1416,12 @@ Champions Tour 2023: Pacific League,League Play,Week 2,ZETA DIVISION vs Rex Regu
 Champions Tour 2023: Pacific League,League Play,Week 2,ZETA DIVISION vs Rex Regum Qeon,Rex Regum Qeon,pick,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 2,ZETA DIVISION vs Rex Regum Qeon,ZETA DIVISION,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 2,ZETA DIVISION vs Rex Regum Qeon,Rex Regum Qeon,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 2,Talon Esports vs T1,T1,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 2,Talon Esports vs T1,Talon Esports,ban,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 2,Talon Esports vs T1,T1,pick,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 2,Talon Esports vs T1,Talon Esports,pick,Haven
-Champions Tour 2023: Pacific League,League Play,Week 2,Talon Esports vs T1,T1,ban,Icebox
-Champions Tour 2023: Pacific League,League Play,Week 2,Talon Esports vs T1,Talon Esports,ban,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 2,TALON vs T1,T1,ban,Split
+Champions Tour 2023: Pacific League,League Play,Week 2,TALON vs T1,TALON,ban,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 2,TALON vs T1,T1,pick,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 2,TALON vs T1,TALON,pick,Haven
+Champions Tour 2023: Pacific League,League Play,Week 2,TALON vs T1,T1,ban,Icebox
+Champions Tour 2023: Pacific League,League Play,Week 2,TALON vs T1,TALON,ban,Fracture
 Champions Tour 2023: Pacific League,League Play,Week 2,Team Secret vs Paper Rex,Team Secret,ban,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 2,Team Secret vs Paper Rex,Paper Rex,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 2,Team Secret vs Paper Rex,Team Secret,pick,Haven
@@ -1434,12 +1434,12 @@ Champions Tour 2023: Pacific League,League Play,Week 2,Gen.G vs DetonatioN Focus
 Champions Tour 2023: Pacific League,League Play,Week 2,Gen.G vs DetonatioN FocusMe,Gen.G,pick,Fracture
 Champions Tour 2023: Pacific League,League Play,Week 2,Gen.G vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 2,Gen.G vs DetonatioN FocusMe,Gen.G,ban,Haven
-Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs DRX,Global Esports,ban,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs DRX,DRX,pick,Haven
-Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs DRX,Global Esports,pick,Split
-Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs DRX,DRX,ban,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs DRX,Global Esports,ban,Icebox
+Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs KIWOOM DRX,Global Esports,ban,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs KIWOOM DRX,KIWOOM DRX,pick,Haven
+Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs KIWOOM DRX,Global Esports,pick,Split
+Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs KIWOOM DRX,KIWOOM DRX,ban,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 2,Global Esports vs KIWOOM DRX,Global Esports,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 3,Rex Regum Qeon vs DetonatioN FocusMe,Rex Regum Qeon,ban,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 3,Rex Regum Qeon vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 3,Rex Regum Qeon vs DetonatioN FocusMe,Rex Regum Qeon,pick,Haven
@@ -1458,24 +1458,24 @@ Champions Tour 2023: Pacific League,League Play,Week 3,ZETA DIVISION vs Global E
 Champions Tour 2023: Pacific League,League Play,Week 3,ZETA DIVISION vs Global Esports,ZETA DIVISION,pick,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 3,ZETA DIVISION vs Global Esports,Global Esports,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 3,ZETA DIVISION vs Global Esports,ZETA DIVISION,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 3,Talon Esports vs DRX,Talon Esports,ban,Haven
-Champions Tour 2023: Pacific League,League Play,Week 3,Talon Esports vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 3,Talon Esports vs DRX,Talon Esports,pick,Split
-Champions Tour 2023: Pacific League,League Play,Week 3,Talon Esports vs DRX,DRX,pick,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 3,Talon Esports vs DRX,Talon Esports,ban,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 3,Talon Esports vs DRX,DRX,ban,Icebox
+Champions Tour 2023: Pacific League,League Play,Week 3,TALON vs KIWOOM DRX,TALON,ban,Haven
+Champions Tour 2023: Pacific League,League Play,Week 3,TALON vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 3,TALON vs KIWOOM DRX,TALON,pick,Split
+Champions Tour 2023: Pacific League,League Play,Week 3,TALON vs KIWOOM DRX,KIWOOM DRX,pick,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 3,TALON vs KIWOOM DRX,TALON,ban,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 3,TALON vs KIWOOM DRX,KIWOOM DRX,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 3,Team Secret vs Gen.G,Gen.G,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 3,Team Secret vs Gen.G,Team Secret,ban,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 3,Team Secret vs Gen.G,Gen.G,pick,Haven
 Champions Tour 2023: Pacific League,League Play,Week 3,Team Secret vs Gen.G,Team Secret,pick,Fracture
 Champions Tour 2023: Pacific League,League Play,Week 3,Team Secret vs Gen.G,Gen.G,ban,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 3,Team Secret vs Gen.G,Team Secret,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs DRX,Paper Rex,ban,Haven
-Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs DRX,DRX,pick,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs DRX,Paper Rex,pick,Split
-Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs DRX,DRX,ban,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs DRX,Paper Rex,ban,Icebox
+Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs KIWOOM DRX,Paper Rex,ban,Haven
+Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs KIWOOM DRX,KIWOOM DRX,pick,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs KIWOOM DRX,Paper Rex,pick,Split
+Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs KIWOOM DRX,KIWOOM DRX,ban,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 4,Paper Rex vs KIWOOM DRX,Paper Rex,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 4,Team Secret vs Rex Regum Qeon,Team Secret,ban,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 4,Team Secret vs Rex Regum Qeon,Rex Regum Qeon,ban,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 4,Team Secret vs Rex Regum Qeon,Team Secret,pick,Icebox
@@ -1495,24 +1495,24 @@ Champions Tour 2023: Pacific League,League Play,Week 4,ZETA DIVISION vs Detonati
 Champions Tour 2023: Pacific League,League Play,Week 4,ZETA DIVISION vs DetonatioN FocusMe,ZETA DIVISION,ban,Fracture
 Champions Tour 2023: Pacific League,League Play,Week 4,ZETA DIVISION vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 4,ZETA DIVISION vs DetonatioN FocusMe,ZETA DIVISION,ban,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 4,Talon Esports vs Global Esports,Global Esports,ban,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 4,Talon Esports vs Global Esports,Talon Esports,ban,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 4,Talon Esports vs Global Esports,Global Esports,pick,Split
-Champions Tour 2023: Pacific League,League Play,Week 4,Talon Esports vs Global Esports,Talon Esports,pick,Icebox
-Champions Tour 2023: Pacific League,League Play,Week 4,Talon Esports vs Global Esports,Global Esports,ban,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 4,Talon Esports vs Global Esports,Talon Esports,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 4,TALON vs Global Esports,Global Esports,ban,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 4,TALON vs Global Esports,TALON,ban,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 4,TALON vs Global Esports,Global Esports,pick,Split
+Champions Tour 2023: Pacific League,League Play,Week 4,TALON vs Global Esports,TALON,pick,Icebox
+Champions Tour 2023: Pacific League,League Play,Week 4,TALON vs Global Esports,Global Esports,ban,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 4,TALON vs Global Esports,TALON,ban,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 5,Paper Rex vs Global Esports,Paper Rex,ban,Haven
 Champions Tour 2023: Pacific League,League Play,Week 5,Paper Rex vs Global Esports,Global Esports,ban,Fracture
 Champions Tour 2023: Pacific League,League Play,Week 5,Paper Rex vs Global Esports,Paper Rex,pick,Icebox
 Champions Tour 2023: Pacific League,League Play,Week 5,Paper Rex vs Global Esports,Global Esports,pick,Split
 Champions Tour 2023: Pacific League,League Play,Week 5,Paper Rex vs Global Esports,Paper Rex,ban,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 5,Paper Rex vs Global Esports,Global Esports,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs DRX,Gen.G,ban,Icebox
-Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs DRX,Gen.G,pick,Haven
-Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs DRX,DRX,pick,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs DRX,Gen.G,ban,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs DRX,DRX,ban,Split
+Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs KIWOOM DRX,Gen.G,ban,Icebox
+Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs KIWOOM DRX,Gen.G,pick,Haven
+Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs KIWOOM DRX,KIWOOM DRX,pick,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs KIWOOM DRX,Gen.G,ban,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 5,Gen.G vs KIWOOM DRX,KIWOOM DRX,ban,Split
 Champions Tour 2023: Pacific League,League Play,Week 5,T1 vs Rex Regum Qeon,Rex Regum Qeon,ban,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 5,T1 vs Rex Regum Qeon,T1,ban,Split
 Champions Tour 2023: Pacific League,League Play,Week 5,T1 vs Rex Regum Qeon,Rex Regum Qeon,pick,Haven
@@ -1525,12 +1525,12 @@ Champions Tour 2023: Pacific League,League Play,Week 5,Team Secret vs DetonatioN
 Champions Tour 2023: Pacific League,League Play,Week 5,Team Secret vs DetonatioN FocusMe,Team Secret,pick,Haven
 Champions Tour 2023: Pacific League,League Play,Week 5,Team Secret vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Split
 Champions Tour 2023: Pacific League,League Play,Week 5,Team Secret vs DetonatioN FocusMe,Team Secret,ban,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs Talon Esports,Talon Esports,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs Talon Esports,ZETA DIVISION,ban,Icebox
-Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs Talon Esports,Talon Esports,pick,Haven
-Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs Talon Esports,ZETA DIVISION,pick,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs Talon Esports,Talon Esports,ban,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs Talon Esports,ZETA DIVISION,ban,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs TALON,TALON,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs TALON,ZETA DIVISION,ban,Icebox
+Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs TALON,TALON,pick,Haven
+Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs TALON,ZETA DIVISION,pick,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs TALON,TALON,ban,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 5,ZETA DIVISION vs TALON,ZETA DIVISION,ban,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 6,T1 vs DetonatioN FocusMe,T1,ban,Haven
 Champions Tour 2023: Pacific League,League Play,Week 6,T1 vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Bind
 Champions Tour 2023: Pacific League,League Play,Week 6,T1 vs DetonatioN FocusMe,T1,pick,Lotus
@@ -1549,24 +1549,24 @@ Champions Tour 2023: Pacific League,League Play,Week 6,Global Esports vs Gen.G,G
 Champions Tour 2023: Pacific League,League Play,Week 6,Global Esports vs Gen.G,Gen.G,pick,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 6,Global Esports vs Gen.G,Global Esports,ban,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 6,Global Esports vs Gen.G,Gen.G,ban,Bind
-Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs DRX,Rex Regum Qeon,ban,Bind
-Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs DRX,DRX,pick,Haven
-Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs DRX,Rex Regum Qeon,pick,Split
-Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs DRX,DRX,ban,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs DRX,Rex Regum Qeon,ban,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 6,Talon Esports vs Paper Rex,Talon Esports,ban,Bind
-Champions Tour 2023: Pacific League,League Play,Week 6,Talon Esports vs Paper Rex,Paper Rex,ban,Haven
-Champions Tour 2023: Pacific League,League Play,Week 6,Talon Esports vs Paper Rex,Talon Esports,pick,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 6,Talon Esports vs Paper Rex,Paper Rex,pick,Split
-Champions Tour 2023: Pacific League,League Play,Week 6,Talon Esports vs Paper Rex,Talon Esports,ban,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 6,Talon Esports vs Paper Rex,Paper Rex,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 7,Talon Esports vs Gen.G,Gen.G,ban,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 7,Talon Esports vs Gen.G,Talon Esports,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 7,Talon Esports vs Gen.G,Gen.G,pick,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 7,Talon Esports vs Gen.G,Talon Esports,pick,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 7,Talon Esports vs Gen.G,Gen.G,ban,Bind
-Champions Tour 2023: Pacific League,League Play,Week 7,Talon Esports vs Gen.G,Talon Esports,ban,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs KIWOOM DRX,Rex Regum Qeon,ban,Bind
+Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs KIWOOM DRX,KIWOOM DRX,pick,Haven
+Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs KIWOOM DRX,Rex Regum Qeon,pick,Split
+Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs KIWOOM DRX,KIWOOM DRX,ban,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 6,Rex Regum Qeon vs KIWOOM DRX,Rex Regum Qeon,ban,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 6,TALON vs Paper Rex,TALON,ban,Bind
+Champions Tour 2023: Pacific League,League Play,Week 6,TALON vs Paper Rex,Paper Rex,ban,Haven
+Champions Tour 2023: Pacific League,League Play,Week 6,TALON vs Paper Rex,TALON,pick,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 6,TALON vs Paper Rex,Paper Rex,pick,Split
+Champions Tour 2023: Pacific League,League Play,Week 6,TALON vs Paper Rex,TALON,ban,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 6,TALON vs Paper Rex,Paper Rex,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 7,TALON vs Gen.G,Gen.G,ban,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 7,TALON vs Gen.G,TALON,ban,Split
+Champions Tour 2023: Pacific League,League Play,Week 7,TALON vs Gen.G,Gen.G,pick,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 7,TALON vs Gen.G,TALON,pick,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 7,TALON vs Gen.G,Gen.G,ban,Bind
+Champions Tour 2023: Pacific League,League Play,Week 7,TALON vs Gen.G,TALON,ban,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 7,ZETA DIVISION vs Paper Rex,Paper Rex,ban,Haven
 Champions Tour 2023: Pacific League,League Play,Week 7,ZETA DIVISION vs Paper Rex,ZETA DIVISION,ban,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 7,ZETA DIVISION vs Paper Rex,Paper Rex,pick,Split
@@ -1585,12 +1585,12 @@ Champions Tour 2023: Pacific League,League Play,Week 7,Team Secret vs T1,Team Se
 Champions Tour 2023: Pacific League,League Play,Week 7,Team Secret vs T1,T1,pick,Bind
 Champions Tour 2023: Pacific League,League Play,Week 7,Team Secret vs T1,Team Secret,ban,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 7,Team Secret vs T1,T1,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 7,DRX vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Haven
-Champions Tour 2023: Pacific League,League Play,Week 7,DRX vs DetonatioN FocusMe,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 7,DRX vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 7,DRX vs DetonatioN FocusMe,DRX,pick,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 7,DRX vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 7,DRX vs DetonatioN FocusMe,DRX,ban,Bind
+Champions Tour 2023: Pacific League,League Play,Week 7,KIWOOM DRX vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Haven
+Champions Tour 2023: Pacific League,League Play,Week 7,KIWOOM DRX vs DetonatioN FocusMe,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 7,KIWOOM DRX vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 7,KIWOOM DRX vs DetonatioN FocusMe,KIWOOM DRX,pick,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 7,KIWOOM DRX vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Split
+Champions Tour 2023: Pacific League,League Play,Week 7,KIWOOM DRX vs DetonatioN FocusMe,KIWOOM DRX,ban,Bind
 Champions Tour 2023: Pacific League,League Play,Week 8,Paper Rex vs Gen.G,Paper Rex,ban,Haven
 Champions Tour 2023: Pacific League,League Play,Week 8,Paper Rex vs Gen.G,Gen.G,ban,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 8,Paper Rex vs Gen.G,Paper Rex,pick,Split
@@ -1603,48 +1603,48 @@ Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs T1,ZETA 
 Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs T1,T1,pick,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs T1,ZETA DIVISION,ban,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs T1,T1,ban,Haven
-Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs DRX,Team Secret,ban,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs DRX,Team Secret,pick,Haven
-Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs DRX,DRX,pick,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs DRX,Team Secret,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs DRX,DRX,ban,Bind
+Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs KIWOOM DRX,Team Secret,ban,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs KIWOOM DRX,Team Secret,pick,Haven
+Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs KIWOOM DRX,KIWOOM DRX,pick,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs KIWOOM DRX,Team Secret,ban,Split
+Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs KIWOOM DRX,KIWOOM DRX,ban,Bind
 Champions Tour 2023: Pacific League,League Play,Week 8,Global Esports vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Haven
 Champions Tour 2023: Pacific League,League Play,Week 8,Global Esports vs DetonatioN FocusMe,Global Esports,ban,Fracture
 Champions Tour 2023: Pacific League,League Play,Week 8,Global Esports vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 8,Global Esports vs DetonatioN FocusMe,Global Esports,pick,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 8,Global Esports vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 8,Global Esports vs DetonatioN FocusMe,Global Esports,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs Rex Regum Qeon,Rex Regum Qeon,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs Rex Regum Qeon,Talon Esports,ban,Fracture
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs Rex Regum Qeon,Rex Regum Qeon,pick,Split
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs Rex Regum Qeon,Talon Esports,pick,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs Rex Regum Qeon,Rex Regum Qeon,ban,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs Rex Regum Qeon,Talon Esports,ban,Bind
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs Rex Regum Qeon,Rex Regum Qeon,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs Rex Regum Qeon,TALON,ban,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs Rex Regum Qeon,Rex Regum Qeon,pick,Split
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs Rex Regum Qeon,TALON,pick,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs Rex Regum Qeon,Rex Regum Qeon,ban,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs Rex Regum Qeon,TALON,ban,Bind
 Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs Gen.G,Gen.G,ban,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs Gen.G,ZETA DIVISION,ban,Bind
 Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs Gen.G,Gen.G,pick,Haven
 Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs Gen.G,ZETA DIVISION,pick,Ascent
 Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs Gen.G,Gen.G,ban,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 8,ZETA DIVISION vs Gen.G,ZETA DIVISION,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs DRX,T1,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs DRX,T1,pick,Bind
-Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs DRX,DRX,pick,Pearl
-Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs DRX,T1,ban,Haven
-Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs DRX,DRX,ban,Fracture
+Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs KIWOOM DRX,T1,ban,Split
+Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs KIWOOM DRX,T1,pick,Bind
+Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs KIWOOM DRX,KIWOOM DRX,pick,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs KIWOOM DRX,T1,ban,Haven
+Champions Tour 2023: Pacific League,League Play,Week 8,T1 vs KIWOOM DRX,KIWOOM DRX,ban,Fracture
 Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs Global Esports,Team Secret,ban,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs Global Esports,Global Esports,ban,Fracture
 Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs Global Esports,Team Secret,pick,Haven
 Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs Global Esports,Global Esports,pick,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs Global Esports,Team Secret,ban,Split
 Champions Tour 2023: Pacific League,League Play,Week 8,Team Secret vs Global Esports,Global Esports,ban,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs DetonatioN FocusMe,Talon Esports,ban,Ascent
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Haven
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs DetonatioN FocusMe,Talon Esports,pick,Lotus
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Bind
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs DetonatioN FocusMe,Talon Esports,ban,Split
-Champions Tour 2023: Pacific League,League Play,Week 8,Talon Esports vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Pearl
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs DetonatioN FocusMe,TALON,ban,Ascent
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Haven
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs DetonatioN FocusMe,TALON,pick,Lotus
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Bind
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs DetonatioN FocusMe,TALON,ban,Split
+Champions Tour 2023: Pacific League,League Play,Week 8,TALON vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Pearl
 Champions Tour 2023: Pacific League,League Play,Week 8,Rex Regum Qeon vs Paper Rex,Rex Regum Qeon,ban,Lotus
 Champions Tour 2023: Pacific League,League Play,Week 8,Rex Regum Qeon vs Paper Rex,Paper Rex,ban,Haven
 Champions Tour 2023: Pacific League,League Play,Week 8,Rex Regum Qeon vs Paper Rex,Rex Regum Qeon,pick,Bind
@@ -1663,12 +1663,12 @@ Champions Tour 2023: Pacific League,Playoffs,Upper Round 1,T1 vs Gen.G,T1,pick,F
 Champions Tour 2023: Pacific League,Playoffs,Upper Round 1,T1 vs Gen.G,Gen.G,pick,Ascent
 Champions Tour 2023: Pacific League,Playoffs,Upper Round 1,T1 vs Gen.G,T1,ban,Haven
 Champions Tour 2023: Pacific League,Playoffs,Upper Round 1,T1 vs Gen.G,Gen.G,ban,Bind
-Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,DRX vs Team Secret,Team Secret,ban,Pearl
-Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,DRX vs Team Secret,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,DRX vs Team Secret,Team Secret,pick,Haven
-Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,DRX vs Team Secret,DRX,pick,Split
-Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,DRX vs Team Secret,Team Secret,ban,Fracture
-Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,DRX vs Team Secret,DRX,ban,Ascent
+Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,KIWOOM DRX vs Team Secret,Team Secret,ban,Pearl
+Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,KIWOOM DRX vs Team Secret,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,KIWOOM DRX vs Team Secret,Team Secret,pick,Haven
+Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,KIWOOM DRX vs Team Secret,KIWOOM DRX,pick,Split
+Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,KIWOOM DRX vs Team Secret,Team Secret,ban,Fracture
+Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,KIWOOM DRX vs Team Secret,KIWOOM DRX,ban,Ascent
 Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,Paper Rex vs T1,T1,ban,Split
 Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,Paper Rex vs T1,Paper Rex,ban,Haven
 Champions Tour 2023: Pacific League,Playoffs,Upper Semifinals,Paper Rex vs T1,T1,pick,Lotus
@@ -1687,36 +1687,36 @@ Champions Tour 2023: Pacific League,Playoffs,Lower Round 1,T1 vs ZETA DIVISION,Z
 Champions Tour 2023: Pacific League,Playoffs,Lower Round 1,T1 vs ZETA DIVISION,T1,pick,Bind
 Champions Tour 2023: Pacific League,Playoffs,Lower Round 1,T1 vs ZETA DIVISION,ZETA DIVISION,ban,Lotus
 Champions Tour 2023: Pacific League,Playoffs,Lower Round 1,T1 vs ZETA DIVISION,T1,ban,Ascent
-Champions Tour 2023: Pacific League,Playoffs,Upper Final,DRX vs Paper Rex,Paper Rex,ban,Haven
-Champions Tour 2023: Pacific League,Playoffs,Upper Final,DRX vs Paper Rex,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,Playoffs,Upper Final,DRX vs Paper Rex,Paper Rex,pick,Fracture
-Champions Tour 2023: Pacific League,Playoffs,Upper Final,DRX vs Paper Rex,DRX,pick,Bind
-Champions Tour 2023: Pacific League,Playoffs,Upper Final,DRX vs Paper Rex,Paper Rex,ban,Split
-Champions Tour 2023: Pacific League,Playoffs,Upper Final,DRX vs Paper Rex,DRX,ban,Ascent
+Champions Tour 2023: Pacific League,Playoffs,Upper Final,KIWOOM DRX vs Paper Rex,Paper Rex,ban,Haven
+Champions Tour 2023: Pacific League,Playoffs,Upper Final,KIWOOM DRX vs Paper Rex,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,Playoffs,Upper Final,KIWOOM DRX vs Paper Rex,Paper Rex,pick,Fracture
+Champions Tour 2023: Pacific League,Playoffs,Upper Final,KIWOOM DRX vs Paper Rex,KIWOOM DRX,pick,Bind
+Champions Tour 2023: Pacific League,Playoffs,Upper Final,KIWOOM DRX vs Paper Rex,Paper Rex,ban,Split
+Champions Tour 2023: Pacific League,Playoffs,Upper Final,KIWOOM DRX vs Paper Rex,KIWOOM DRX,ban,Ascent
 Champions Tour 2023: Pacific League,Playoffs,Lower Round 2,T1 vs Gen.G,T1,ban,Split
 Champions Tour 2023: Pacific League,Playoffs,Lower Round 2,T1 vs Gen.G,Gen.G,ban,Pearl
 Champions Tour 2023: Pacific League,Playoffs,Lower Round 2,T1 vs Gen.G,T1,pick,Fracture
 Champions Tour 2023: Pacific League,Playoffs,Lower Round 2,T1 vs Gen.G,Gen.G,pick,Ascent
 Champions Tour 2023: Pacific League,Playoffs,Lower Round 2,T1 vs Gen.G,T1,ban,Haven
 Champions Tour 2023: Pacific League,Playoffs,Lower Round 2,T1 vs Gen.G,Gen.G,ban,Bind
-Champions Tour 2023: Pacific League,Playoffs,Lower Final,DRX vs T1,DRX,ban,Lotus
-Champions Tour 2023: Pacific League,Playoffs,Lower Final,DRX vs T1,T1,ban,Split
-Champions Tour 2023: Pacific League,Playoffs,Lower Final,DRX vs T1,DRX,pick,Ascent
-Champions Tour 2023: Pacific League,Playoffs,Lower Final,DRX vs T1,T1,pick,Fracture
-Champions Tour 2023: Pacific League,Playoffs,Lower Final,DRX vs T1,DRX,pick,Haven
-Champions Tour 2023: Pacific League,Playoffs,Lower Final,DRX vs T1,T1,pick,Bind
-Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs DRX,Paper Rex,ban,Haven
-Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs DRX,Paper Rex,ban,Split
-Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs DRX,Paper Rex,pick,Fracture
-Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs DRX,DRX,pick,Ascent
-Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs DRX,Paper Rex,pick,Lotus
-Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs DRX,DRX,pick,Pearl
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG Esports,NRG Esports,ban,Ascent
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG Esports,KOI,ban,Split
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG Esports,NRG Esports,pick,Icebox
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG Esports,KOI,pick,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG Esports,NRG Esports,ban,Fracture
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG Esports,KOI,ban,Lotus
+Champions Tour 2023: Pacific League,Playoffs,Lower Final,KIWOOM DRX vs T1,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Pacific League,Playoffs,Lower Final,KIWOOM DRX vs T1,T1,ban,Split
+Champions Tour 2023: Pacific League,Playoffs,Lower Final,KIWOOM DRX vs T1,KIWOOM DRX,pick,Ascent
+Champions Tour 2023: Pacific League,Playoffs,Lower Final,KIWOOM DRX vs T1,T1,pick,Fracture
+Champions Tour 2023: Pacific League,Playoffs,Lower Final,KIWOOM DRX vs T1,KIWOOM DRX,pick,Haven
+Champions Tour 2023: Pacific League,Playoffs,Lower Final,KIWOOM DRX vs T1,T1,pick,Bind
+Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs KIWOOM DRX,Paper Rex,ban,Haven
+Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs KIWOOM DRX,Paper Rex,ban,Split
+Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs KIWOOM DRX,Paper Rex,pick,Fracture
+Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs KIWOOM DRX,KIWOOM DRX,pick,Ascent
+Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs KIWOOM DRX,Paper Rex,pick,Lotus
+Champions Tour 2023: Pacific League,Playoffs,Grand Final,Paper Rex vs KIWOOM DRX,KIWOOM DRX,pick,Pearl
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG,Mega Minors,ban,Ascent
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG,KOI,ban,Split
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG,Mega Minors,pick,Icebox
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG,KOI,pick,Haven
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG,Mega Minors,ban,Fracture
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,KOI vs NRG,KOI,ban,Lotus
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,DetonatioN FocusMe vs Giants Gaming,DetonatioN FocusMe,ban,Split
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,DetonatioN FocusMe vs Giants Gaming,Giants Gaming,ban,Fracture
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,DetonatioN FocusMe vs Giants Gaming,DetonatioN FocusMe,pick,Haven
@@ -1729,12 +1729,12 @@ Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,FunPlus
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,FunPlus Phoenix vs Karmine Corp,Karmine Corp,pick,Haven
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,FunPlus Phoenix vs Karmine Corp,FunPlus Phoenix,ban,Split
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,FunPlus Phoenix vs Karmine Corp,Karmine Corp,ban,Fracture
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs DRX,BBL Esports,ban,Fracture
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs DRX,DRX,pick,Pearl
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs DRX,BBL Esports,pick,Ascent
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs DRX,DRX,ban,Split
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs DRX,BBL Esports,ban,Icebox
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs KIWOOM DRX,BBL Esports,ban,Fracture
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs KIWOOM DRX,KIWOOM DRX,pick,Pearl
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs KIWOOM DRX,BBL Esports,pick,Ascent
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs KIWOOM DRX,KIWOOM DRX,ban,Split
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,BBL Esports vs KIWOOM DRX,BBL Esports,ban,Icebox
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Cloud9 vs Paper Rex,Paper Rex,ban,Icebox
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Cloud9 vs Paper Rex,Cloud9,ban,Ascent
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Cloud9 vs Paper Rex,Paper Rex,pick,Lotus
@@ -1747,54 +1747,54 @@ Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Team He
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Team Heretics vs Evil Geniuses,Team Heretics,pick,Ascent
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Team Heretics vs Evil Geniuses,Evil Geniuses,ban,Fracture
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Team Heretics vs Evil Geniuses,Team Heretics,ban,Split
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs Talon Esports,MIBR,ban,Ascent
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs Talon Esports,Talon Esports,ban,Lotus
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs Talon Esports,MIBR,pick,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs Talon Esports,Talon Esports,pick,Fracture
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs Talon Esports,MIBR,ban,Split
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs Talon Esports,Talon Esports,ban,Pearl
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs TALON,MIBR,ban,Ascent
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs TALON,TALON,ban,Lotus
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs TALON,MIBR,pick,Haven
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs TALON,TALON,pick,Fracture
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs TALON,MIBR,ban,Split
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,MIBR vs TALON,TALON,ban,Pearl
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Gen.G vs LOUD,LOUD,ban,Haven
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Gen.G vs LOUD,Gen.G,ban,Icebox
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Gen.G vs LOUD,LOUD,pick,Pearl
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Gen.G vs LOUD,Gen.G,pick,Fracture
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Gen.G vs LOUD,LOUD,ban,Lotus
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Round of 16,Gen.G vs LOUD,Gen.G,ban,Ascent
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG Esports vs Giants Gaming,NRG Esports,ban,Ascent
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG Esports vs Giants Gaming,Giants Gaming,ban,Fracture
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG Esports vs Giants Gaming,NRG Esports,pick,Lotus
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG Esports vs Giants Gaming,Giants Gaming,pick,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG Esports vs Giants Gaming,NRG Esports,ban,Pearl
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG Esports vs Giants Gaming,Giants Gaming,ban,Split
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG vs Giants Gaming,Mega Minors,ban,Ascent
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG vs Giants Gaming,Giants Gaming,ban,Fracture
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG vs Giants Gaming,Mega Minors,pick,Lotus
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG vs Giants Gaming,Giants Gaming,pick,Haven
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG vs Giants Gaming,Mega Minors,ban,Pearl
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,NRG vs Giants Gaming,Giants Gaming,ban,Split
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,LOUD vs Karmine Corp,LOUD,ban,Icebox
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,LOUD vs Karmine Corp,Karmine Corp,ban,Ascent
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,LOUD vs Karmine Corp,LOUD,pick,Pearl
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,LOUD vs Karmine Corp,Karmine Corp,pick,Split
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,LOUD vs Karmine Corp,LOUD,ban,Lotus
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,LOUD vs Karmine Corp,Karmine Corp,ban,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,DRX vs Cloud9,Cloud9,ban,Fracture
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,DRX vs Cloud9,DRX,ban,Lotus
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,DRX vs Cloud9,Cloud9,pick,Pearl
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,DRX vs Cloud9,DRX,pick,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,DRX vs Cloud9,Cloud9,ban,Ascent
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,DRX vs Cloud9,DRX,ban,Split
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs Talon Esports,Evil Geniuses,ban,Lotus
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs Talon Esports,Talon Esports,ban,Pearl
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs Talon Esports,Evil Geniuses,pick,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs Talon Esports,Talon Esports,pick,Split
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs Talon Esports,Evil Geniuses,ban,Ascent
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs Talon Esports,Talon Esports,ban,Fracture
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG Esports vs LOUD,NRG Esports,ban,Ascent
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG Esports vs LOUD,LOUD,ban,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG Esports vs LOUD,NRG Esports,pick,Split
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG Esports vs LOUD,LOUD,pick,Pearl
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG Esports vs LOUD,NRG Esports,ban,Icebox
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG Esports vs LOUD,LOUD,ban,Lotus
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,DRX vs Talon Esports,Talon Esports,ban,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,DRX vs Talon Esports,DRX,ban,Lotus
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,DRX vs Talon Esports,Talon Esports,pick,Fracture
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,DRX vs Talon Esports,DRX,pick,Ascent
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,DRX vs Talon Esports,Talon Esports,ban,Split
-Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,DRX vs Talon Esports,DRX,ban,Pearl
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,KIWOOM DRX vs Cloud9,Cloud9,ban,Fracture
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,KIWOOM DRX vs Cloud9,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,KIWOOM DRX vs Cloud9,Cloud9,pick,Pearl
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,KIWOOM DRX vs Cloud9,KIWOOM DRX,pick,Haven
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,KIWOOM DRX vs Cloud9,Cloud9,ban,Ascent
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,KIWOOM DRX vs Cloud9,KIWOOM DRX,ban,Split
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs TALON,Evil Geniuses,ban,Lotus
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs TALON,TALON,ban,Pearl
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs TALON,Evil Geniuses,pick,Haven
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs TALON,TALON,pick,Split
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs TALON,Evil Geniuses,ban,Ascent
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Quarterfinals,Evil Geniuses vs TALON,TALON,ban,Fracture
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG vs LOUD,Mega Minors,ban,Ascent
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG vs LOUD,LOUD,ban,Haven
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG vs LOUD,Mega Minors,pick,Split
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG vs LOUD,LOUD,pick,Pearl
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG vs LOUD,Mega Minors,ban,Icebox
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,NRG vs LOUD,LOUD,ban,Lotus
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,KIWOOM DRX vs TALON,TALON,ban,Haven
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,KIWOOM DRX vs TALON,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,KIWOOM DRX vs TALON,TALON,pick,Fracture
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,KIWOOM DRX vs TALON,KIWOOM DRX,pick,Ascent
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,KIWOOM DRX vs TALON,TALON,ban,Split
+Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Alpha - Semifinals,KIWOOM DRX vs TALON,KIWOOM DRX,ban,Pearl
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Omega - Round of 16,Team Liquid vs Team Secret,Team Secret,ban,Ascent
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Omega - Round of 16,Team Liquid vs Team Secret,Team Liquid,ban,Haven
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Omega - Round of 16,Team Liquid vs Team Secret,Team Secret,pick,Icebox
@@ -1879,12 +1879,12 @@ Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Omega - Semifinals,100 Thie
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Omega - Semifinals,100 Thieves vs FNATIC,FNATIC,pick,Icebox
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Omega - Semifinals,100 Thieves vs FNATIC,100 Thieves,ban,Split
 Champions Tour 2023: Lock-In Sao Paulo,Bracket Stage,Omega - Semifinals,100 Thieves vs FNATIC,FNATIC,ban,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs DRX,LOUD,ban,Haven
-Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs DRX,DRX,ban,Lotus
-Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs DRX,LOUD,pick,Pearl
-Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs DRX,DRX,pick,Icebox
-Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs DRX,LOUD,pick,Split
-Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs DRX,DRX,pick,Fracture
+Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs KIWOOM DRX,LOUD,ban,Haven
+Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs KIWOOM DRX,KIWOOM DRX,ban,Lotus
+Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs KIWOOM DRX,LOUD,pick,Pearl
+Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs KIWOOM DRX,KIWOOM DRX,pick,Icebox
+Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs KIWOOM DRX,LOUD,pick,Split
+Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,LOUD vs KIWOOM DRX,KIWOOM DRX,pick,Fracture
 Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,Natus Vincere vs FNATIC,FNATIC,ban,Pearl
 Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,Natus Vincere vs FNATIC,Natus Vincere,ban,Icebox
 Champions Tour 2023: Lock-In Sao Paulo,Playoffs,Semifinals,Natus Vincere vs FNATIC,FNATIC,pick,Haven

@@ -1,4 +1,284 @@
 Tournament,Stage,Match Type,Match Name,Team A,Team B,Team A Score,Team B Score,Match Result
+Valorant Champions 2026,Group Stage,Opening (C),Team Liquid vs Paper Rex,Team Liquid,Paper Rex,1,2,Paper Rex won
+Valorant Champions 2026,Group Stage,Opening (C),TYLOO vs G2 Esports,TYLOO,G2 Esports,0,2,G2 Esports won
+Valorant Champions 2026,Group Stage,Opening (D),Nongshim RedForce vs NRG,Nongshim RedForce,Mega Minors,0,2,NRG won
+Valorant Champions 2026,Group Stage,Opening (D),Karmine Corp vs Xi Lai Gaming,Karmine Corp,Xi Lai Gaming,2,0,Karmine Corp won
+Valorant Champions 2026,Group Stage,Opening (B),Global Esports vs Team Vitality,Global Esports,Team Vitality,1,2,Team Vitality won
+Valorant Champions 2026,Group Stage,Opening (B),LOUD vs EDward Gaming,LOUD,EDward Gaming,2,0,LOUD won
+Valorant Champions 2026,Group Stage,Opening (A),100 Thieves vs T1,100 Thieves,T1,2,0,100 Thieves won
+Valorant Champions 2026,Group Stage,Opening (A),JD Gaming vs FUT Esports,JD Gaming,FUT Esports,0,2,FUT Esports won
+Valorant Champions 2026,Group Stage,Winner's (C),G2 Esports vs Paper Rex,G2 Esports,Paper Rex,1,2,Paper Rex won
+Valorant Champions 2026,Group Stage,Winner's (D),Karmine Corp vs NRG,Karmine Corp,Mega Minors,1,2,NRG won
+Valorant Champions 2026,Group Stage,Winner's (B),Team Vitality vs LOUD,Team Vitality,LOUD,2,0,Team Vitality won
+Valorant Champions 2026,Group Stage,Winner's (A),100 Thieves vs FUT Esports,100 Thieves,FUT Esports,2,0,100 Thieves won
+Valorant Champions 2026,Group Stage,Elimination (C),TYLOO vs Team Liquid,TYLOO,Team Liquid,1,2,Team Liquid won
+Valorant Champions 2026,Group Stage,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,Xi Lai Gaming,Nongshim RedForce,0,2,Nongshim RedForce won
+Valorant Champions 2026,Group Stage,Elimination (B),Global Esports vs EDward Gaming,Global Esports,EDward Gaming,2,0,Global Esports won
+Valorant Champions 2026,Group Stage,Elimination (A),T1 vs JD Gaming,T1,JD Gaming,2,1,T1 won
+Valorant Champions 2026,Group Stage,Decider (C),G2 Esports vs Team Liquid,G2 Esports,Team Liquid,2,0,G2 Esports won
+Valorant Champions 2026,Group Stage,Decider (D),Karmine Corp vs Nongshim RedForce,Karmine Corp,Nongshim RedForce,1,2,Nongshim RedForce won
+Valorant Champions 2026,Group Stage,Decider (B),LOUD vs Global Esports,LOUD,Global Esports,2,0,LOUD won
+Valorant Champions 2026,Group Stage,Decider (A),FUT Esports vs T1,FUT Esports,T1,0,2,T1 won
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,NRG vs T1,Mega Minors,T1,2,0,NRG won
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Paper Rex vs LOUD,Paper Rex,LOUD,0,2,LOUD won
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,100 Thieves vs G2 Esports,100 Thieves,G2 Esports,0,2,G2 Esports won
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,Team Vitality,Nongshim RedForce,2,1,Team Vitality won
+Valorant Champions 2026,Playoffs,Lower Round 1,T1 vs Paper Rex,T1,Paper Rex,2,1,T1 won
+Valorant Champions 2026,Playoffs,Lower Round 1,100 Thieves vs Nongshim RedForce,100 Thieves,Nongshim RedForce,2,1,100 Thieves won
+Valorant Champions 2026,Playoffs,Upper Semifinals,NRG vs LOUD,Mega Minors,LOUD,1,2,LOUD won
+Valorant Champions 2026,Playoffs,Upper Semifinals,G2 Esports vs Team Vitality,G2 Esports,Team Vitality,0,2,Team Vitality won
+Valorant Champions 2026,Playoffs,Lower Round 2,NRG vs 100 Thieves,Mega Minors,100 Thieves,0,2,100 Thieves won
+Valorant Champions 2026,Playoffs,Lower Round 2,G2 Esports vs T1,G2 Esports,T1,2,1,G2 Esports won
+Valorant Champions 2026,Playoffs,Upper Final,Team Vitality vs LOUD,Team Vitality,LOUD,1,2,LOUD won
+Valorant Champions 2026,Playoffs,Lower Round 3,100 Thieves vs G2 Esports,100 Thieves,G2 Esports,2,1,100 Thieves won
+Valorant Champions 2026,Playoffs,Lower Final,Team Vitality vs 100 Thieves,Team Vitality,100 Thieves,3,1,Team Vitality won
+Valorant Champions 2026,Playoffs,Grand Final,LOUD vs Team Vitality,LOUD,Team Vitality,3,1,LOUD won
+VCT 2026: Americas Stage 2,Group Stage,Week 1,LEVIATÁN vs FURIA,LEVIATÁN,FURIA,2,1,LEVIATÁN won
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sentinels vs Cloud9,Sentinels,Cloud9,2,1,Sentinels won
+VCT 2026: Americas Stage 2,Group Stage,Week 1,ENVY vs Evil Geniuses,ENVY,Evil Geniuses,0,2,Evil Geniuses won
+VCT 2026: Americas Stage 2,Group Stage,Week 1,KRÜ Esports vs LOUD,KRÜ Esports,LOUD,1,2,LOUD won
+VCT 2026: Americas Stage 2,Group Stage,Week 1,G2 Esports vs 100 Thieves,G2 Esports,100 Thieves,1,2,100 Thieves won
+VCT 2026: Americas Stage 2,Group Stage,Week 1,NRG vs MIBR,Mega Minors,MIBR,2,1,NRG won
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Evil Geniuses vs LEVIATÁN,Evil Geniuses,LEVIATÁN,0,2,LEVIATÁN won
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs MIBR,ENVY,MIBR,0,2,MIBR won
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs NRG,FURIA,Mega Minors,0,2,NRG won
+VCT 2026: Americas Stage 2,Group Stage,Week 2,100 Thieves vs KRÜ Esports,100 Thieves,KRÜ Esports,2,0,100 Thieves won
+VCT 2026: Americas Stage 2,Group Stage,Week 2,G2 Esports vs Cloud9,G2 Esports,Cloud9,2,0,G2 Esports won
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Sentinels vs LOUD,Sentinels,LOUD,2,0,Sentinels won
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs LEVIATÁN,ENVY,LEVIATÁN,0,2,LEVIATÁN won
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs MIBR,FURIA,MIBR,0,2,MIBR won
+VCT 2026: Americas Stage 2,Group Stage,Week 3,KRÜ Esports vs G2 Esports,KRÜ Esports,G2 Esports,0,2,G2 Esports won
+VCT 2026: Americas Stage 2,Group Stage,Week 3,100 Thieves vs Sentinels,100 Thieves,Sentinels,2,1,100 Thieves won
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs LOUD,Cloud9,LOUD,1,2,LOUD won
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Evil Geniuses vs MIBR,Evil Geniuses,MIBR,0,2,MIBR won
+VCT 2026: Americas Stage 2,Group Stage,Week 3,ENVY vs FURIA,ENVY,FURIA,2,1,ENVY won
+VCT 2026: Americas Stage 2,Group Stage,Week 3,LEVIATÁN vs NRG,LEVIATÁN,Mega Minors,1,2,NRG won
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs KRÜ Esports,Cloud9,KRÜ Esports,2,0,Cloud9 won
+VCT 2026: Americas Stage 2,Group Stage,Week 3,G2 Esports vs Sentinels,G2 Esports,Sentinels,2,1,G2 Esports won
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs FURIA,Evil Geniuses,FURIA,2,0,Evil Geniuses won
+VCT 2026: Americas Stage 2,Group Stage,Week 4,ENVY vs NRG,ENVY,Mega Minors,0,2,NRG won
+VCT 2026: Americas Stage 2,Group Stage,Week 4,100 Thieves vs Cloud9,100 Thieves,Cloud9,0,2,Cloud9 won
+VCT 2026: Americas Stage 2,Group Stage,Week 4,G2 Esports vs LOUD,G2 Esports,LOUD,0,2,LOUD won
+VCT 2026: Americas Stage 2,Group Stage,Week 4,KRÜ Esports vs Sentinels,KRÜ Esports,Sentinels,2,1,KRÜ Esports won
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LEVIATÁN vs MIBR,LEVIATÁN,MIBR,2,0,LEVIATÁN won
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs NRG,Evil Geniuses,Mega Minors,0,2,NRG won
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LOUD vs 100 Thieves,LOUD,100 Thieves,0,2,100 Thieves won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,KRÜ Esports vs BESTIA,KRÜ Esports,BESTIA,2,1,KRÜ Esports won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,ENVY vs M80,ENVY,M80,2,0,ENVY won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,FURIA vs 2Game Esports,FURIA,2Game Esports,2,1,FURIA won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Cloud9 vs Fluxo W7M,Cloud9,Fluxo W7M,2,1,Cloud9 won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,MIBR vs KRÜ Esports,MIBR,KRÜ Esports,2,0,MIBR won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Sentinels vs ENVY,Sentinels,ENVY,0,2,ENVY won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,G2 Esports vs FURIA,G2 Esports,FURIA,1,2,FURIA won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Evil Geniuses vs Cloud9,Evil Geniuses,Cloud9,2,1,Evil Geniuses won
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Cloud9 vs BESTIA,Cloud9,BESTIA,0,2,BESTIA won
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,G2 Esports vs M80,G2 Esports,M80,2,0,G2 Esports won
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Sentinels vs 2Game Esports,Sentinels,2Game Esports,2,0,Sentinels won
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,KRÜ Esports vs Fluxo W7M,KRÜ Esports,Fluxo W7M,2,0,KRÜ Esports won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,MIBR vs ENVY,MIBR,ENVY,2,1,MIBR won
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,FURIA vs Evil Geniuses,FURIA,Evil Geniuses,2,1,FURIA won
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,BESTIA vs G2 Esports,BESTIA,G2 Esports,0,2,G2 Esports won
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,Sentinels vs KRÜ Esports,Sentinels,KRÜ Esports,0,2,KRÜ Esports won
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,ENVY vs G2 Esports,ENVY,G2 Esports,1,2,G2 Esports won
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Evil Geniuses vs KRÜ Esports,Evil Geniuses,KRÜ Esports,2,1,Evil Geniuses won
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LOUD vs FURIA,LOUD,FURIA,2,0,LOUD won
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LEVIATÁN vs MIBR,LEVIATÁN,MIBR,2,0,LEVIATÁN won
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,NRG vs LOUD,Mega Minors,LOUD,2,1,NRG won
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,100 Thieves vs LEVIATÁN,100 Thieves,LEVIATÁN,2,0,100 Thieves won
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,FURIA vs G2 Esports,FURIA,G2 Esports,1,2,G2 Esports won
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,MIBR vs Evil Geniuses,MIBR,Evil Geniuses,2,1,MIBR won
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LEVIATÁN vs G2 Esports,LEVIATÁN,G2 Esports,1,2,G2 Esports won
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LOUD vs MIBR,LOUD,MIBR,2,0,LOUD won
+VCT 2026: Americas Stage 2,Playoffs,Upper Final,NRG vs 100 Thieves,Mega Minors,100 Thieves,0,2,100 Thieves won
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 3,G2 Esports vs LOUD,G2 Esports,LOUD,0,2,LOUD won
+VCT 2026: Americas Stage 2,Playoffs,Lower Final,NRG vs LOUD,Mega Minors,LOUD,2,3,LOUD won
+VCT 2026: Americas Stage 2,Playoffs,Grand Final,100 Thieves vs LOUD,100 Thieves,LOUD,3,2,100 Thieves won
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Gen.G vs ZETA DIVISION,Gen.G,ZETA DIVISION,2,0,Gen.G won
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Team Secret vs VARREL,Team Secret,VARREL,1,2,VARREL won
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,FULL SENSE vs Nongshim RedForce,FULL SENSE,Nongshim RedForce,2,1,FULL SENSE won
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs DetonatioN FocusMe,KIWOOM DRX,DetonatioN FocusMe,2,1,KIWOOM DRX won
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Rex Regum Qeon,Global Esports,0,2,Global Esports won
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Paper Rex vs T1,Paper Rex,T1,1,2,T1 won
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Nongshim RedForce vs Gen.G,Nongshim RedForce,Gen.G,1,2,Gen.G won
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Team Secret,KIWOOM DRX,Team Secret,0,2,Team Secret won
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Global Esports vs FULL SENSE,Global Esports,FULL SENSE,2,0,Global Esports won
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,T1 vs VARREL,T1,VARREL,0,2,VARREL won
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs ZETA DIVISION,Rex Regum Qeon,ZETA DIVISION,0,2,ZETA DIVISION won
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,DetonatioN FocusMe vs Paper Rex,DetonatioN FocusMe,Paper Rex,0,2,Paper Rex won
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Nongshim RedForce vs Global Esports,Nongshim RedForce,Global Esports,2,1,Nongshim RedForce won
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Team Secret vs T1,Team Secret,T1,0,2,T1 won
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Paper Rex vs KIWOOM DRX,Paper Rex,KIWOOM DRX,2,0,Paper Rex won
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Gen.G vs Rex Regum Qeon,Gen.G,Rex Regum Qeon,2,1,Gen.G won
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs DetonatioN FocusMe,VARREL,DetonatioN FocusMe,1,2,DetonatioN FocusMe won
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs ZETA DIVISION,FULL SENSE,ZETA DIVISION,1,2,ZETA DIVISION won
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Team Secret vs Paper Rex,Team Secret,Paper Rex,0,2,Paper Rex won
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Global Esports vs Gen.G,Global Esports,Gen.G,1,2,Gen.G won
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,T1 vs DetonatioN FocusMe,T1,DetonatioN FocusMe,1,2,DetonatioN FocusMe won
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs Rex Regum Qeon,FULL SENSE,Rex Regum Qeon,1,2,Rex Regum Qeon won
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs KIWOOM DRX,VARREL,KIWOOM DRX,2,1,VARREL won
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,ZETA DIVISION vs Nongshim RedForce,ZETA DIVISION,Nongshim RedForce,1,2,Nongshim RedForce won
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Team Secret vs DetonatioN FocusMe,Team Secret,DetonatioN FocusMe,0,2,DetonatioN FocusMe won
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Gen.G vs FULL SENSE,Gen.G,FULL SENSE,2,1,Gen.G won
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs T1,KIWOOM DRX,T1,0,2,T1 won
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Global Esports vs ZETA DIVISION,Global Esports,ZETA DIVISION,2,0,Global Esports won
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,VARREL vs Paper Rex,VARREL,Paper Rex,2,0,VARREL won
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Nongshim RedForce vs Rex Regum Qeon,Nongshim RedForce,Rex Regum Qeon,1,2,Rex Regum Qeon won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,KIWOOM DRX,ONSIDE GAMING,2,0,KIWOOM DRX won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Rex Regum Qeon vs Sharper Esports,Rex Regum Qeon,Sharper Esports,1,2,Sharper Esports won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,FULL SENSE vs QT DIG∞,FULL SENSE,QT DIG∞,2,1,FULL SENSE won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Team Secret vs Xipto Esports,Team Secret,Xipto Esports,2,0,Team Secret won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,ZETA DIVISION,KIWOOM DRX,1,2,KIWOOM DRX won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,DetonatioN FocusMe,Sharper Esports,1,2,Sharper Esports won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,T1 vs FULL SENSE,T1,FULL SENSE,2,0,T1 won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,Nongshim RedForce vs Team Secret,Nongshim RedForce,Team Secret,2,0,Nongshim RedForce won
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,Team Secret vs ONSIDE GAMING,Team Secret,ONSIDE GAMING,0,2,ONSIDE GAMING won
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,FULL SENSE vs Rex Regum Qeon,FULL SENSE,Rex Regum Qeon,2,1,FULL SENSE won
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,DetonatioN FocusMe,QT DIG∞,2,1,DetonatioN FocusMe won
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,ZETA DIVISION vs Xipto Esports,ZETA DIVISION,Xipto Esports,2,1,ZETA DIVISION won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,KIWOOM DRX vs Sharper Esports,KIWOOM DRX,Sharper Esports,2,1,KIWOOM DRX won
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,T1 vs Nongshim RedForce,T1,Nongshim RedForce,0,2,Nongshim RedForce won
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,ONSIDE GAMING vs FULL SENSE,ONSIDE GAMING,FULL SENSE,2,0,ONSIDE GAMING won
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,DetonatioN FocusMe,ZETA DIVISION,2,0,DetonatioN FocusMe won
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,Sharper Esports vs ONSIDE GAMING,Sharper Esports,ONSIDE GAMING,1,2,ONSIDE GAMING won
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,T1 vs DetonatioN FocusMe,T1,DetonatioN FocusMe,2,0,T1 won
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Paper Rex vs Nongshim RedForce,Paper Rex,Nongshim RedForce,0,2,Nongshim RedForce won
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Global Esports vs KIWOOM DRX,Global Esports,KIWOOM DRX,2,1,Global Esports won
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,Gen.G vs Nongshim RedForce,Gen.G,Nongshim RedForce,1,2,Nongshim RedForce won
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,VARREL vs Global Esports,VARREL,Global Esports,0,2,Global Esports won
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,Paper Rex vs ONSIDE GAMING,Paper Rex,ONSIDE GAMING,2,0,Paper Rex won
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,KIWOOM DRX vs T1,KIWOOM DRX,T1,0,2,T1 won
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,VARREL vs Paper Rex,VARREL,Paper Rex,2,1,VARREL won
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,Gen.G vs T1,Gen.G,T1,0,2,T1 won
+VCT 2026: Pacific Stage 2,Playoffs,Upper Final,Nongshim RedForce vs Global Esports,Nongshim RedForce,Global Esports,2,1,Nongshim RedForce won
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 3,VARREL vs T1,VARREL,T1,0,2,T1 won
+VCT 2026: Pacific Stage 2,Playoffs,Lower Final,Global Esports vs T1,Global Esports,T1,3,1,Global Esports won
+VCT 2026: Pacific Stage 2,Playoffs,Grand Final,Nongshim RedForce vs Global Esports,Nongshim RedForce,Global Esports,2,3,Global Esports won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FUT Esports vs Natus Vincere,FUT Esports,Natus Vincere,0,2,Natus Vincere won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Liquid vs Eternal Fire,Team Liquid,Eternal Fire,0,2,Eternal Fire won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FNATIC vs GIANTX,FNATIC,GIANTX,2,0,FNATIC won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,PCIFIC Esports vs Gentle Mates,PCIFIC Esports,Gentle Mates,1,2,Gentle Mates won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Karmine Corp vs Eternal Fire,Karmine Corp,Eternal Fire,2,0,Karmine Corp won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs Natus Vincere,Team Vitality,Natus Vincere,2,1,Team Vitality won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Gentle Mates vs FUT Esports,Gentle Mates,FUT Esports,0,2,FUT Esports won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Heretics vs Team Liquid,Team Heretics,Team Liquid,0,2,Team Liquid won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,GIANTX vs Karmine Corp,GIANTX,Karmine Corp,0,2,Karmine Corp won
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs BBL Esports,Team Vitality,BBL Esports,0,2,BBL Esports won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs PCIFIC Esports,FUT Esports,PCIFIC Esports,2,1,FUT Esports won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FNATIC vs Karmine Corp,FNATIC,Karmine Corp,2,1,FNATIC won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs Team Heretics,Eternal Fire,Team Heretics,0,2,Team Heretics won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Gentle Mates vs Natus Vincere,Gentle Mates,Natus Vincere,2,0,Gentle Mates won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs BBL Esports,FUT Esports,BBL Esports,2,1,FUT Esports won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Liquid vs FNATIC,Team Liquid,FNATIC,2,0,Team Liquid won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,PCIFIC Esports vs Team Vitality,PCIFIC Esports,Team Vitality,0,2,Team Vitality won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs GIANTX,Eternal Fire,GIANTX,0,2,GIANTX won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,BBL Esports vs Natus Vincere,BBL Esports,Natus Vincere,2,1,BBL Esports won
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Heretics vs Karmine Corp,Team Heretics,Karmine Corp,0,2,Karmine Corp won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Liquid,GIANTX,Team Liquid,0,2,Team Liquid won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Gentle Mates vs Team Vitality,Gentle Mates,Team Vitality,1,2,Team Vitality won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Natus Vincere vs PCIFIC Esports,Natus Vincere,PCIFIC Esports,2,0,Natus Vincere won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Eternal Fire vs FNATIC,Eternal Fire,FNATIC,2,0,Eternal Fire won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs Gentle Mates,BBL Esports,Gentle Mates,2,1,BBL Esports won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Heretics,GIANTX,Team Heretics,0,2,Team Heretics won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FUT Esports vs Team Vitality,FUT Esports,Team Vitality,1,2,Team Vitality won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Karmine Corp vs Team Liquid,Karmine Corp,Team Liquid,2,1,Karmine Corp won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs PCIFIC Esports,BBL Esports,PCIFIC Esports,2,1,BBL Esports won
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FNATIC vs Team Heretics,FNATIC,Team Heretics,0,2,Team Heretics won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,GIANTX vs Eintracht Frankfurt,GIANTX,Eintracht Frankfurt,2,1,GIANTX won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,Natus Vincere vs Joblife,Natus Vincere,Joblife,1,2,Joblife won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,PCIFIC Esports,Fire Flux Esports,0,2,Fire Flux Esports won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,FNATIC vs Enterprise Esports,FNATIC,Enterprise Esports,1,2,Enterprise Esports won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,FUT Esports vs GIANTX,FUT Esports,GIANTX,2,0,FUT Esports won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Eternal Fire vs Joblife,Eternal Fire,Joblife,2,1,Eternal Fire won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,Team Heretics,Fire Flux Esports,1,2,Fire Flux Esports won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,Gentle Mates,Enterprise Esports,0,2,Enterprise Esports won
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,Gentle Mates,Eintracht Frankfurt,0,2,Eintracht Frankfurt won
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Team Heretics vs Natus Vincere,Team Heretics,Natus Vincere,2,1,Team Heretics won
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Joblife vs PCIFIC Esports,Joblife,PCIFIC Esports,2,1,Joblife won
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,GIANTX vs FNATIC,GIANTX,FNATIC,0,2,FNATIC won
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Eintracht Frankfurt vs Team Heretics,Eintracht Frankfurt,Team Heretics,2,0,Eintracht Frankfurt won
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Joblife vs FNATIC,Joblife,FNATIC,2,0,Joblife won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,Fire Flux Esports,Enterprise Esports,0,2,Enterprise Esports won
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,FUT Esports vs Eternal Fire,FUT Esports,Eternal Fire,2,0,FUT Esports won
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,Eternal Fire,Eintracht Frankfurt,0,2,Eintracht Frankfurt won
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Fire Flux Esports vs Joblife,Fire Flux Esports,Joblife,2,0,Fire Flux Esports won
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Vitality vs Enterprise Esports,Team Vitality,Enterprise Esports,1,2,Enterprise Esports won
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Liquid vs FUT Esports,Team Liquid,FUT Esports,0,2,FUT Esports won
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,Karmine Corp vs Enterprise Esports,Karmine Corp,Enterprise Esports,2,1,Karmine Corp won
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,BBL Esports vs FUT Esports,BBL Esports,FUT Esports,1,2,FUT Esports won
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Liquid vs Eintracht Frankfurt,Team Liquid,Eintracht Frankfurt,2,1,Team Liquid won
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Vitality vs Fire Flux Esports,Team Vitality,Fire Flux Esports,1,2,Fire Flux Esports won
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,Enterprise Esports vs Team Liquid,Enterprise Esports,Team Liquid,0,2,Team Liquid won
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,BBL Esports vs Fire Flux Esports,BBL Esports,Fire Flux Esports,0,2,Fire Flux Esports won
+VCT 2026: EMEA Stage 2,Playoffs,Upper Final,FUT Esports vs Karmine Corp,FUT Esports,Karmine Corp,0,2,Karmine Corp won
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 3,Team Liquid vs Fire Flux Esports,Team Liquid,Fire Flux Esports,2,0,Team Liquid won
+VCT 2026: EMEA Stage 2,Playoffs,Lower Final,FUT Esports vs Team Liquid,FUT Esports,Team Liquid,0,3,Team Liquid won
+VCT 2026: EMEA Stage 2,Playoffs,Grand Final,Karmine Corp vs Team Liquid,Karmine Corp,Team Liquid,3,1,Karmine Corp won
+VCT 2026: China Stage 2,Group Stage,Week 1,Wolves Esports vs Titan Esports Club,Wolves Esports,Titan Esports Club,2,0,Wolves Esports won
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,Dragon Ranger Gaming,Bilibili Gaming,2,0,Dragon Ranger Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 1,FunPlus Phoenix vs Trace Esports,FunPlus Phoenix,Trace Esports,2,0,FunPlus Phoenix won
+VCT 2026: China Stage 2,Group Stage,Week 1,JD Gaming vs TYLOO,JD Gaming,TYLOO,0,2,TYLOO won
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Titan Esports Club,Dragon Ranger Gaming,Titan Esports Club,2,1,Dragon Ranger Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 1,Bilibili Gaming vs Wolves Esports,Bilibili Gaming,Wolves Esports,2,1,Bilibili Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 1,Nova Esports vs FunPlus Phoenix,Nova Esports,FunPlus Phoenix,2,0,Nova Esports won
+VCT 2026: China Stage 2,Group Stage,Week 1,TYLOO vs Trace Esports,TYLOO,Trace Esports,2,0,TYLOO won
+VCT 2026: China Stage 2,Group Stage,Week 2,Wolves Esports vs All Gamers,Wolves Esports,All Gamers,0,2,All Gamers won
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Titan Esports Club,Xi Lai Gaming,Titan Esports Club,1,2,Titan Esports Club won
+VCT 2026: China Stage 2,Group Stage,Week 2,JD Gaming vs FunPlus Phoenix,JD Gaming,FunPlus Phoenix,0,2,FunPlus Phoenix won
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs TYLOO,EDward Gaming,TYLOO,1,2,TYLOO won
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Bilibili Gaming,All Gamers,Bilibili Gaming,1,2,Bilibili Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,Xi Lai Gaming,Dragon Ranger Gaming,2,0,Xi Lai Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 2,Nova Esports vs JD Gaming,Nova Esports,JD Gaming,2,1,Nova Esports won
+VCT 2026: China Stage 2,Group Stage,Week 2,TYLOO vs FunPlus Phoenix,TYLOO,FunPlus Phoenix,2,1,TYLOO won
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs EDward Gaming,Trace Esports,EDward Gaming,0,2,EDward Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 2,Titan Esports Club vs Bilibili Gaming,Titan Esports Club,Bilibili Gaming,1,2,Bilibili Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Xi Lai Gaming,All Gamers,Xi Lai Gaming,0,2,Xi Lai Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs Nova Esports,Trace Esports,Nova Esports,1,2,Nova Esports won
+VCT 2026: China Stage 2,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Dragon Ranger Gaming,Wolves Esports,1,2,Wolves Esports won
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs JD Gaming,EDward Gaming,JD Gaming,2,0,EDward Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 3,Titan Esports Club vs All Gamers,Titan Esports Club,All Gamers,0,2,All Gamers won
+VCT 2026: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Xi Lai Gaming,Bilibili Gaming,Xi Lai Gaming,2,1,Bilibili Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 3,JD Gaming vs Trace Esports,JD Gaming,Trace Esports,2,0,JD Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 3,EDward Gaming vs Nova Esports,EDward Gaming,Nova Esports,0,2,Nova Esports won
+VCT 2026: China Stage 2,Group Stage,Week 3,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,Wolves Esports,2,1,Xi Lai Gaming won
+VCT 2026: China Stage 2,Group Stage,Week 3,All Gamers vs Dragon Ranger Gaming,All Gamers,Dragon Ranger Gaming,2,1,All Gamers won
+VCT 2026: China Stage 2,Group Stage,Week 3,TYLOO vs Nova Esports,TYLOO,Nova Esports,0,2,Nova Esports won
+VCT 2026: China Stage 2,Group Stage,Week 3,FunPlus Phoenix vs EDward Gaming,FunPlus Phoenix,EDward Gaming,1,2,EDward Gaming won
+VCT 2026: China Stage 2,Group Stage,Seeding,Trace Esports vs Titan Esports Club,Trace Esports,Titan Esports Club,2,0,Trace Esports won
+VCT 2026: China Stage 2,Group Stage,Seeding,EDward Gaming vs All Gamers,EDward Gaming,All Gamers,2,0,EDward Gaming won
+VCT 2026: China Stage 2,Group Stage,Seeding,JD Gaming vs Dragon Ranger Gaming,JD Gaming,Dragon Ranger Gaming,1,2,Dragon Ranger Gaming won
+VCT 2026: China Stage 2,Group Stage,Seeding,TYLOO vs Xi Lai Gaming,TYLOO,Xi Lai Gaming,0,2,Xi Lai Gaming won
+VCT 2026: China Stage 2,Group Stage,Seeding,FunPlus Phoenix vs Wolves Esports,FunPlus Phoenix,Wolves Esports,2,0,FunPlus Phoenix won
+VCT 2026: China Stage 2,Group Stage,Seeding,Nova Esports vs Bilibili Gaming,Nova Esports,Bilibili Gaming,2,0,Nova Esports won
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Trace Esports vs A Team,Trace Esports,A Team,2,0,Trace Esports won
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Titan Esports Club vs KeepBest Gaming,Titan Esports Club,KeepBest Gaming,2,1,Titan Esports Club won
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,FunPlus Phoenix,JD Gaming,1,2,JD Gaming won
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,Wolves Esports,Dragon Ranger Gaming,1,2,Dragon Ranger Gaming won
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,All Gamers vs Trace Esports,All Gamers,Trace Esports,2,1,All Gamers won
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,EDward Gaming,Titan Esports Club,1,2,Titan Esports Club won
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,A Team vs Wolves Esports,A Team,Wolves Esports,1,2,Wolves Esports won
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,KeepBest Gaming,FunPlus Phoenix,0,2,FunPlus Phoenix won
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,EDward Gaming vs Wolves Esports,EDward Gaming,Wolves Esports,2,1,EDward Gaming won
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,Trace Esports vs FunPlus Phoenix,Trace Esports,FunPlus Phoenix,2,0,Trace Esports won
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,All Gamers vs JD Gaming,All Gamers,JD Gaming,2,0,All Gamers won
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,Titan Esports Club,Dragon Ranger Gaming,2,1,Titan Esports Club won
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,JD Gaming vs EDward Gaming,JD Gaming,EDward Gaming,2,0,JD Gaming won
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,Dragon Ranger Gaming,Trace Esports,1,2,Trace Esports won
+VCT 2026: China Stage 2,Play-Ins,Upper Final,All Gamers vs Titan Esports Club,All Gamers,Titan Esports Club,1,2,Titan Esports Club won
+VCT 2026: China Stage 2,Play-Ins,Lower Final,JD Gaming vs Trace Esports,JD Gaming,Trace Esports,0,2,Trace Esports won
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Nova Esports vs JD Gaming,Nova Esports,JD Gaming,0,2,JD Gaming won
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,TYLOO vs Titan Esports Club,TYLOO,Titan Esports Club,2,0,TYLOO won
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,Bilibili Gaming,Trace Esports,2,1,Bilibili Gaming won
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,Xi Lai Gaming,All Gamers,2,1,Xi Lai Gaming won
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,Titan Esports Club vs Nova Esports,Titan Esports Club,Nova Esports,0,2,Nova Esports won
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,All Gamers vs Trace Esports,All Gamers,Trace Esports,2,1,All Gamers won
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,TYLOO vs JD Gaming,TYLOO,JD Gaming,1,2,JD Gaming won
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,Xi Lai Gaming,Bilibili Gaming,1,2,Bilibili Gaming won
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,TYLOO vs All Gamers,TYLOO,All Gamers,2,0,TYLOO won
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs Nova Esports,Xi Lai Gaming,Nova Esports,1,2,Nova Esports won
+VCT 2026: China Stage 2,Playoffs,Upper Final,JD Gaming vs Bilibili Gaming,JD Gaming,Bilibili Gaming,2,0,JD Gaming won
+VCT 2026: China Stage 2,Playoffs,Lower Round 3,Nova Esports vs TYLOO,Nova Esports,TYLOO,0,2,TYLOO won
+VCT 2026: China Stage 2,Playoffs,Lower Final,Bilibili Gaming vs TYLOO,Bilibili Gaming,TYLOO,0,3,TYLOO won
+VCT 2026: China Stage 2,Playoffs,Grand Final,JD Gaming vs TYLOO,JD Gaming,TYLOO,1,3,TYLOO won
 Valorant Masters London 2026,Swiss Stage,Round 1,Xi Lai Gaming vs NRG,Xi Lai Gaming,Mega Minors,0,2,NRG won
 Valorant Masters London 2026,Swiss Stage,Round 1,Team Vitality vs Dragon Ranger Gaming,Team Vitality,Dragon Ranger Gaming,2,0,Team Vitality won
 Valorant Masters London 2026,Swiss Stage,Round 1,FULL SENSE vs FUT Esports,FULL SENSE,FUT Esports,0,2,FUT Esports won
@@ -151,7 +431,7 @@ VCT 2026: Pacific Stage 1,Playoffs,Lower Final,Global Esports vs Paper Rex,Globa
 VCT 2026: Pacific Stage 1,Playoffs,Grand Final,FULL SENSE vs Paper Rex,FULL SENSE,Paper Rex,0,3,Paper Rex won
 VCT 2026: China Stage 1,Group Stage,Week 1,Titan Esports Club vs All Gamers,Titan Esports Club,All Gamers,1,2,All Gamers won
 VCT 2026: China Stage 1,Group Stage,Week 1,Nova Esports vs EDward Gaming,Nova Esports,EDward Gaming,0,2,EDward Gaming won
-VCT 2026: China Stage 1,Group Stage,Week 1,JDG Esports vs FunPlus Phoenix,JDG Esports,FunPlus Phoenix,2,1,JDG Esports won
+VCT 2026: China Stage 1,Group Stage,Week 1,JD Gaming vs FunPlus Phoenix,JD Gaming,FunPlus Phoenix,2,1,JD Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 1,Dragon Ranger Gaming vs Xi Lai Gaming,Dragon Ranger Gaming,Xi Lai Gaming,0,2,Xi Lai Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 1,Wolves Esports vs Trace Esports,Wolves Esports,Trace Esports,0,2,Trace Esports won
 VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs TYLOO,Bilibili Gaming,TYLOO,1,2,TYLOO won
@@ -160,38 +440,38 @@ VCT 2026: China Stage 1,Group Stage,Week 1,FunPlus Phoenix vs All Gamers,FunPlus
 VCT 2026: China Stage 1,Group Stage,Week 1,TYLOO vs Titan Esports Club,TYLOO,Titan Esports Club,2,0,TYLOO won
 VCT 2026: China Stage 1,Group Stage,Week 1,Wolves Esports vs EDward Gaming,Wolves Esports,EDward Gaming,0,2,EDward Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 1,Trace Esports vs Xi Lai Gaming,Trace Esports,Xi Lai Gaming,1,2,Xi Lai Gaming won
-VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JDG Esports,Bilibili Gaming,JDG Esports,2,0,Bilibili Gaming won
+VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JD Gaming,Bilibili Gaming,JD Gaming,2,0,Bilibili Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 2,FunPlus Phoenix vs TYLOO,FunPlus Phoenix,TYLOO,2,1,FunPlus Phoenix won
 VCT 2026: China Stage 1,Group Stage,Week 2,Titan Esports Club vs Bilibili Gaming,Titan Esports Club,Bilibili Gaming,2,0,Titan Esports Club won
 VCT 2026: China Stage 1,Group Stage,Week 2,Xi Lai Gaming vs Nova Esports,Xi Lai Gaming,Nova Esports,2,0,Xi Lai Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Trace Esports,EDward Gaming,Trace Esports,2,0,EDward Gaming won
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs All Gamers,JDG Esports,All Gamers,0,2,All Gamers won
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs All Gamers,JD Gaming,All Gamers,0,2,All Gamers won
 VCT 2026: China Stage 1,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Dragon Ranger Gaming,Wolves Esports,2,1,Dragon Ranger Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 2,Nova Esports vs Trace Esports,Nova Esports,Trace Esports,0,2,Trace Esports won
 VCT 2026: China Stage 1,Group Stage,Week 2,FunPlus Phoenix vs Bilibili Gaming,FunPlus Phoenix,Bilibili Gaming,1,2,Bilibili Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 2,All Gamers vs TYLOO,All Gamers,TYLOO,1,2,TYLOO won
 VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Dragon Ranger Gaming,EDward Gaming,Dragon Ranger Gaming,2,1,EDward Gaming won
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs Titan Esports Club,JDG Esports,Titan Esports Club,2,0,JDG Esports won
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs Titan Esports Club,JD Gaming,Titan Esports Club,2,0,JD Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 2,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,Wolves Esports,2,1,Xi Lai Gaming won
-VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JDG Esports,TYLOO,JDG Esports,0,2,JDG Esports won
+VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JD Gaming,TYLOO,JD Gaming,0,2,JD Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 3,Trace Esports vs Dragon Ranger Gaming,Trace Esports,Dragon Ranger Gaming,1,2,Dragon Ranger Gaming won
 VCT 2026: China Stage 1,Group Stage,Week 3,Titan Esports Club vs FunPlus Phoenix,Titan Esports Club,FunPlus Phoenix,2,0,Titan Esports Club won
 VCT 2026: China Stage 1,Group Stage,Week 3,All Gamers vs Bilibili Gaming,All Gamers,Bilibili Gaming,2,1,All Gamers won
 VCT 2026: China Stage 1,Group Stage,Week 3,Nova Esports vs Wolves Esports,Nova Esports,Wolves Esports,2,0,Nova Esports won
 VCT 2026: China Stage 1,Group Stage,Week 3,EDward Gaming vs Xi Lai Gaming,EDward Gaming,Xi Lai Gaming,1,2,Xi Lai Gaming won
 VCT 2026: China Stage 1,Group Stage,Seeding,TYLOO vs Dragon Ranger Gaming,TYLOO,Dragon Ranger Gaming,2,0,TYLOO won
-VCT 2026: China Stage 1,Group Stage,Seeding,JDG Esports vs EDward Gaming,JDG Esports,EDward Gaming,1,2,EDward Gaming won
+VCT 2026: China Stage 1,Group Stage,Seeding,JD Gaming vs EDward Gaming,JD Gaming,EDward Gaming,1,2,EDward Gaming won
 VCT 2026: China Stage 1,Group Stage,Seeding,Titan Esports Club vs Trace Esports,Titan Esports Club,Trace Esports,1,2,Trace Esports won
 VCT 2026: China Stage 1,Group Stage,Seeding,All Gamers vs Xi Lai Gaming,All Gamers,Xi Lai Gaming,1,2,Xi Lai Gaming won
 VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs Titan Esports Club,Xi Lai Gaming,Titan Esports Club,2,0,Xi Lai Gaming won
-VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JDG Esports vs TYLOO,JDG Esports,TYLOO,2,1,JDG Esports won
+VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JD Gaming vs TYLOO,JD Gaming,TYLOO,2,1,JD Gaming won
 VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,All Gamers vs Trace Esports,All Gamers,Trace Esports,2,0,All Gamers won
 VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,EDward Gaming vs Dragon Ranger Gaming,EDward Gaming,Dragon Ranger Gaming,2,1,EDward Gaming won
 VCT 2026: China Stage 1,Playoffs,Lower Round 1,Titan Esports Club vs TYLOO,Titan Esports Club,TYLOO,1,2,TYLOO won
 VCT 2026: China Stage 1,Playoffs,Lower Round 1,Trace Esports vs Dragon Ranger Gaming,Trace Esports,Dragon Ranger Gaming,0,2,Dragon Ranger Gaming won
-VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JDG Esports,Xi Lai Gaming,JDG Esports,2,0,Xi Lai Gaming won
+VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JD Gaming,Xi Lai Gaming,JD Gaming,2,0,Xi Lai Gaming won
 VCT 2026: China Stage 1,Playoffs,Upper Semifinals,All Gamers vs EDward Gaming,All Gamers,EDward Gaming,0,2,EDward Gaming won
-VCT 2026: China Stage 1,Playoffs,Lower Round 2,JDG Esports vs Dragon Ranger Gaming,JDG Esports,Dragon Ranger Gaming,0,2,Dragon Ranger Gaming won
+VCT 2026: China Stage 1,Playoffs,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,JD Gaming,Dragon Ranger Gaming,0,2,Dragon Ranger Gaming won
 VCT 2026: China Stage 1,Playoffs,Lower Round 2,All Gamers vs TYLOO,All Gamers,TYLOO,2,1,All Gamers won
 VCT 2026: China Stage 1,Playoffs,Upper Final,Xi Lai Gaming vs EDward Gaming,Xi Lai Gaming,EDward Gaming,0,2,EDward Gaming won
 VCT 2026: China Stage 1,Playoffs,Lower Round 3,All Gamers vs Dragon Ranger Gaming,All Gamers,Dragon Ranger Gaming,1,2,Dragon Ranger Gaming won
@@ -314,27 +594,27 @@ VCT 2026: Pacific Kickoff,Main Event,Lower Final,Rex Regum Qeon vs Paper Rex,Rex
 VCT 2026: China Kickoff,Main Event,Upper Round 1,Trace Esports vs Wolves Esports,Trace Esports,Wolves Esports,1,2,Wolves Esports won
 VCT 2026: China Kickoff,Main Event,Upper Round 1,FunPlus Phoenix vs TYLOO,FunPlus Phoenix,TYLOO,0,2,TYLOO won
 VCT 2026: China Kickoff,Main Event,Upper Round 1,All Gamers vs Nova Esports,All Gamers,Nova Esports,2,0,All Gamers won
-VCT 2026: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Titan Esports Club,JDG Esports,Titan Esports Club,2,1,JDG Esports won
+VCT 2026: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Titan Esports Club,JD Gaming,Titan Esports Club,2,1,JD Gaming won
 VCT 2026: China Kickoff,Main Event,Upper Round 2,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,Wolves Esports,2,0,Xi Lai Gaming won
 VCT 2026: China Kickoff,Main Event,Upper Round 2,EDward Gaming vs TYLOO,EDward Gaming,TYLOO,2,0,EDward Gaming won
 VCT 2026: China Kickoff,Main Event,Upper Round 2,Bilibili Gaming vs All Gamers,Bilibili Gaming,All Gamers,0,2,All Gamers won
-VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,Dragon Ranger Gaming,JDG Esports,2,1,Dragon Ranger Gaming won
+VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,Dragon Ranger Gaming,JD Gaming,2,1,Dragon Ranger Gaming won
 VCT 2026: China Kickoff,Main Event,Middle Round 1,Nova Esports vs TYLOO,Nova Esports,TYLOO,0,2,TYLOO won
 VCT 2026: China Kickoff,Main Event,Middle Round 1,Titan Esports Club vs Wolves Esports,Titan Esports Club,Wolves Esports,2,1,Titan Esports Club won
-VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JDG Esports,Trace Esports,JDG Esports,2,1,Trace Esports won
+VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JD Gaming,Trace Esports,JD Gaming,2,1,Trace Esports won
 VCT 2026: China Kickoff,Main Event,Middle Round 1,FunPlus Phoenix vs Bilibili Gaming,FunPlus Phoenix,Bilibili Gaming,0,2,Bilibili Gaming won
 VCT 2026: China Kickoff,Main Event,Middle Round 2,TYLOO vs Titan Esports Club,TYLOO,Titan Esports Club,2,1,TYLOO won
 VCT 2026: China Kickoff,Main Event,Middle Round 2,Trace Esports vs Bilibili Gaming,Trace Esports,Bilibili Gaming,0,2,Bilibili Gaming won
 VCT 2026: China Kickoff,Main Event,Lower Round 1,Nova Esports vs Wolves Esports,Nova Esports,Wolves Esports,1,2,Wolves Esports won
 VCT 2026: China Kickoff,Main Event,Upper Round 3,All Gamers vs Dragon Ranger Gaming,All Gamers,Dragon Ranger Gaming,2,1,All Gamers won
-VCT 2026: China Kickoff,Main Event,Lower Round 1,JDG Esports vs FunPlus Phoenix,JDG Esports,FunPlus Phoenix,2,1,JDG Esports won
+VCT 2026: China Kickoff,Main Event,Lower Round 1,JD Gaming vs FunPlus Phoenix,JD Gaming,FunPlus Phoenix,2,1,JD Gaming won
 VCT 2026: China Kickoff,Main Event,Upper Round 3,Xi Lai Gaming vs EDward Gaming,Xi Lai Gaming,EDward Gaming,2,0,Xi Lai Gaming won
 VCT 2026: China Kickoff,Main Event,Lower Round 2,Trace Esports vs Wolves Esports,Trace Esports,Wolves Esports,2,1,Trace Esports won
 VCT 2026: China Kickoff,Main Event,Middle Round 3,Dragon Ranger Gaming vs TYLOO,Dragon Ranger Gaming,TYLOO,2,1,Dragon Ranger Gaming won
-VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JDG Esports,Titan Esports Club,JDG Esports,1,2,JDG Esports won
+VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JD Gaming,Titan Esports Club,JD Gaming,1,2,JD Gaming won
 VCT 2026: China Kickoff,Main Event,Middle Round 3,EDward Gaming vs Bilibili Gaming,EDward Gaming,Bilibili Gaming,1,2,Bilibili Gaming won
 VCT 2026: China Kickoff,Main Event,Lower Round 3,TYLOO vs Trace Esports,TYLOO,Trace Esports,2,0,TYLOO won
-VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JDG Esports,EDward Gaming,JDG Esports,2,1,EDward Gaming won
+VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JD Gaming,EDward Gaming,JD Gaming,2,1,EDward Gaming won
 VCT 2026: China Kickoff,Main Event,Middle Round 4,Dragon Ranger Gaming vs Bilibili Gaming,Dragon Ranger Gaming,Bilibili Gaming,0,2,Bilibili Gaming won
 VCT 2026: China Kickoff,Main Event,Lower Round 4,TYLOO vs EDward Gaming,TYLOO,EDward Gaming,1,2,EDward Gaming won
 VCT 2026: China Kickoff,Main Event,Lower Round 5,Dragon Ranger Gaming vs EDward Gaming,Dragon Ranger Gaming,EDward Gaming,1,2,EDward Gaming won

@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "npx serve out",
-    "images": "node scripts/hd-images.mjs",
-    "voices": "node scripts/voice-lines.mjs"
+    "images": "node scripts/hd-images.mjs"
   },
   "dependencies": {
     "@fontsource/barlow": "^5.3.1",

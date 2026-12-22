@@ -1,10 +1,873 @@
 Tournament,Tournament ID,Stage,Stage ID,Match Type,Match Name,Match ID,Map,Game ID
+Valorant Champions 2026,2766,Group Stage,5865,Opening (C),Team Liquid vs Paper Rex,753455,Ascent,283184
+Valorant Champions 2026,2766,Group Stage,5865,Opening (C),Team Liquid vs Paper Rex,753455,Haven,283185
+Valorant Champions 2026,2766,Group Stage,5865,Opening (C),Team Liquid vs Paper Rex,753455,Lotus,283186
+Valorant Champions 2026,2766,Group Stage,5865,Opening (C),TYLOO vs G2 Esports,753454,Lotus,283181
+Valorant Champions 2026,2766,Group Stage,5865,Opening (C),TYLOO vs G2 Esports,753454,Sunset,283182
+Valorant Champions 2026,2766,Group Stage,5865,Opening (C),TYLOO vs G2 Esports,753454,Haven,283183
+Valorant Champions 2026,2766,Group Stage,5865,Opening (D),Nongshim RedForce vs NRG,753460,Lotus,283199
+Valorant Champions 2026,2766,Group Stage,5865,Opening (D),Nongshim RedForce vs NRG,753460,Split,283200
+Valorant Champions 2026,2766,Group Stage,5865,Opening (D),Nongshim RedForce vs NRG,753460,Sunset,283201
+Valorant Champions 2026,2766,Group Stage,5865,Opening (D),Karmine Corp vs Xi Lai Gaming,753459,Sunset,283196
+Valorant Champions 2026,2766,Group Stage,5865,Opening (D),Karmine Corp vs Xi Lai Gaming,753459,Abyss,283197
+Valorant Champions 2026,2766,Group Stage,5865,Opening (D),Karmine Corp vs Xi Lai Gaming,753459,Ascent,283198
+Valorant Champions 2026,2766,Group Stage,5865,Opening (B),Global Esports vs Team Vitality,753449,Abyss,283166
+Valorant Champions 2026,2766,Group Stage,5865,Opening (B),Global Esports vs Team Vitality,753449,Ascent,283167
+Valorant Champions 2026,2766,Group Stage,5865,Opening (B),Global Esports vs Team Vitality,753449,Summit,283168
+Valorant Champions 2026,2766,Group Stage,5865,Opening (B),LOUD vs EDward Gaming,753450,Lotus,283169
+Valorant Champions 2026,2766,Group Stage,5865,Opening (B),LOUD vs EDward Gaming,753450,Summit,283170
+Valorant Champions 2026,2766,Group Stage,5865,Opening (B),LOUD vs EDward Gaming,753450,Sunset,283171
+Valorant Champions 2026,2766,Group Stage,5865,Opening (A),100 Thieves vs T1,753444,Summit,283151
+Valorant Champions 2026,2766,Group Stage,5865,Opening (A),100 Thieves vs T1,753444,Ascent,283152
+Valorant Champions 2026,2766,Group Stage,5865,Opening (A),100 Thieves vs T1,753444,Sunset,283153
+Valorant Champions 2026,2766,Group Stage,5865,Opening (A),JD Gaming vs FUT Esports,753445,Ascent,283154
+Valorant Champions 2026,2766,Group Stage,5865,Opening (A),JD Gaming vs FUT Esports,753445,Summit,283155
+Valorant Champions 2026,2766,Group Stage,5865,Opening (A),JD Gaming vs FUT Esports,753445,Split,283156
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (C),G2 Esports vs Paper Rex,753456,Split,283187
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (C),G2 Esports vs Paper Rex,753456,Haven,283188
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (C),G2 Esports vs Paper Rex,753456,Lotus,283189
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (D),Karmine Corp vs NRG,753461,Ascent,283202
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (D),Karmine Corp vs NRG,753461,Summit,283203
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (D),Karmine Corp vs NRG,753461,Haven,283204
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (B),Team Vitality vs LOUD,753451,Ascent,285206
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (B),Team Vitality vs LOUD,753451,Summit,285207
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (B),Team Vitality vs LOUD,753451,Lotus,283174
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (A),100 Thieves vs FUT Esports,753446,Split,283157
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (A),100 Thieves vs FUT Esports,753446,Lotus,283158
+Valorant Champions 2026,2766,Group Stage,5865,Winner's (A),100 Thieves vs FUT Esports,753446,Sunset,283159
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (C),TYLOO vs Team Liquid,753457,Split,283190
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (C),TYLOO vs Team Liquid,753457,Summit,283191
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (C),TYLOO vs Team Liquid,753457,Lotus,283192
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,753462,Summit,283205
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,753462,Sunset,283206
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,753462,Abyss,283207
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (B),Global Esports vs EDward Gaming,753452,Summit,283175
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (B),Global Esports vs EDward Gaming,753452,Sunset,283176
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (B),Global Esports vs EDward Gaming,753452,Lotus,283177
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (A),T1 vs JD Gaming,753447,Lotus,283160
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (A),T1 vs JD Gaming,753447,Abyss,283161
+Valorant Champions 2026,2766,Group Stage,5865,Elimination (A),T1 vs JD Gaming,753447,Haven,283162
+Valorant Champions 2026,2766,Group Stage,5865,Decider (C),G2 Esports vs Team Liquid,753458,Split,283193
+Valorant Champions 2026,2766,Group Stage,5865,Decider (C),G2 Esports vs Team Liquid,753458,Abyss,283194
+Valorant Champions 2026,2766,Group Stage,5865,Decider (C),G2 Esports vs Team Liquid,753458,Ascent,283195
+Valorant Champions 2026,2766,Group Stage,5865,Decider (D),Karmine Corp vs Nongshim RedForce,753463,Sunset,283208
+Valorant Champions 2026,2766,Group Stage,5865,Decider (D),Karmine Corp vs Nongshim RedForce,753463,Summit,283209
+Valorant Champions 2026,2766,Group Stage,5865,Decider (D),Karmine Corp vs Nongshim RedForce,753463,Haven,283210
+Valorant Champions 2026,2766,Group Stage,5865,Decider (B),LOUD vs Global Esports,753453,Split,283178
+Valorant Champions 2026,2766,Group Stage,5865,Decider (B),LOUD vs Global Esports,753453,Sunset,283179
+Valorant Champions 2026,2766,Group Stage,5865,Decider (B),LOUD vs Global Esports,753453,Abyss,283180
+Valorant Champions 2026,2766,Group Stage,5865,Decider (A),FUT Esports vs T1,753448,Sunset,283163
+Valorant Champions 2026,2766,Group Stage,5865,Decider (A),FUT Esports vs T1,753448,Ascent,283164
+Valorant Champions 2026,2766,Group Stage,5865,Decider (A),FUT Esports vs T1,753448,Summit,283165
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,NRG vs T1,754732,Lotus,283271
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,NRG vs T1,754732,Summit,283272
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,NRG vs T1,754732,Abyss,283273
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,Paper Rex vs LOUD,754733,Split,283274
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,Paper Rex vs LOUD,754733,Sunset,283275
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,Paper Rex vs LOUD,754733,Summit,283276
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,100 Thieves vs G2 Esports,754730,Abyss,283265
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,100 Thieves vs G2 Esports,754730,Ascent,283266
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,100 Thieves vs G2 Esports,754730,Summit,283267
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,754731,Split,283268
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,754731,Abyss,283269
+Valorant Champions 2026,2766,Playoffs,5864,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,754731,Haven,283270
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 1,T1 vs Paper Rex,754739,Lotus,283294
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 1,T1 vs Paper Rex,754739,Ascent,283295
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 1,T1 vs Paper Rex,754739,Summit,283296
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 1,100 Thieves vs Nongshim RedForce,754738,Summit,283291
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 1,100 Thieves vs Nongshim RedForce,754738,Sunset,283292
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 1,100 Thieves vs Nongshim RedForce,754738,Ascent,283293
+Valorant Champions 2026,2766,Playoffs,5864,Upper Semifinals,NRG vs LOUD,754735,Haven,283280
+Valorant Champions 2026,2766,Playoffs,5864,Upper Semifinals,NRG vs LOUD,754735,Sunset,283281
+Valorant Champions 2026,2766,Playoffs,5864,Upper Semifinals,NRG vs LOUD,754735,Summit,283282
+Valorant Champions 2026,2766,Playoffs,5864,Upper Semifinals,G2 Esports vs Team Vitality,754734,Abyss,283277
+Valorant Champions 2026,2766,Playoffs,5864,Upper Semifinals,G2 Esports vs Team Vitality,754734,Split,283278
+Valorant Champions 2026,2766,Playoffs,5864,Upper Semifinals,G2 Esports vs Team Vitality,754734,Ascent,283279
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 2,NRG vs 100 Thieves,754740,Sunset,283297
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 2,NRG vs 100 Thieves,754740,Haven,283298
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 2,NRG vs 100 Thieves,754740,Summit,283299
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 2,G2 Esports vs T1,754741,Lotus,283300
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 2,G2 Esports vs T1,754741,Abyss,283301
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 2,G2 Esports vs T1,754741,Ascent,283302
+Valorant Champions 2026,2766,Playoffs,5864,Upper Final,Team Vitality vs LOUD,754736,Lotus,283283
+Valorant Champions 2026,2766,Playoffs,5864,Upper Final,Team Vitality vs LOUD,754736,Summit,283284
+Valorant Champions 2026,2766,Playoffs,5864,Upper Final,Team Vitality vs LOUD,754736,Haven,283285
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 3,100 Thieves vs G2 Esports,754742,Lotus,283303
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 3,100 Thieves vs G2 Esports,754742,Ascent,283304
+Valorant Champions 2026,2766,Playoffs,5864,Lower Round 3,100 Thieves vs G2 Esports,754742,Summit,283305
+Valorant Champions 2026,2766,Playoffs,5864,Lower Final,Team Vitality vs 100 Thieves,754743,Split,283306
+Valorant Champions 2026,2766,Playoffs,5864,Lower Final,Team Vitality vs 100 Thieves,754743,Summit,286701
+Valorant Champions 2026,2766,Playoffs,5864,Lower Final,Team Vitality vs 100 Thieves,754743,Lotus,283308
+Valorant Champions 2026,2766,Playoffs,5864,Lower Final,Team Vitality vs 100 Thieves,754743,Ascent,283309
+Valorant Champions 2026,2766,Playoffs,5864,Lower Final,Team Vitality vs 100 Thieves,754743,Haven,283310
+Valorant Champions 2026,2766,Playoffs,5864,Grand Final,LOUD vs Team Vitality,754737,Summit,283286
+Valorant Champions 2026,2766,Playoffs,5864,Grand Final,LOUD vs Team Vitality,754737,Lotus,283287
+Valorant Champions 2026,2766,Playoffs,5864,Grand Final,LOUD vs Team Vitality,754737,Sunset,283288
+Valorant Champions 2026,2766,Playoffs,5864,Grand Final,LOUD vs Team Vitality,754737,Haven,283289
+Valorant Champions 2026,2766,Playoffs,5864,Grand Final,LOUD vs Team Vitality,754737,Abyss,283290
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,LEVIATÁN vs FURIA,706349,Haven,275064
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,LEVIATÁN vs FURIA,706349,Sunset,275065
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,LEVIATÁN vs FURIA,706349,Split,275066
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,Sentinels vs Cloud9,706350,Summit,275067
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,Sentinels vs Cloud9,706350,Haven,275068
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,Sentinels vs Cloud9,706350,Lotus,275069
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,ENVY vs Evil Geniuses,706351,Ascent,275070
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,ENVY vs Evil Geniuses,706351,Breeze,275071
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,ENVY vs Evil Geniuses,706351,Split,275072
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,KRÜ Esports vs LOUD,706352,Lotus,275073
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,KRÜ Esports vs LOUD,706352,Breeze,275074
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,KRÜ Esports vs LOUD,706352,Sunset,275075
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,G2 Esports vs 100 Thieves,706353,Breeze,275076
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,G2 Esports vs 100 Thieves,706353,Sunset,275077
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,G2 Esports vs 100 Thieves,706353,Haven,275078
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,NRG vs MIBR,706354,Sunset,275079
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,NRG vs MIBR,706354,Breeze,275080
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 1,NRG vs MIBR,706354,Summit,275081
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,Evil Geniuses vs LEVIATÁN,706355,Split,275082
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,Evil Geniuses vs LEVIATÁN,706355,Sunset,275083
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,Evil Geniuses vs LEVIATÁN,706355,Haven,275084
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,ENVY vs MIBR,706356,Haven,275085
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,ENVY vs MIBR,706356,Sunset,275086
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,ENVY vs MIBR,706356,Lotus,275087
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,FURIA vs NRG,706357,Breeze,275088
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,FURIA vs NRG,706357,Summit,275089
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,FURIA vs NRG,706357,Split,275090
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,100 Thieves vs KRÜ Esports,706358,Split,275091
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,100 Thieves vs KRÜ Esports,706358,Ascent,275092
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,100 Thieves vs KRÜ Esports,706358,Haven,275093
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,G2 Esports vs Cloud9,706359,Breeze,275094
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,G2 Esports vs Cloud9,706359,Sunset,275095
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,G2 Esports vs Cloud9,706359,Split,275096
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,Sentinels vs LOUD,706360,Lotus,275097
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,Sentinels vs LOUD,706360,Breeze,275098
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,Sentinels vs LOUD,706360,Ascent,275099
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,ENVY vs LEVIATÁN,706361,Split,275100
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,ENVY vs LEVIATÁN,706361,Summit,275101
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,ENVY vs LEVIATÁN,706361,Ascent,275102
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,FURIA vs MIBR,706362,Haven,275103
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,FURIA vs MIBR,706362,Breeze,275104
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 2,FURIA vs MIBR,706362,Sunset,275105
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,KRÜ Esports vs G2 Esports,706364,Breeze,275106
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,KRÜ Esports vs G2 Esports,706364,Lotus,275107
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,KRÜ Esports vs G2 Esports,706364,Split,275108
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,100 Thieves vs Sentinels,706365,Sunset,275109
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,100 Thieves vs Sentinels,706365,Ascent,275110
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,100 Thieves vs Sentinels,706365,Breeze,275111
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,Cloud9 vs LOUD,706366,Haven,275112
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,Cloud9 vs LOUD,706366,Sunset,275113
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,Cloud9 vs LOUD,706366,Summit,275114
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,Evil Geniuses vs MIBR,706367,Haven,275115
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,Evil Geniuses vs MIBR,706367,Ascent,275116
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,Evil Geniuses vs MIBR,706367,Breeze,275117
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,ENVY vs FURIA,706368,Haven,275118
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,ENVY vs FURIA,706368,Sunset,275119
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,ENVY vs FURIA,706368,Ascent,275120
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,LEVIATÁN vs NRG,706369,Summit,275121
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,LEVIATÁN vs NRG,706369,Sunset,275122
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,LEVIATÁN vs NRG,706369,Haven,275123
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,Cloud9 vs KRÜ Esports,706370,Breeze,275124
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,Cloud9 vs KRÜ Esports,706370,Split,275125
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,Cloud9 vs KRÜ Esports,706370,Haven,275126
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,G2 Esports vs Sentinels,706371,Breeze,275127
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,G2 Esports vs Sentinels,706371,Lotus,275128
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 3,G2 Esports vs Sentinels,706371,Split,275129
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,Evil Geniuses vs FURIA,706372,Summit,275130
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,Evil Geniuses vs FURIA,706372,Breeze,275131
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,Evil Geniuses vs FURIA,706372,Haven,275132
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,ENVY vs NRG,706373,Breeze,275133
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,ENVY vs NRG,706373,Haven,275134
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,ENVY vs NRG,706373,Split,275135
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,100 Thieves vs Cloud9,706374,Split,275136
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,100 Thieves vs Cloud9,706374,Breeze,275137
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,100 Thieves vs Cloud9,706374,Haven,275138
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,G2 Esports vs LOUD,706375,Sunset,275139
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,G2 Esports vs LOUD,706375,Lotus,275140
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,G2 Esports vs LOUD,706375,Haven,275141
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,KRÜ Esports vs Sentinels,706376,Summit,275142
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,KRÜ Esports vs Sentinels,706376,Sunset,275143
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,KRÜ Esports vs Sentinels,706376,Breeze,275144
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,LEVIATÁN vs MIBR,706377,Split,275145
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,LEVIATÁN vs MIBR,706377,Sunset,275146
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,LEVIATÁN vs MIBR,706377,Lotus,275147
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,Evil Geniuses vs NRG,706378,Lotus,275148
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,Evil Geniuses vs NRG,706378,Breeze,275149
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,Evil Geniuses vs NRG,706378,Haven,275150
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,LOUD vs 100 Thieves,706379,Summit,275151
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,LOUD vs 100 Thieves,706379,Haven,275152
+VCT 2026: Americas Stage 2,2977,Group Stage,5781,Week 4,LOUD vs 100 Thieves,706379,Ascent,275153
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,KRÜ Esports vs BESTIA,729742,Breeze,278962
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,KRÜ Esports vs BESTIA,729742,Sunset,278963
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,KRÜ Esports vs BESTIA,729742,Summit,278964
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,ENVY vs M80,729743,Ascent,278965
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,ENVY vs M80,729743,Split,278966
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,ENVY vs M80,729743,Summit,278967
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,FURIA vs 2Game Esports,729744,Ascent,278968
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,FURIA vs 2Game Esports,729744,Split,278969
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,FURIA vs 2Game Esports,729744,Sunset,278970
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,Cloud9 vs Fluxo W7M,729745,Lotus,278971
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,Cloud9 vs Fluxo W7M,729745,Breeze,278972
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Round 1,Cloud9 vs Fluxo W7M,729745,Split,278973
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,MIBR vs KRÜ Esports,729746,Breeze,278974
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,MIBR vs KRÜ Esports,729746,Sunset,278975
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,MIBR vs KRÜ Esports,729746,Lotus,278976
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,Sentinels vs ENVY,729747,Ascent,278977
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,Sentinels vs ENVY,729747,Summit,278978
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,Sentinels vs ENVY,729747,Sunset,278979
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,G2 Esports vs FURIA,729748,Split,278980
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,G2 Esports vs FURIA,729748,Haven,278981
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,G2 Esports vs FURIA,729748,Breeze,278982
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,Evil Geniuses vs Cloud9,729749,Breeze,278983
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,Evil Geniuses vs Cloud9,729749,Haven,278984
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Quarterfinals,Evil Geniuses vs Cloud9,729749,Sunset,278985
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,Cloud9 vs BESTIA,729752,Lotus,278992
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,Cloud9 vs BESTIA,729752,Breeze,278993
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,Cloud9 vs BESTIA,729752,Split,278994
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,G2 Esports vs M80,729753,Breeze,278995
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,G2 Esports vs M80,729753,Sunset,278996
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,G2 Esports vs M80,729753,Lotus,278997
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,Sentinels vs 2Game Esports,729754,Haven,278998
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,Sentinels vs 2Game Esports,729754,Split,278999
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,Sentinels vs 2Game Esports,729754,Lotus,279000
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,KRÜ Esports vs Fluxo W7M,729755,Lotus,279001
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,KRÜ Esports vs Fluxo W7M,729755,Ascent,279002
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 1,KRÜ Esports vs Fluxo W7M,729755,Sunset,279003
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Semifinals,MIBR vs ENVY,729750,Sunset,278986
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Semifinals,MIBR vs ENVY,729750,Ascent,278987
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Semifinals,MIBR vs ENVY,729750,Split,278988
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Semifinals,FURIA vs Evil Geniuses,729751,Sunset,278989
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Semifinals,FURIA vs Evil Geniuses,729751,Breeze,278990
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Upper Semifinals,FURIA vs Evil Geniuses,729751,Haven,278991
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 2,BESTIA vs G2 Esports,729756,Breeze,279004
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 2,BESTIA vs G2 Esports,729756,Ascent,279005
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 2,BESTIA vs G2 Esports,729756,Lotus,279006
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 2,Sentinels vs KRÜ Esports,729757,Ascent,279007
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 2,Sentinels vs KRÜ Esports,729757,Haven,279008
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 2,Sentinels vs KRÜ Esports,729757,Sunset,279009
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 3,ENVY vs G2 Esports,729758,Lotus,279010
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 3,ENVY vs G2 Esports,729758,Ascent,279011
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 3,ENVY vs G2 Esports,729758,Haven,279012
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 3,Evil Geniuses vs KRÜ Esports,729759,Lotus,279013
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 3,Evil Geniuses vs KRÜ Esports,729759,Sunset,279014
+VCT 2026: Americas Stage 2,2977,Play-Ins,5780,Lower Round 3,Evil Geniuses vs KRÜ Esports,729759,Summit,279015
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Round 1,LOUD vs FURIA,734302,Haven,280023
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Round 1,LOUD vs FURIA,734302,Summit,280024
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Round 1,LOUD vs FURIA,734302,Ascent,280025
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Round 1,LEVIATÁN vs MIBR,734303,Abyss,280026
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Round 1,LEVIATÁN vs MIBR,734303,Haven,280027
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Round 1,LEVIATÁN vs MIBR,734303,Lotus,280028
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Semifinals,NRG vs LOUD,734304,Ascent,280029
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Semifinals,NRG vs LOUD,734304,Abyss,280030
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Semifinals,NRG vs LOUD,734304,Lotus,280031
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Semifinals,100 Thieves vs LEVIATÁN,734305,Lotus,280032
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Semifinals,100 Thieves vs LEVIATÁN,734305,Summit,280033
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Semifinals,100 Thieves vs LEVIATÁN,734305,Ascent,280034
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 1,FURIA vs G2 Esports,734309,Haven,280043
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 1,FURIA vs G2 Esports,734309,Sunset,280044
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 1,FURIA vs G2 Esports,734309,Abyss,280045
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 1,MIBR vs Evil Geniuses,734310,Lotus,280046
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 1,MIBR vs Evil Geniuses,734310,Sunset,280047
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 1,MIBR vs Evil Geniuses,734310,Haven,280048
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 2,LEVIATÁN vs G2 Esports,734311,Split,280049
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 2,LEVIATÁN vs G2 Esports,734311,Abyss,280050
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 2,LEVIATÁN vs G2 Esports,734311,Summit,280051
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 2,LOUD vs MIBR,734312,Lotus,280052
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 2,LOUD vs MIBR,734312,Sunset,280053
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 2,LOUD vs MIBR,734312,Abyss,280054
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Final,NRG vs 100 Thieves,734307,Abyss,280035
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Final,NRG vs 100 Thieves,734307,Sunset,280036
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Upper Final,NRG vs 100 Thieves,734307,Summit,280037
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 3,G2 Esports vs LOUD,734313,Abyss,280055
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 3,G2 Esports vs LOUD,734313,Summit,280056
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Round 3,G2 Esports vs LOUD,734313,Lotus,280057
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Final,NRG vs LOUD,734314,Abyss,280058
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Final,NRG vs LOUD,734314,Sunset,280059
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Final,NRG vs LOUD,734314,Summit,280060
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Final,NRG vs LOUD,734314,Haven,280061
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Lower Final,NRG vs LOUD,734314,Lotus,280062
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Grand Final,100 Thieves vs LOUD,734308,Split,280038
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Grand Final,100 Thieves vs LOUD,734308,Sunset,280039
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Grand Final,100 Thieves vs LOUD,734308,Ascent,280040
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Grand Final,100 Thieves vs LOUD,734308,Summit,280041
+VCT 2026: Americas Stage 2,2977,Playoffs,5779,Grand Final,100 Thieves vs LOUD,734308,Haven,280042
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Gen.G vs ZETA DIVISION,698884,Ascent,273205
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Gen.G vs ZETA DIVISION,698884,Sunset,273206
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Gen.G vs ZETA DIVISION,698884,Haven,273207
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Team Secret vs VARREL,698885,Split,273208
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Team Secret vs VARREL,698885,Haven,273209
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Team Secret vs VARREL,698885,Summit,273210
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,FULL SENSE vs Nongshim RedForce,698886,Haven,273211
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,FULL SENSE vs Nongshim RedForce,698886,Split,273212
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,FULL SENSE vs Nongshim RedForce,698886,Ascent,273213
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,KIWOOM DRX vs DetonatioN FocusMe,698887,Split,273214
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,KIWOOM DRX vs DetonatioN FocusMe,698887,Sunset,273215
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,KIWOOM DRX vs DetonatioN FocusMe,698887,Summit,273216
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Rex Regum Qeon vs Global Esports,698888,Sunset,273217
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Rex Regum Qeon vs Global Esports,698888,Summit,273218
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Rex Regum Qeon vs Global Esports,698888,Breeze,273219
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Paper Rex vs T1,698889,Sunset,273220
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Paper Rex vs T1,698889,Ascent,273221
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Paper Rex vs T1,698889,Breeze,273222
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Nongshim RedForce vs Gen.G,698890,Split,273223
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Nongshim RedForce vs Gen.G,698890,Ascent,273224
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,Nongshim RedForce vs Gen.G,698890,Haven,273225
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,KIWOOM DRX vs Team Secret,698891,Sunset,273226
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,KIWOOM DRX vs Team Secret,698891,Haven,273227
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 1,KIWOOM DRX vs Team Secret,698891,Summit,273228
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Global Esports vs FULL SENSE,698892,Ascent,273229
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Global Esports vs FULL SENSE,698892,Summit,273230
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Global Esports vs FULL SENSE,698892,Sunset,273231
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,T1 vs VARREL,698893,Split,273232
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,T1 vs VARREL,698893,Haven,273233
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,T1 vs VARREL,698893,Sunset,273234
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Rex Regum Qeon vs ZETA DIVISION,698894,Haven,273235
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Rex Regum Qeon vs ZETA DIVISION,698894,Breeze,273236
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Rex Regum Qeon vs ZETA DIVISION,698894,Sunset,273237
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,DetonatioN FocusMe vs Paper Rex,698895,Summit,273238
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,DetonatioN FocusMe vs Paper Rex,698895,Ascent,273239
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,DetonatioN FocusMe vs Paper Rex,698895,Split,273240
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Nongshim RedForce vs Global Esports,698897,Ascent,273241
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Nongshim RedForce vs Global Esports,698897,Breeze,278340
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Nongshim RedForce vs Global Esports,698897,Sunset,273243
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Team Secret vs T1,698898,Ascent,273244
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Team Secret vs T1,698898,Haven,273245
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Team Secret vs T1,698898,Sunset,273246
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Paper Rex vs KIWOOM DRX,698899,Summit,273247
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Paper Rex vs KIWOOM DRX,698899,Breeze,278415
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Paper Rex vs KIWOOM DRX,698899,Split,273249
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Gen.G vs Rex Regum Qeon,698901,Haven,273250
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Gen.G vs Rex Regum Qeon,698901,Summit,273251
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 2,Gen.G vs Rex Regum Qeon,698901,Sunset,273252
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,VARREL vs DetonatioN FocusMe,698902,Lotus,273253
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,VARREL vs DetonatioN FocusMe,698902,Ascent,278738
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,VARREL vs DetonatioN FocusMe,698902,Haven,273255
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,FULL SENSE vs ZETA DIVISION,698903,Split,273256
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,FULL SENSE vs ZETA DIVISION,698903,Sunset,273257
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,FULL SENSE vs ZETA DIVISION,698903,Haven,273258
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,Team Secret vs Paper Rex,698904,Summit,273259
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,Team Secret vs Paper Rex,698904,Ascent,273260
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,Team Secret vs Paper Rex,698904,Sunset,273261
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,Global Esports vs Gen.G,698905,Breeze,273262
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,Global Esports vs Gen.G,698905,Sunset,273263
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,Global Esports vs Gen.G,698905,Summit,273264
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,T1 vs DetonatioN FocusMe,698906,Sunset,273265
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,T1 vs DetonatioN FocusMe,698906,Haven,273266
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,T1 vs DetonatioN FocusMe,698906,Ascent,273267
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,FULL SENSE vs Rex Regum Qeon,698907,Summit,273268
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,FULL SENSE vs Rex Regum Qeon,698907,Ascent,273269
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,FULL SENSE vs Rex Regum Qeon,698907,Sunset,273270
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,VARREL vs KIWOOM DRX,698908,Summit,273271
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,VARREL vs KIWOOM DRX,698908,Sunset,273272
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,VARREL vs KIWOOM DRX,698908,Haven,273273
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,ZETA DIVISION vs Nongshim RedForce,698909,Sunset,273274
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,ZETA DIVISION vs Nongshim RedForce,698909,Breeze,273275
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 3,ZETA DIVISION vs Nongshim RedForce,698909,Haven,273276
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Team Secret vs DetonatioN FocusMe,698910,Breeze,273277
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Team Secret vs DetonatioN FocusMe,698910,Split,273278
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Team Secret vs DetonatioN FocusMe,698910,Ascent,273279
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Gen.G vs FULL SENSE,698911,Lotus,273280
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Gen.G vs FULL SENSE,698911,Sunset,273281
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Gen.G vs FULL SENSE,698911,Split,273282
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,KIWOOM DRX vs T1,698912,Lotus,273283
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,KIWOOM DRX vs T1,698912,Breeze,273284
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,KIWOOM DRX vs T1,698912,Summit,273285
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Global Esports vs ZETA DIVISION,698913,Breeze,273286
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Global Esports vs ZETA DIVISION,698913,Split,273287
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Global Esports vs ZETA DIVISION,698913,Sunset,273288
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,VARREL vs Paper Rex,698914,Split,273289
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,VARREL vs Paper Rex,698914,Sunset,273290
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,VARREL vs Paper Rex,698914,Lotus,273291
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Nongshim RedForce vs Rex Regum Qeon,698915,Breeze,273292
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Nongshim RedForce vs Rex Regum Qeon,698915,Sunset,273293
+VCT 2026: Pacific Stage 2,2776,Group Stage,5376,Week 4,Nongshim RedForce vs Rex Regum Qeon,698915,Haven,273294
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,730535,Lotus,279285
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,730535,Sunset,279286
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,730535,Haven,279287
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,Rex Regum Qeon vs Sharper Esports,730536,Haven,279288
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,Rex Regum Qeon vs Sharper Esports,730536,Sunset,279289
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,Rex Regum Qeon vs Sharper Esports,730536,Breeze,279290
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,FULL SENSE vs QT DIG∞,730537,Split,279291
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,FULL SENSE vs QT DIG∞,730537,Haven,279292
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,FULL SENSE vs QT DIG∞,730537,Summit,279293
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,Team Secret vs Xipto Esports,730538,Summit,279294
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,Team Secret vs Xipto Esports,730538,Sunset,279295
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Round 1,Team Secret vs Xipto Esports,730538,Split,279296
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,730539,Lotus,279297
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,730539,Sunset,279298
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,730539,Haven,279299
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,730540,Ascent,279300
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,730540,Sunset,279301
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,730540,Breeze,279302
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,T1 vs FULL SENSE,730541,Breeze,279303
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,T1 vs FULL SENSE,730541,Lotus,279304
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,T1 vs FULL SENSE,730541,Ascent,279305
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,Nongshim RedForce vs Team Secret,730542,Summit,279306
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,Nongshim RedForce vs Team Secret,730542,Breeze,279307
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Quarterfinals,Nongshim RedForce vs Team Secret,730542,Sunset,279308
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,Team Secret vs ONSIDE GAMING,730545,Ascent,279315
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,Team Secret vs ONSIDE GAMING,730545,Split,279316
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,Team Secret vs ONSIDE GAMING,730545,Haven,279317
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,FULL SENSE vs Rex Regum Qeon,730546,Summit,279318
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,FULL SENSE vs Rex Regum Qeon,730546,Sunset,279319
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,FULL SENSE vs Rex Regum Qeon,730546,Lotus,279320
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,730547,Ascent,280620
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,730547,Lotus,279322
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,730547,Breeze,279323
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,ZETA DIVISION vs Xipto Esports,730548,Haven,279324
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,ZETA DIVISION vs Xipto Esports,730548,Split,279325
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 1,ZETA DIVISION vs Xipto Esports,730548,Sunset,279326
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Semifinals,KIWOOM DRX vs Sharper Esports,730543,Haven,279309
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Semifinals,KIWOOM DRX vs Sharper Esports,730543,Ascent,279310
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Semifinals,KIWOOM DRX vs Sharper Esports,730543,Sunset,279311
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Semifinals,T1 vs Nongshim RedForce,730544,Ascent,279312
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Semifinals,T1 vs Nongshim RedForce,730544,Haven,279313
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Upper Semifinals,T1 vs Nongshim RedForce,730544,Sunset,279314
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 2,ONSIDE GAMING vs FULL SENSE,730549,Sunset,279327
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 2,ONSIDE GAMING vs FULL SENSE,730549,Haven,279328
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 2,ONSIDE GAMING vs FULL SENSE,730549,Lotus,279329
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,730550,Ascent,279330
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,730550,Split,279331
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,730550,Breeze,279332
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 3,Sharper Esports vs ONSIDE GAMING,730551,Ascent,279333
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 3,Sharper Esports vs ONSIDE GAMING,730551,Haven,279334
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 3,Sharper Esports vs ONSIDE GAMING,730551,Breeze,279335
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 3,T1 vs DetonatioN FocusMe,730552,Ascent,279336
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 3,T1 vs DetonatioN FocusMe,730552,Haven,279337
+VCT 2026: Pacific Stage 2,2776,Play-Ins,5377,Lower Round 3,T1 vs DetonatioN FocusMe,730552,Breeze,279338
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Round 1,Paper Rex vs Nongshim RedForce,742476,Abyss,281138
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Round 1,Paper Rex vs Nongshim RedForce,742476,Split,281139
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Round 1,Paper Rex vs Nongshim RedForce,742476,Ascent,281140
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Round 1,Global Esports vs KIWOOM DRX,742477,Lotus,281141
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Round 1,Global Esports vs KIWOOM DRX,742477,Ascent,281142
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Round 1,Global Esports vs KIWOOM DRX,742477,Abyss,281143
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Semifinals,Gen.G vs Nongshim RedForce,742478,Ascent,281144
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Semifinals,Gen.G vs Nongshim RedForce,742478,Summit,281145
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Semifinals,Gen.G vs Nongshim RedForce,742478,Sunset,281146
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Semifinals,VARREL vs Global Esports,742479,Split,281147
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Semifinals,VARREL vs Global Esports,742479,Summit,281148
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Semifinals,VARREL vs Global Esports,742479,Haven,281149
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 1,Paper Rex vs ONSIDE GAMING,742482,Abyss,281158
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 1,Paper Rex vs ONSIDE GAMING,742482,Ascent,281159
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 1,Paper Rex vs ONSIDE GAMING,742482,Split,281160
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 1,KIWOOM DRX vs T1,742483,Lotus,281161
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 1,KIWOOM DRX vs T1,742483,Abyss,281162
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 1,KIWOOM DRX vs T1,742483,Sunset,281163
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 2,VARREL vs Paper Rex,742484,Lotus,281164
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 2,VARREL vs Paper Rex,742484,Split,281165
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 2,VARREL vs Paper Rex,742484,Sunset,281166
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 2,Gen.G vs T1,742485,Lotus,281167
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 2,Gen.G vs T1,742485,Split,281168
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 2,Gen.G vs T1,742485,Abyss,281169
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Final,Nongshim RedForce vs Global Esports,742480,Haven,281150
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Final,Nongshim RedForce vs Global Esports,742480,Ascent,281151
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Upper Final,Nongshim RedForce vs Global Esports,742480,Abyss,281152
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 3,VARREL vs T1,742486,Haven,281170
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 3,VARREL vs T1,742486,Lotus,281171
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Round 3,VARREL vs T1,742486,Sunset,281172
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Final,Global Esports vs T1,742487,Split,281173
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Final,Global Esports vs T1,742487,Lotus,281174
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Final,Global Esports vs T1,742487,Ascent,281175
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Final,Global Esports vs T1,742487,Haven,281176
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Lower Final,Global Esports vs T1,742487,Sunset,281177
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Grand Final,Nongshim RedForce vs Global Esports,742481,Sunset,281153
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Grand Final,Nongshim RedForce vs Global Esports,742481,Split,281154
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Grand Final,Nongshim RedForce vs Global Esports,742481,Abyss,281155
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Grand Final,Nongshim RedForce vs Global Esports,742481,Lotus,281156
+VCT 2026: Pacific Stage 2,2776,Playoffs,5378,Grand Final,Nongshim RedForce vs Global Esports,742481,Haven,281157
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,FUT Esports vs Natus Vincere,712803,Split,276498
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,FUT Esports vs Natus Vincere,712803,Ascent,276499
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,FUT Esports vs Natus Vincere,712803,Sunset,276500
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Liquid vs Eternal Fire,712804,Split,276501
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Liquid vs Eternal Fire,712804,Lotus,276502
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Liquid vs Eternal Fire,712804,Haven,276503
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,FNATIC vs GIANTX,712805,Ascent,276504
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,FNATIC vs GIANTX,712805,Sunset,276505
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,FNATIC vs GIANTX,712805,Split,276506
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,PCIFIC Esports vs Gentle Mates,712806,Split,276507
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,PCIFIC Esports vs Gentle Mates,712806,Sunset,276508
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,PCIFIC Esports vs Gentle Mates,712806,Ascent,276509
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Karmine Corp vs Eternal Fire,712807,Sunset,276510
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Karmine Corp vs Eternal Fire,712807,Lotus,276511
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Karmine Corp vs Eternal Fire,712807,Haven,276512
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Vitality vs Natus Vincere,712808,Sunset,276513
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Vitality vs Natus Vincere,712808,Breeze,276514
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Vitality vs Natus Vincere,712808,Split,276515
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Gentle Mates vs FUT Esports,712809,Sunset,276516
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Gentle Mates vs FUT Esports,712809,Haven,276517
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Gentle Mates vs FUT Esports,712809,Lotus,276518
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Heretics vs Team Liquid,712810,Breeze,276519
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Heretics vs Team Liquid,712810,Ascent,276520
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Heretics vs Team Liquid,712810,Haven,276521
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,GIANTX vs Karmine Corp,712811,Haven,276522
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,GIANTX vs Karmine Corp,712811,Ascent,276523
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,GIANTX vs Karmine Corp,712811,Sunset,276524
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Vitality vs BBL Esports,712812,Haven,276525
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Vitality vs BBL Esports,712812,Split,276526
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 1,Team Vitality vs BBL Esports,712812,Ascent,276527
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,FUT Esports vs PCIFIC Esports,712814,Split,276528
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,FUT Esports vs PCIFIC Esports,712814,Lotus,276529
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,FUT Esports vs PCIFIC Esports,712814,Ascent,276530
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,FNATIC vs Karmine Corp,712815,Summit,276531
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,FNATIC vs Karmine Corp,712815,Ascent,276532
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,FNATIC vs Karmine Corp,712815,Split,276533
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Eternal Fire vs Team Heretics,712816,Lotus,276534
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Eternal Fire vs Team Heretics,712816,Haven,276535
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Eternal Fire vs Team Heretics,712816,Breeze,276536
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Gentle Mates vs Natus Vincere,712817,Sunset,276537
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Gentle Mates vs Natus Vincere,712817,Haven,276538
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Gentle Mates vs Natus Vincere,712817,Ascent,276539
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,FUT Esports vs BBL Esports,712818,Lotus,276540
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,FUT Esports vs BBL Esports,712818,Split,276541
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,FUT Esports vs BBL Esports,712818,Sunset,276542
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Team Liquid vs FNATIC,712819,Summit,276543
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Team Liquid vs FNATIC,712819,Lotus,276544
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Team Liquid vs FNATIC,712819,Split,276545
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,PCIFIC Esports vs Team Vitality,712820,Haven,276546
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,PCIFIC Esports vs Team Vitality,712820,Sunset,276547
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,PCIFIC Esports vs Team Vitality,712820,Ascent,276548
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Eternal Fire vs GIANTX,712821,Split,276549
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Eternal Fire vs GIANTX,712821,Ascent,276550
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Eternal Fire vs GIANTX,712821,Breeze,276551
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,BBL Esports vs Natus Vincere,712822,Haven,276552
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,BBL Esports vs Natus Vincere,712822,Ascent,276553
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,BBL Esports vs Natus Vincere,712822,Sunset,276554
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Team Heretics vs Karmine Corp,712823,Sunset,276555
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Team Heretics vs Karmine Corp,712823,Lotus,276556
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 2,Team Heretics vs Karmine Corp,712823,Haven,276557
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,GIANTX vs Team Liquid,712824,Breeze,276558
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,GIANTX vs Team Liquid,712824,Split,276559
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,GIANTX vs Team Liquid,712824,Ascent,276560
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Gentle Mates vs Team Vitality,712825,Haven,276561
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Gentle Mates vs Team Vitality,712825,Split,276562
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Gentle Mates vs Team Vitality,712825,Ascent,276563
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Natus Vincere vs PCIFIC Esports,712826,Ascent,276564
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Natus Vincere vs PCIFIC Esports,712826,Summit,276565
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Natus Vincere vs PCIFIC Esports,712826,Sunset,276566
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Eternal Fire vs FNATIC,712827,Summit,276567
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Eternal Fire vs FNATIC,712827,Split,276568
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Eternal Fire vs FNATIC,712827,Sunset,276569
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,BBL Esports vs Gentle Mates,712828,Lotus,276570
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,BBL Esports vs Gentle Mates,712828,Ascent,276571
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,BBL Esports vs Gentle Mates,712828,Sunset,276572
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,GIANTX vs Team Heretics,712829,Haven,276573
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,GIANTX vs Team Heretics,712829,Ascent,276574
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,GIANTX vs Team Heretics,712829,Lotus,276575
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,FUT Esports vs Team Vitality,712830,Lotus,276576
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,FUT Esports vs Team Vitality,712830,Haven,276577
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,FUT Esports vs Team Vitality,712830,Split,276578
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Karmine Corp vs Team Liquid,712831,Lotus,276579
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Karmine Corp vs Team Liquid,712831,Summit,276580
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,Karmine Corp vs Team Liquid,712831,Haven,276581
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,BBL Esports vs PCIFIC Esports,712832,Sunset,276582
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,BBL Esports vs PCIFIC Esports,712832,Lotus,276583
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,BBL Esports vs PCIFIC Esports,712832,Ascent,276584
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,FNATIC vs Team Heretics,712833,Summit,276585
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,FNATIC vs Team Heretics,712833,Ascent,276586
+VCT 2026: EMEA Stage 2,2976,Group Stage,5778,Week 3,FNATIC vs Team Heretics,712833,Sunset,276587
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,GIANTX vs Eintracht Frankfurt,729664,Lotus,278908
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,GIANTX vs Eintracht Frankfurt,729664,Ascent,278909
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,GIANTX vs Eintracht Frankfurt,729664,Summit,278910
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,Natus Vincere vs Joblife,729665,Breeze,278911
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,Natus Vincere vs Joblife,729665,Split,278912
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,Natus Vincere vs Joblife,729665,Ascent,278913
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,729666,Summit,278914
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,729666,Split,278915
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,729666,Ascent,278916
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,FNATIC vs Enterprise Esports,729667,Lotus,278917
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,FNATIC vs Enterprise Esports,729667,Split,278918
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Round 1,FNATIC vs Enterprise Esports,729667,Haven,278919
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,FUT Esports vs GIANTX,729668,Split,278920
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,FUT Esports vs GIANTX,729668,Sunset,278921
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,FUT Esports vs GIANTX,729668,Lotus,278922
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,Eternal Fire vs Joblife,729669,Lotus,278923
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,Eternal Fire vs Joblife,729669,Split,278924
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,Eternal Fire vs Joblife,729669,Ascent,278925
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,729670,Summit,278926
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,729670,Sunset,278927
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,729670,Ascent,278928
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,729671,Summit,278929
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,729671,Lotus,278930
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,729671,Ascent,278931
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,729674,Split,278938
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,729674,Haven,278939
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,729674,Sunset,278940
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,Team Heretics vs Natus Vincere,729675,Sunset,278941
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,Team Heretics vs Natus Vincere,729675,Haven,278942
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,Team Heretics vs Natus Vincere,729675,Summit,278943
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,Joblife vs PCIFIC Esports,729676,Lotus,278944
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,Joblife vs PCIFIC Esports,729676,Ascent,278945
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,Joblife vs PCIFIC Esports,729676,Split,278946
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,GIANTX vs FNATIC,729677,Sunset,278947
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,GIANTX vs FNATIC,729677,Split,278948
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 1,GIANTX vs FNATIC,729677,Lotus,278949
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 2,Eintracht Frankfurt vs Team Heretics,729678,Lotus,278950
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 2,Eintracht Frankfurt vs Team Heretics,729678,Haven,278951
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 2,Eintracht Frankfurt vs Team Heretics,729678,Ascent,278952
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 2,Joblife vs FNATIC,729680,Lotus,278953
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 2,Joblife vs FNATIC,729680,Breeze,278954
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 2,Joblife vs FNATIC,729680,Split,278955
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,729673,Lotus,278935
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,729673,Split,278936
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,729673,Summit,278937
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Semifinals,FUT Esports vs Eternal Fire,729672,Lotus,278932
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Semifinals,FUT Esports vs Eternal Fire,729672,Ascent,278933
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Upper Semifinals,FUT Esports vs Eternal Fire,729672,Split,278934
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,729681,Lotus,278956
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,729681,Split,278957
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,729681,Ascent,278958
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 3,Fire Flux Esports vs Joblife,729682,Split,278959
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 3,Fire Flux Esports vs Joblife,729682,Lotus,278960
+VCT 2026: EMEA Stage 2,2976,Play-Ins,5777,Lower Round 3,Fire Flux Esports vs Joblife,729682,Haven,278961
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Round 1,Team Vitality vs Enterprise Esports,731397,Summit,279400
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Round 1,Team Vitality vs Enterprise Esports,731397,Abyss,279401
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Round 1,Team Vitality vs Enterprise Esports,731397,Lotus,279402
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Round 1,Team Liquid vs FUT Esports,731396,Haven,279397
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Round 1,Team Liquid vs FUT Esports,731396,Summit,279398
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Round 1,Team Liquid vs FUT Esports,731396,Ascent,279399
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Semifinals,Karmine Corp vs Enterprise Esports,731399,Haven,279406
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Semifinals,Karmine Corp vs Enterprise Esports,731399,Abyss,279407
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Semifinals,Karmine Corp vs Enterprise Esports,731399,Lotus,279408
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Semifinals,BBL Esports vs FUT Esports,731398,Summit,279403
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Semifinals,BBL Esports vs FUT Esports,731398,Haven,279404
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Semifinals,BBL Esports vs FUT Esports,731398,Ascent,279405
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 1,Team Liquid vs Eintracht Frankfurt,731402,Lotus,279417
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 1,Team Liquid vs Eintracht Frankfurt,731402,Split,279418
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 1,Team Liquid vs Eintracht Frankfurt,731402,Ascent,279419
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 1,Team Vitality vs Fire Flux Esports,731403,Abyss,279420
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 1,Team Vitality vs Fire Flux Esports,731403,Ascent,279421
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 1,Team Vitality vs Fire Flux Esports,731403,Split,279422
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 2,Enterprise Esports vs Team Liquid,731404,Lotus,279423
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 2,Enterprise Esports vs Team Liquid,731404,Abyss,279424
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 2,Enterprise Esports vs Team Liquid,731404,Summit,279425
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 2,BBL Esports vs Fire Flux Esports,731406,Abyss,279426
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 2,BBL Esports vs Fire Flux Esports,731406,Summit,279427
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 2,BBL Esports vs Fire Flux Esports,731406,Sunset,279428
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Final,FUT Esports vs Karmine Corp,731400,Lotus,279409
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Final,FUT Esports vs Karmine Corp,731400,Haven,279410
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Upper Final,FUT Esports vs Karmine Corp,731400,Ascent,279411
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 3,Team Liquid vs Fire Flux Esports,731407,Haven,279429
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 3,Team Liquid vs Fire Flux Esports,731407,Lotus,279430
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Round 3,Team Liquid vs Fire Flux Esports,731407,Split,279431
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Final,FUT Esports vs Team Liquid,731408,Split,279432
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Final,FUT Esports vs Team Liquid,731408,Ascent,279433
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Final,FUT Esports vs Team Liquid,731408,Lotus,279434
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Final,FUT Esports vs Team Liquid,731408,Sunset,279435
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Lower Final,FUT Esports vs Team Liquid,731408,Summit,279436
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Grand Final,Karmine Corp vs Team Liquid,731401,Sunset,279412
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Grand Final,Karmine Corp vs Team Liquid,731401,Ascent,279413
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Grand Final,Karmine Corp vs Team Liquid,731401,Lotus,279414
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Grand Final,Karmine Corp vs Team Liquid,731401,Summit,279415
+VCT 2026: EMEA Stage 2,2976,Playoffs,5776,Grand Final,Karmine Corp vs Team Liquid,731401,Haven,279416
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Wolves Esports vs Titan Esports Club,701025,Sunset,273938
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Wolves Esports vs Titan Esports Club,701025,Haven,273939
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Wolves Esports vs Titan Esports Club,701025,Ascent,273940
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,701026,Haven,273941
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,701026,Lotus,273942
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,701026,Ascent,273943
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,FunPlus Phoenix vs Trace Esports,701027,Sunset,273944
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,FunPlus Phoenix vs Trace Esports,701027,Summit,276588
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,FunPlus Phoenix vs Trace Esports,701027,Lotus,273946
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,JD Gaming vs TYLOO,701028,Split,273947
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,JD Gaming vs TYLOO,701028,Sunset,273948
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,JD Gaming vs TYLOO,701028,Lotus,273949
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Dragon Ranger Gaming vs Titan Esports Club,701029,Breeze,273950
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Dragon Ranger Gaming vs Titan Esports Club,701029,Haven,273951
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Dragon Ranger Gaming vs Titan Esports Club,701029,Sunset,273952
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Bilibili Gaming vs Wolves Esports,701030,Summit,273953
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Bilibili Gaming vs Wolves Esports,701030,Split,273954
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Bilibili Gaming vs Wolves Esports,701030,Lotus,273955
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Nova Esports vs FunPlus Phoenix,701031,Lotus,277084
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Nova Esports vs FunPlus Phoenix,701031,Sunset,273957
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,Nova Esports vs FunPlus Phoenix,701031,Split,273958
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,TYLOO vs Trace Esports,701032,Breeze,273959
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,TYLOO vs Trace Esports,701032,Sunset,273960
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 1,TYLOO vs Trace Esports,701032,Lotus,273961
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Wolves Esports vs All Gamers,701036,Lotus,273962
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Wolves Esports vs All Gamers,701036,Ascent,273963
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Wolves Esports vs All Gamers,701036,Haven,273964
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Xi Lai Gaming vs Titan Esports Club,701037,Summit,273965
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Xi Lai Gaming vs Titan Esports Club,701037,Ascent,273966
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Xi Lai Gaming vs Titan Esports Club,701037,Breeze,273967
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,JD Gaming vs FunPlus Phoenix,701038,Breeze,277180
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,JD Gaming vs FunPlus Phoenix,701038,Ascent,277181
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,JD Gaming vs FunPlus Phoenix,701038,Split,273970
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,EDward Gaming vs TYLOO,701039,Sunset,273971
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,EDward Gaming vs TYLOO,701039,Breeze,273972
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,EDward Gaming vs TYLOO,701039,Lotus,273973
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,All Gamers vs Bilibili Gaming,701040,Summit,273974
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,All Gamers vs Bilibili Gaming,701040,Haven,273975
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,All Gamers vs Bilibili Gaming,701040,Sunset,273976
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,701041,Lotus,273977
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,701041,Haven,273978
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,701041,Breeze,273979
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Nova Esports vs JD Gaming,701042,Split,273980
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Nova Esports vs JD Gaming,701042,Lotus,273981
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Nova Esports vs JD Gaming,701042,Breeze,277454
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,TYLOO vs FunPlus Phoenix,701043,Ascent,273983
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,TYLOO vs FunPlus Phoenix,701043,Lotus,273984
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,TYLOO vs FunPlus Phoenix,701043,Split,273985
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Trace Esports vs EDward Gaming,701044,Breeze,273986
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Trace Esports vs EDward Gaming,701044,Ascent,273987
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Trace Esports vs EDward Gaming,701044,Sunset,273988
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Titan Esports Club vs Bilibili Gaming,701045,Summit,273989
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Titan Esports Club vs Bilibili Gaming,701045,Split,273990
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Titan Esports Club vs Bilibili Gaming,701045,Haven,273991
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,All Gamers vs Xi Lai Gaming,701046,Summit,273992
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,All Gamers vs Xi Lai Gaming,701046,Haven,273993
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,All Gamers vs Xi Lai Gaming,701046,Split,273994
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Trace Esports vs Nova Esports,701047,Ascent,273995
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Trace Esports vs Nova Esports,701047,Sunset,273996
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Trace Esports vs Nova Esports,701047,Breeze,273997
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Dragon Ranger Gaming vs Wolves Esports,701048,Sunset,273998
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Dragon Ranger Gaming vs Wolves Esports,701048,Haven,273999
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,Dragon Ranger Gaming vs Wolves Esports,701048,Lotus,274000
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,EDward Gaming vs JD Gaming,701049,Breeze,274001
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,EDward Gaming vs JD Gaming,701049,Haven,274002
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 2,EDward Gaming vs JD Gaming,701049,Sunset,274003
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,Titan Esports Club vs All Gamers,701050,Split,274004
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,Titan Esports Club vs All Gamers,701050,Summit,274005
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,Titan Esports Club vs All Gamers,701050,Ascent,274006
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,Bilibili Gaming vs Xi Lai Gaming,701051,Lotus,274007
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,Bilibili Gaming vs Xi Lai Gaming,701051,Summit,274008
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,Bilibili Gaming vs Xi Lai Gaming,701051,Ascent,274009
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,JD Gaming vs Trace Esports,701052,Lotus,277921
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,JD Gaming vs Trace Esports,701052,Ascent,274011
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,JD Gaming vs Trace Esports,701052,Split,274012
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,EDward Gaming vs Nova Esports,701053,Sunset,274013
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,EDward Gaming vs Nova Esports,701053,Lotus,274014
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,EDward Gaming vs Nova Esports,701053,Split,274015
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,Xi Lai Gaming vs Wolves Esports,701054,Summit,274016
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,Xi Lai Gaming vs Wolves Esports,701054,Lotus,274017
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,Xi Lai Gaming vs Wolves Esports,701054,Split,274018
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,All Gamers vs Dragon Ranger Gaming,701055,Split,274019
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,All Gamers vs Dragon Ranger Gaming,701055,Haven,274020
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,All Gamers vs Dragon Ranger Gaming,701055,Lotus,274021
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,TYLOO vs Nova Esports,701056,Split,274022
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,TYLOO vs Nova Esports,701056,Summit,274023
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,TYLOO vs Nova Esports,701056,Lotus,274024
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,FunPlus Phoenix vs EDward Gaming,701057,Breeze,274025
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,FunPlus Phoenix vs EDward Gaming,701057,Ascent,274026
+VCT 2026: China Stage 2,2978,Group Stage,5784,Week 3,FunPlus Phoenix vs EDward Gaming,701057,Split,274027
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,Trace Esports vs Titan Esports Club,701058,Breeze,274028
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,Trace Esports vs Titan Esports Club,701058,Sunset,274029
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,Trace Esports vs Titan Esports Club,701058,Ascent,274030
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,EDward Gaming vs All Gamers,701059,Sunset,274031
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,EDward Gaming vs All Gamers,701059,Haven,274032
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,EDward Gaming vs All Gamers,701059,Split,274033
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,JD Gaming vs Dragon Ranger Gaming,701060,Split,274034
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,JD Gaming vs Dragon Ranger Gaming,701060,Breeze,274035
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,JD Gaming vs Dragon Ranger Gaming,701060,Ascent,274036
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,TYLOO vs Xi Lai Gaming,701061,Breeze,274037
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,TYLOO vs Xi Lai Gaming,701061,Lotus,274038
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,TYLOO vs Xi Lai Gaming,701061,Split,274039
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,FunPlus Phoenix vs Wolves Esports,701062,Sunset,274040
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,FunPlus Phoenix vs Wolves Esports,701062,Lotus,274041
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,FunPlus Phoenix vs Wolves Esports,701062,Summit,274042
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,Nova Esports vs Bilibili Gaming,701063,Breeze,274043
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,Nova Esports vs Bilibili Gaming,701063,Ascent,274044
+VCT 2026: China Stage 2,2978,Group Stage,5784,Seeding,Nova Esports vs Bilibili Gaming,701063,Lotus,274045
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Round 1,Trace Esports vs A Team,724619,Sunset,279339
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Round 1,Trace Esports vs A Team,724619,Lotus,278572
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Round 1,Trace Esports vs A Team,724619,Summit,278573
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Round 1,Titan Esports Club vs KeepBest Gaming,724620,Sunset,278574
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Round 1,Titan Esports Club vs KeepBest Gaming,724620,Summit,278575
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Round 1,Titan Esports Club vs KeepBest Gaming,724620,Ascent,279340
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,724621,Summit,278577
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,724621,Sunset,278578
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,724621,Split,278579
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,724622,Lotus,278580
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,724622,Haven,278581
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,724622,Summit,278582
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,All Gamers vs Trace Esports,724623,Sunset,278583
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,All Gamers vs Trace Esports,724623,Split,278584
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,All Gamers vs Trace Esports,724623,Summit,278585
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,724624,Sunset,278586
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,724624,Split,278587
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,724624,Ascent,278588
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 1,A Team vs Wolves Esports,724625,Haven,278589
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 1,A Team vs Wolves Esports,724625,Ascent,278590
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 1,A Team vs Wolves Esports,724625,Summit,278591
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,724626,Breeze,278592
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,724626,Sunset,278593
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,724626,Summit,278594
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 2,EDward Gaming vs Wolves Esports,724627,Ascent,278595
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 2,EDward Gaming vs Wolves Esports,724627,Sunset,278596
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 2,EDward Gaming vs Wolves Esports,724627,Haven,278597
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 2,Trace Esports vs FunPlus Phoenix,724628,Ascent,278598
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 2,Trace Esports vs FunPlus Phoenix,724628,Lotus,278599
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 2,Trace Esports vs FunPlus Phoenix,724628,Breeze,278600
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Semifinals,All Gamers vs JD Gaming,724629,Summit,278601
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Semifinals,All Gamers vs JD Gaming,724629,Sunset,278602
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Semifinals,All Gamers vs JD Gaming,724629,Split,278603
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,724630,Summit,278604
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,724630,Ascent,278605
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,724630,Haven,278606
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 3,JD Gaming vs EDward Gaming,724631,Breeze,278607
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 3,JD Gaming vs EDward Gaming,724631,Summit,278608
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 3,JD Gaming vs EDward Gaming,724631,Sunset,278609
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,724632,Sunset,278610
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,724632,Ascent,278611
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,724632,Summit,278612
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Final,All Gamers vs Titan Esports Club,724633,Sunset,278613
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Final,All Gamers vs Titan Esports Club,724633,Ascent,278614
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Upper Final,All Gamers vs Titan Esports Club,724633,Summit,278615
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Final,JD Gaming vs Trace Esports,724634,Split,278616
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Final,JD Gaming vs Trace Esports,724634,Sunset,278617
+VCT 2026: China Stage 2,2978,Play-Ins,5783,Lower Final,JD Gaming vs Trace Esports,724634,Breeze,278618
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,Nova Esports vs JD Gaming,724639,Summit,278622
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,Nova Esports vs JD Gaming,724639,Split,278623
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,Nova Esports vs JD Gaming,724639,Lotus,278624
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,TYLOO vs Titan Esports Club,724638,Sunset,278619
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,TYLOO vs Titan Esports Club,724638,Haven,278620
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,TYLOO vs Titan Esports Club,724638,Ascent,278621
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,724641,Lotus,278628
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,724641,Sunset,278629
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,724641,Split,278630
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,724640,Split,278625
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,724640,Lotus,278626
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,724640,Sunset,278627
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 1,Titan Esports Club vs Nova Esports,724646,Summit,278645
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 1,Titan Esports Club vs Nova Esports,724646,Sunset,278646
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 1,Titan Esports Club vs Nova Esports,724646,Ascent,278647
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 1,All Gamers vs Trace Esports,724647,Split,278648
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 1,All Gamers vs Trace Esports,724647,Lotus,278649
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 1,All Gamers vs Trace Esports,724647,Ascent,278650
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Semifinals,TYLOO vs JD Gaming,724642,Breeze,278631
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Semifinals,TYLOO vs JD Gaming,724642,Summit,278632
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Semifinals,TYLOO vs JD Gaming,724642,Ascent,278633
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,724643,Lotus,278634
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,724643,Split,278635
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,724643,Haven,278636
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 2,TYLOO vs All Gamers,724649,Split,280619
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 2,TYLOO vs All Gamers,724649,Sunset,278655
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 2,TYLOO vs All Gamers,724649,Summit,278656
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 2,Xi Lai Gaming vs Nova Esports,724648,Split,278651
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 2,Xi Lai Gaming vs Nova Esports,724648,Lotus,278652
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 2,Xi Lai Gaming vs Nova Esports,724648,Breeze,278653
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Final,JD Gaming vs Bilibili Gaming,724644,Lotus,278637
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Final,JD Gaming vs Bilibili Gaming,724644,Split,278638
+VCT 2026: China Stage 2,2978,Playoffs,5782,Upper Final,JD Gaming vs Bilibili Gaming,724644,Summit,278639
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 3,Nova Esports vs TYLOO,724650,Ascent,278657
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 3,Nova Esports vs TYLOO,724650,Summit,278658
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Round 3,Nova Esports vs TYLOO,724650,Lotus,278659
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Final,Bilibili Gaming vs TYLOO,724651,Sunset,278660
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Final,Bilibili Gaming vs TYLOO,724651,Summit,278661
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Final,Bilibili Gaming vs TYLOO,724651,Split,278662
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Final,Bilibili Gaming vs TYLOO,724651,Lotus,278663
+VCT 2026: China Stage 2,2978,Playoffs,5782,Lower Final,Bilibili Gaming vs TYLOO,724651,Ascent,278664
+VCT 2026: China Stage 2,2978,Playoffs,5782,Grand Final,JD Gaming vs TYLOO,724645,Lotus,278640
+VCT 2026: China Stage 2,2978,Playoffs,5782,Grand Final,JD Gaming vs TYLOO,724645,Split,278641
+VCT 2026: China Stage 2,2978,Playoffs,5782,Grand Final,JD Gaming vs TYLOO,724645,Breeze,278642
+VCT 2026: China Stage 2,2978,Playoffs,5782,Grand Final,JD Gaming vs TYLOO,724645,Summit,278643
+VCT 2026: China Stage 2,2978,Playoffs,5782,Grand Final,JD Gaming vs TYLOO,724645,Ascent,278644
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,Xi Lai Gaming vs NRG,684613,Pearl,270746
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,Xi Lai Gaming vs NRG,684613,Lotus,270747
+Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,Xi Lai Gaming vs NRG,684613,Fracture,270748
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,Team Vitality vs Dragon Ranger Gaming,684610,Lotus,270737
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,Team Vitality vs Dragon Ranger Gaming,684610,Breeze,270738
+Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,Team Vitality vs Dragon Ranger Gaming,684610,Haven,270739
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,FULL SENSE vs FUT Esports,684611,Fracture,270740
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,FULL SENSE vs FUT Esports,684611,Haven,270741
+Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,FULL SENSE vs FUT Esports,684611,Lotus,270742
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,LEVIATÁN vs Global Esports,684612,Pearl,270743
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,LEVIATÁN vs Global Esports,684612,Fracture,270744
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 1,LEVIATÁN vs Global Esports,684612,Split,270745
@@ -28,8 +891,10 @@ Valorant Masters London 2026,2765,Swiss Stage,5767,Round 3 (1-1),Global Esports 
 Valorant Masters London 2026,2765,Swiss Stage,5767,Round 3 (1-1),Global Esports vs Xi Lai Gaming,684618,Breeze,270763
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Quarterfinals,Paper Rex vs LEVIATÁN,670466,Ascent,267804
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Quarterfinals,Paper Rex vs LEVIATÁN,670466,Lotus,267805
+Valorant Masters London 2026,2765,Playoffs,5768,Upper Quarterfinals,Paper Rex vs LEVIATÁN,670466,Split,267806
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Quarterfinals,Team Heretics vs Team Vitality,670467,Breeze,267807
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Quarterfinals,Team Heretics vs Team Vitality,670467,Lotus,267808
+Valorant Masters London 2026,2765,Playoffs,5768,Upper Quarterfinals,Team Heretics vs Team Vitality,670467,Fracture,267809
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Quarterfinals,EDward Gaming vs FUT Esports,670465,Haven,267801
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Quarterfinals,EDward Gaming vs FUT Esports,670465,Pearl,267802
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Quarterfinals,EDward Gaming vs FUT Esports,670465,Fracture,267803
@@ -41,6 +906,7 @@ Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 1,LEVIATÁN vs Team 
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 1,LEVIATÁN vs Team Heretics,670473,Ascent,273204
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 1,G2 Esports vs FUT Esports,670472,Ascent,267824
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 1,G2 Esports vs FUT Esports,670472,Lotus,267825
+Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 1,G2 Esports vs FUT Esports,670472,Split,267826
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Semifinals,Xi Lai Gaming vs EDward Gaming,670468,Lotus,267810
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Semifinals,Xi Lai Gaming vs EDward Gaming,670468,Breeze,267811
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Semifinals,Xi Lai Gaming vs EDward Gaming,670468,Split,267812
@@ -49,16 +915,21 @@ Valorant Masters London 2026,2765,Playoffs,5768,Upper Semifinals,Paper Rex vs Te
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Semifinals,Paper Rex vs Team Vitality,670469,Fracture,267815
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 2,Xi Lai Gaming vs LEVIATÁN,670475,Haven,267833
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 2,Xi Lai Gaming vs LEVIATÁN,670475,Lotus,267834
+Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 2,Xi Lai Gaming vs LEVIATÁN,670475,Split,267835
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 2,Team Vitality vs FUT Esports,670474,Lotus,267830
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 2,Team Vitality vs FUT Esports,670474,Ascent,267831
+Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 2,Team Vitality vs FUT Esports,670474,Split,267832
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Final,EDward Gaming vs Paper Rex,670470,Breeze,267816
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Final,EDward Gaming vs Paper Rex,670470,Fracture,267817
 Valorant Masters London 2026,2765,Playoffs,5768,Upper Final,EDward Gaming vs Paper Rex,670470,Split,267818
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 3,Team Vitality vs LEVIATÁN,670476,Lotus,267836
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 3,Team Vitality vs LEVIATÁN,670476,Split,267837
+Valorant Masters London 2026,2765,Playoffs,5768,Lower Round 3,Team Vitality vs LEVIATÁN,670476,Fracture,267838
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Final,EDward Gaming vs LEVIATÁN,670477,Haven,267839
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Final,EDward Gaming vs LEVIATÁN,670477,Pearl,267840
 Valorant Masters London 2026,2765,Playoffs,5768,Lower Final,EDward Gaming vs LEVIATÁN,670477,Split,267841
+Valorant Masters London 2026,2765,Playoffs,5768,Lower Final,EDward Gaming vs LEVIATÁN,670477,Fracture,267842
+Valorant Masters London 2026,2765,Playoffs,5768,Lower Final,EDward Gaming vs LEVIATÁN,670477,Lotus,267843
 Valorant Masters London 2026,2765,Playoffs,5768,Grand Final,Paper Rex vs LEVIATÁN,670471,Fracture,267819
 Valorant Masters London 2026,2765,Playoffs,5768,Grand Final,Paper Rex vs LEVIATÁN,670471,Split,267820
 Valorant Masters London 2026,2765,Playoffs,5768,Grand Final,Paper Rex vs LEVIATÁN,670471,Breeze,267821
@@ -66,17 +937,22 @@ Valorant Masters London 2026,2765,Playoffs,5768,Grand Final,Paper Rex vs LEVIAT�
 Valorant Masters London 2026,2765,Playoffs,5768,Grand Final,Paper Rex vs LEVIATÁN,670471,Lotus,267823
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,Sentinels vs KRÜ Esports,645474,Lotus,258575
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,Sentinels vs KRÜ Esports,645474,Breeze,258576
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,Sentinels vs KRÜ Esports,645474,Bind,258577
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,G2 Esports vs MIBR,645475,Lotus,258578
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,G2 Esports vs MIBR,645475,Split,258579
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,G2 Esports vs MIBR,645475,Bind,258580
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,100 Thieves vs Evil Geniuses,645476,Haven,258581
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,100 Thieves vs Evil Geniuses,645476,Breeze,258582
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,100 Thieves vs Evil Geniuses,645476,Split,258583
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,ENVY vs LOUD,645477,Lotus,258584
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,ENVY vs LOUD,645477,Pearl,258585
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,ENVY vs LOUD,645477,Breeze,258586
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,Cloud9 vs LEVIATÁN,645478,Pearl,258587
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,Cloud9 vs LEVIATÁN,645478,Haven,258588
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,Cloud9 vs LEVIATÁN,645478,Split,258589
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,FURIA vs NRG,645479,Pearl,258590
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,FURIA vs NRG,645479,Split,258591
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 1,FURIA vs NRG,645479,Fracture,258592
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,Cloud9 vs ENVY,645480,Split,258593
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,Cloud9 vs ENVY,645480,Pearl,258594
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,Cloud9 vs ENVY,645480,Haven,258595
@@ -88,27 +964,37 @@ VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,G2 Esports vs LEVIATÁN,
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,G2 Esports vs LEVIATÁN,645482,Bind,258601
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,MIBR vs LOUD,645483,Haven,258602
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,MIBR vs LOUD,645483,Split,258603
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,MIBR vs LOUD,645483,Breeze,258604
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,NRG vs KRÜ Esports,645484,Lotus,258605
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,NRG vs KRÜ Esports,645484,Split,258606
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,NRG vs KRÜ Esports,645484,Pearl,258607
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,100 Thieves vs Sentinels,645485,Haven,258608
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,100 Thieves vs Sentinels,645485,Split,258609
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 2,100 Thieves vs Sentinels,645485,Bind,258610
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,LEVIATÁN vs ENVY,645486,Bind,258611
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,LEVIATÁN vs ENVY,645486,Fracture,258612
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,LEVIATÁN vs ENVY,645486,Haven,258613
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,G2 Esports vs LOUD,645487,Haven,258614
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,G2 Esports vs LOUD,645487,Pearl,258615
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,G2 Esports vs LOUD,645487,Breeze,258616
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,FURIA vs KRÜ Esports,645488,Lotus,258617
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,FURIA vs KRÜ Esports,645488,Haven,258618
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,FURIA vs KRÜ Esports,645488,Split,258619
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,NRG vs 100 Thieves,645489,Pearl,258620
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,NRG vs 100 Thieves,645489,Lotus,258621
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,NRG vs 100 Thieves,645489,Breeze,258622
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,Evil Geniuses vs Sentinels,645490,Haven,258623
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,Evil Geniuses vs Sentinels,645490,Bind,258624
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,Evil Geniuses vs Sentinels,645490,Pearl,258625
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,MIBR vs Cloud9,645491,Breeze,258626
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,MIBR vs Cloud9,645491,Split,258627
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 3,MIBR vs Cloud9,645491,Bind,258628
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,Evil Geniuses vs NRG,645492,Fracture,258629
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,Evil Geniuses vs NRG,645492,Pearl,258630
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,Evil Geniuses vs NRG,645492,Haven,258631
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,LEVIATÁN vs MIBR,645493,Breeze,258632
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,LEVIATÁN vs MIBR,645493,Haven,258633
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,LEVIATÁN vs MIBR,645493,Bind,258634
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,KRÜ Esports vs 100 Thieves,645494,Bind,258635
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,KRÜ Esports vs 100 Thieves,645494,Haven,258636
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,KRÜ Esports vs 100 Thieves,645494,Split,258637
@@ -120,6 +1006,7 @@ VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,LOUD vs Cloud9,645496,Sp
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,LOUD vs Cloud9,645496,Breeze,258643
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,G2 Esports vs ENVY,645497,Haven,258644
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,G2 Esports vs ENVY,645497,Lotus,258645
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 4,G2 Esports vs ENVY,645497,Pearl,258646
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,KRÜ Esports vs Evil Geniuses,645498,Haven,258647
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,KRÜ Esports vs Evil Geniuses,645498,Lotus,258648
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,KRÜ Esports vs Evil Geniuses,645498,Bind,258649
@@ -128,8 +1015,10 @@ VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,FURIA vs 100 Thieves,645
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,FURIA vs 100 Thieves,645499,Breeze,258652
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,G2 Esports vs Cloud9,645500,Lotus,258653
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,G2 Esports vs Cloud9,645500,Split,258654
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,G2 Esports vs Cloud9,645500,Breeze,258655
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,ENVY vs MIBR,645501,Haven,258656
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,ENVY vs MIBR,645501,Bind,258657
+VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,ENVY vs MIBR,645501,Breeze,258658
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,LOUD vs LEVIATÁN,645502,Bind,258659
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,LOUD vs LEVIATÁN,645502,Breeze,258660
 VCT 2026: Americas Stage 1,2860,Group Stage,5556,Week 5,LOUD vs LEVIATÁN,645502,Haven,258661
@@ -141,24 +1030,31 @@ VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Round 1,FURIA vs LEVIATÁN,6
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Round 1,FURIA vs LEVIATÁN,660369,Pearl,265424
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Round 1,G2 Esports vs 100 Thieves,660370,Pearl,265425
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Round 1,G2 Esports vs 100 Thieves,660370,Lotus,265426
+VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Round 1,G2 Esports vs 100 Thieves,660370,Breeze,265427
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Semifinals,MIBR vs LEVIATÁN,660371,Split,265428
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Semifinals,MIBR vs LEVIATÁN,660371,Fracture,265429
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Semifinals,MIBR vs LEVIATÁN,660371,Ascent,265430
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Semifinals,KRÜ Esports vs G2 Esports,660372,Lotus,265431
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Semifinals,KRÜ Esports vs G2 Esports,660372,Breeze,265432
+VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Semifinals,KRÜ Esports vs G2 Esports,660372,Haven,265433
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 1,FURIA vs NRG,660375,Lotus,265442
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 1,FURIA vs NRG,660375,Haven,265443
+VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 1,FURIA vs NRG,660375,Ascent,265444
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 1,100 Thieves vs LOUD,660376,Breeze,265445
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 1,100 Thieves vs LOUD,660376,Split,265446
+VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 1,100 Thieves vs LOUD,660376,Haven,265447
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 2,KRÜ Esports vs NRG,660377,Breeze,265448
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 2,KRÜ Esports vs NRG,660377,Haven,265449
+VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 2,KRÜ Esports vs NRG,660377,Ascent,265450
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 2,MIBR vs 100 Thieves,660378,Fracture,265451
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 2,MIBR vs 100 Thieves,660378,Breeze,265452
+VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 2,MIBR vs 100 Thieves,660378,Ascent,265453
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Final,LEVIATÁN vs G2 Esports,660373,Ascent,265434
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Final,LEVIATÁN vs G2 Esports,660373,Pearl,265435
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Upper Final,LEVIATÁN vs G2 Esports,660373,Split,265436
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 3,NRG vs 100 Thieves,660379,Fracture,265454
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 3,NRG vs 100 Thieves,660379,Breeze,265455
+VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Round 3,NRG vs 100 Thieves,660379,Pearl,265456
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Final,G2 Esports vs NRG,660380,Lotus,265457
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Final,G2 Esports vs NRG,660380,Breeze,265458
 VCT 2026: Americas Stage 1,2860,Playoffs,5557,Lower Final,G2 Esports vs NRG,660380,Pearl,265459
@@ -174,8 +1070,10 @@ VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,FNATIC vs Eternal Fire,64470
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,FNATIC vs Eternal Fire,644709,Lotus,258341
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Team Liquid vs Karmine Corp,644710,Haven,258342
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Team Liquid vs Karmine Corp,644710,Pearl,258343
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Team Liquid vs Karmine Corp,644710,Fracture,258344
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Team Vitality vs GIANTX,644711,Haven,258345
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Team Vitality vs GIANTX,644711,Pearl,258346
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Team Vitality vs GIANTX,644711,Breeze,258347
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Gentle Mates vs FUT Esports,644712,Pearl,258348
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Gentle Mates vs FUT Esports,644712,Bind,258349
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Gentle Mates vs FUT Esports,644712,Haven,258350
@@ -184,15 +1082,19 @@ VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Team Heretics vs Natus Vince
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,Team Heretics vs Natus Vincere,644713,Bind,258353
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,BBL Esports vs PCIFIC Esports,644714,Split,258354
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,BBL Esports vs PCIFIC Esports,644714,Breeze,258355
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 1,BBL Esports vs PCIFIC Esports,644714,Pearl,258356
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,PCIFIC Esports vs GIANTX,644716,Haven,258357
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,PCIFIC Esports vs GIANTX,644716,Pearl,258358
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,PCIFIC Esports vs GIANTX,644716,Split,258359
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,BBL Esports vs Eternal Fire,644717,Pearl,258360
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,BBL Esports vs Eternal Fire,644717,Split,258361
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,BBL Esports vs Eternal Fire,644717,Fracture,258362
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,FNATIC vs Team Vitality,644718,Split,258363
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,FNATIC vs Team Vitality,644718,Breeze,258364
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,FNATIC vs Team Vitality,644718,Bind,258365
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,Team Liquid vs Team Heretics,644719,Pearl,258366
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,Team Liquid vs Team Heretics,644719,Bind,258367
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,Team Liquid vs Team Heretics,644719,Fracture,258368
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,FUT Esports vs Natus Vincere,644720,Fracture,258369
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,FUT Esports vs Natus Vincere,644720,Bind,258370
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 2,FUT Esports vs Natus Vincere,644720,Split,258371
@@ -204,15 +1106,19 @@ VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,BBL Esports vs GIANTX,644722
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,BBL Esports vs GIANTX,644722,Split,264326
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,Gentle Mates vs Natus Vincere,644723,Pearl,258378
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,Gentle Mates vs Natus Vincere,644723,Lotus,258379
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,Gentle Mates vs Natus Vincere,644723,Split,258380
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,Eternal Fire vs Team Vitality,644724,Bind,258381
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,Eternal Fire vs Team Vitality,644724,Lotus,258382
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,Eternal Fire vs Team Vitality,644724,Breeze,258383
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,Karmine Corp vs Team Heretics,644725,Haven,258384
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,Karmine Corp vs Team Heretics,644725,Lotus,258385
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,Karmine Corp vs Team Heretics,644725,Fracture,258386
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,FUT Esports vs Team Liquid,644726,Breeze,258387
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,FUT Esports vs Team Liquid,644726,Haven,258388
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,FUT Esports vs Team Liquid,644726,Lotus,258389
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,PCIFIC Esports vs FNATIC,644727,Split,258390
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,PCIFIC Esports vs FNATIC,644727,Lotus,258391
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 3,PCIFIC Esports vs FNATIC,644727,Haven,258392
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,Eternal Fire vs PCIFIC Esports,644728,Split,258393
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,Eternal Fire vs PCIFIC Esports,644728,Fracture,258394
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,Eternal Fire vs PCIFIC Esports,644728,Lotus,258395
@@ -227,21 +1133,28 @@ VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,Karmine Corp vs FUT Esports,
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,Karmine Corp vs FUT Esports,644731,Bind,258404
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,Gentle Mates vs Team Heretics,644732,Fracture,258405
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,Gentle Mates vs Team Heretics,644732,Lotus,258406
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,Gentle Mates vs Team Heretics,644732,Haven,258407
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,BBL Esports vs Team Vitality,644733,Lotus,258408
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,BBL Esports vs Team Vitality,644733,Haven,258409
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 4,BBL Esports vs Team Vitality,644733,Breeze,258410
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Team Heretics vs FUT Esports,644734,Lotus,258411
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Team Heretics vs FUT Esports,644734,Split,258412
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Team Heretics vs FUT Esports,644734,Haven,258413
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Team Vitality vs PCIFIC Esports,644735,Haven,258414
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Team Vitality vs PCIFIC Esports,644735,Split,258415
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Team Vitality vs PCIFIC Esports,644735,Pearl,258416
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Natus Vincere vs Karmine Corp,644736,Lotus,258417
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Natus Vincere vs Karmine Corp,644736,Breeze,258418
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Natus Vincere vs Karmine Corp,644736,Fracture,258419
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,BBL Esports vs FNATIC,644737,Haven,258420
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,BBL Esports vs FNATIC,644737,Fracture,258421
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,BBL Esports vs FNATIC,644737,Lotus,258422
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,GIANTX vs Eternal Fire,644738,Split,258423
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,GIANTX vs Eternal Fire,644738,Breeze,258424
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,GIANTX vs Eternal Fire,644738,Lotus,258425
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Gentle Mates vs Team Liquid,644739,Split,258426
 VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Gentle Mates vs Team Liquid,644739,Lotus,258427
+VCT 2026: EMEA Stage 1,2863,Group Stage,5561,Week 5,Gentle Mates vs Team Liquid,644739,Haven,258428
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Round 1,Eternal Fire vs Team Heretics,660381,Fracture,265462
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Round 1,Eternal Fire vs Team Heretics,660381,Pearl,265463
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Round 1,Eternal Fire vs Team Heretics,660381,Lotus,265464
@@ -253,8 +1166,10 @@ VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Semifinals,FUT Esports vs Eterna
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Semifinals,FUT Esports vs Eternal Fire,660383,Split,265470
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Semifinals,FNATIC vs Team Vitality,660384,Breeze,265471
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Semifinals,FNATIC vs Team Vitality,660384,Haven,265472
+VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Semifinals,FNATIC vs Team Vitality,660384,Lotus,265473
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 1,Team Heretics vs BBL Esports,660387,Breeze,265482
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 1,Team Heretics vs BBL Esports,660387,Ascent,265483
+VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 1,Team Heretics vs BBL Esports,660387,Lotus,265484
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 1,Team Liquid vs Gentle Mates,660388,Split,265485
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 1,Team Liquid vs Gentle Mates,660388,Ascent,265486
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 1,Team Liquid vs Gentle Mates,660388,Fracture,265487
@@ -263,6 +1178,7 @@ VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 2,FNATIC vs Team Heretics,
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 2,FNATIC vs Team Heretics,660389,Ascent,265490
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 2,Eternal Fire vs Gentle Mates,660390,Ascent,265491
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 2,Eternal Fire vs Gentle Mates,660390,Lotus,265492
+VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Round 2,Eternal Fire vs Gentle Mates,660390,Pearl,265493
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Final,FUT Esports vs Team Vitality,660385,Pearl,265474
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Final,FUT Esports vs Team Vitality,660385,Ascent,265475
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Upper Final,FUT Esports vs Team Vitality,660385,Split,265476
@@ -273,6 +1189,7 @@ VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Final,FUT Esports vs Team Hereti
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Final,FUT Esports vs Team Heretics,660392,Lotus,265498
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Final,FUT Esports vs Team Heretics,660392,Ascent,265499
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Final,FUT Esports vs Team Heretics,660392,Breeze,265500
+VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Lower Final,FUT Esports vs Team Heretics,660392,Split,265501
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Grand Final,Team Vitality vs Team Heretics,660386,Breeze,265477
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Grand Final,Team Vitality vs Team Heretics,660386,Lotus,265478
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Grand Final,Team Vitality vs Team Heretics,660386,Pearl,269000
@@ -280,50 +1197,64 @@ VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Grand Final,Team Vitality vs Team Here
 VCT 2026: EMEA Stage 1,2863,Playoffs,5560,Grand Final,Team Vitality vs Team Heretics,660386,Haven,265481
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Gen.G vs Global Esports,644652,Bind,258249
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Gen.G vs Global Esports,644652,Split,258250
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Gen.G vs Global Esports,644652,Haven,258251
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,T1 vs VARREL,644653,Haven,258252
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,T1 vs VARREL,644653,Pearl,258253
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,T1 vs VARREL,644653,Lotus,258254
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Nongshim RedForce vs Paper Rex,644654,Fracture,258255
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Nongshim RedForce vs Paper Rex,644654,Split,258256
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Nongshim RedForce vs Paper Rex,644654,Lotus,258257
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,FULL SENSE vs DetonatioN FocusMe,644655,Pearl,258258
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,FULL SENSE vs DetonatioN FocusMe,644655,Bind,258259
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,FULL SENSE vs DetonatioN FocusMe,644655,Split,258260
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Team Secret vs KIWOOM DRX,644656,Pearl,258261
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Team Secret vs KIWOOM DRX,644656,Fracture,258262
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Team Secret vs KIWOOM DRX,644656,Split,258263
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Rex Regum Qeon vs ZETA DIVISION,644657,Split,258264
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Rex Regum Qeon vs ZETA DIVISION,644657,Fracture,258265
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 1,Rex Regum Qeon vs ZETA DIVISION,644657,Haven,258266
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,DetonatioN FocusMe vs T1,644658,Pearl,258267
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,DetonatioN FocusMe vs T1,644658,Lotus,258268
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,DetonatioN FocusMe vs T1,644658,Split,258269
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Nongshim RedForce vs KIWOOM DRX,644659,Haven,258270
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Nongshim RedForce vs KIWOOM DRX,644659,Fracture,258271
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Nongshim RedForce vs KIWOOM DRX,644659,Lotus,258272
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Team Secret vs Global Esports,644660,Split,258273
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Team Secret vs Global Esports,644660,Lotus,258274
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Team Secret vs Global Esports,644660,Breeze,258275
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Rex Regum Qeon vs VARREL,644661,Bind,258276
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Rex Regum Qeon vs VARREL,644661,Split,258277
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Rex Regum Qeon vs VARREL,644661,Fracture,258278
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,FULL SENSE vs ZETA DIVISION,644662,Fracture,258279
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,FULL SENSE vs ZETA DIVISION,644662,Split,258280
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,FULL SENSE vs ZETA DIVISION,644662,Bind,258281
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Gen.G vs Paper Rex,644663,Haven,258282
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Gen.G vs Paper Rex,644663,Fracture,258283
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 2,Gen.G vs Paper Rex,644663,Lotus,258284
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,FULL SENSE vs VARREL,644665,Haven,258285
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,FULL SENSE vs VARREL,644665,Lotus,265130
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,FULL SENSE vs VARREL,644665,Bind,258287
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,Team Secret vs Paper Rex,644666,Breeze,258288
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,Team Secret vs Paper Rex,644666,Split,258289
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,Team Secret vs Paper Rex,644666,Fracture,258290
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,KIWOOM DRX vs Global Esports,644667,Fracture,258291
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,KIWOOM DRX vs Global Esports,644667,Haven,258292
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,KIWOOM DRX vs Global Esports,644667,Lotus,258293
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,ZETA DIVISION vs DetonatioN FocusMe,644668,Bind,258294
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,ZETA DIVISION vs DetonatioN FocusMe,644668,Lotus,258295
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,ZETA DIVISION vs DetonatioN FocusMe,644668,Pearl,258296
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,Rex Regum Qeon vs T1,644669,Pearl,258297
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,Rex Regum Qeon vs T1,644669,Bind,258298
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,Rex Regum Qeon vs T1,644669,Lotus,258299
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,Nongshim RedForce vs Gen.G,644670,Pearl,258300
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,Nongshim RedForce vs Gen.G,644670,Breeze,258301
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 3,Nongshim RedForce vs Gen.G,644670,Split,258302
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Rex Regum Qeon vs FULL SENSE,644671,Pearl,258303
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Rex Regum Qeon vs FULL SENSE,644671,Haven,258304
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Rex Regum Qeon vs FULL SENSE,644671,Fracture,258305
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Paper Rex vs Global Esports,644672,Split,258306
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Paper Rex vs Global Esports,644672,Pearl,258307
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Paper Rex vs Global Esports,644672,Haven,258308
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Gen.G vs KIWOOM DRX,644673,Haven,258309
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Gen.G vs KIWOOM DRX,644673,Pearl,258310
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Gen.G vs KIWOOM DRX,644673,Lotus,258311
@@ -332,6 +1263,7 @@ VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,DetonatioN FocusMe vs VAR
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,DetonatioN FocusMe vs VARREL,644674,Fracture,258314
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,T1 vs ZETA DIVISION,644675,Haven,258315
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,T1 vs ZETA DIVISION,644675,Lotus,258316
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,T1 vs ZETA DIVISION,644675,Split,258317
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Nongshim RedForce vs Team Secret,644676,Breeze,258318
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Nongshim RedForce vs Team Secret,644676,Fracture,258319
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 4,Nongshim RedForce vs Team Secret,644676,Pearl,258320
@@ -349,18 +1281,22 @@ VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 5,Nongshim RedForce vs Glob
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 5,Nongshim RedForce vs Global Esports,644680,Haven,258332
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 5,Paper Rex vs KIWOOM DRX,644681,Breeze,258333
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 5,Paper Rex vs KIWOOM DRX,644681,Lotus,258334
+VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 5,Paper Rex vs KIWOOM DRX,644681,Fracture,258335
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 5,Rex Regum Qeon vs DetonatioN FocusMe,644682,Haven,258336
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 5,Rex Regum Qeon vs DetonatioN FocusMe,644682,Lotus,258337
 VCT 2026: Pacific Stage 1,2775,Group Stage,5374,Week 5,Rex Regum Qeon vs DetonatioN FocusMe,644682,Fracture,258338
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Round 1,Rex Regum Qeon vs Global Esports,666488,Breeze,266840
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Round 1,Rex Regum Qeon vs Global Esports,666488,Pearl,266841
+VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Round 1,Rex Regum Qeon vs Global Esports,666488,Ascent,266842
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Round 1,KIWOOM DRX vs FULL SENSE,666489,Lotus,266843
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Round 1,KIWOOM DRX vs FULL SENSE,666489,Fracture,266844
+VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Round 1,KIWOOM DRX vs FULL SENSE,666489,Breeze,266845
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Semifinals,Paper Rex vs Global Esports,666490,Breeze,266846
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Semifinals,Paper Rex vs Global Esports,666490,Lotus,266847
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Semifinals,Paper Rex vs Global Esports,666490,Pearl,266848
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Semifinals,T1 vs FULL SENSE,666491,Pearl,266849
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Semifinals,T1 vs FULL SENSE,666491,Lotus,266850
+VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Semifinals,T1 vs FULL SENSE,666491,Breeze,266851
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Round 1,Rex Regum Qeon vs DetonatioN FocusMe,666494,Ascent,266860
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Round 1,Rex Regum Qeon vs DetonatioN FocusMe,666494,Breeze,266861
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Round 1,Rex Regum Qeon vs DetonatioN FocusMe,666494,Lotus,266862
@@ -375,59 +1311,77 @@ VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Round 2,Paper Rex vs KIWOOM D
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Round 2,Paper Rex vs KIWOOM DRX,666497,Split,266871
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Final,Global Esports vs FULL SENSE,666492,Split,266852
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Final,Global Esports vs FULL SENSE,666492,Breeze,266853
+VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Upper Final,Global Esports vs FULL SENSE,666492,Lotus,266854
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Round 3,T1 vs Paper Rex,666498,Split,266872
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Round 3,T1 vs Paper Rex,666498,Ascent,266873
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Round 3,T1 vs Paper Rex,666498,Breeze,266874
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Final,Global Esports vs Paper Rex,666499,Haven,266875
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Final,Global Esports vs Paper Rex,666499,Lotus,266876
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Final,Global Esports vs Paper Rex,666499,Ascent,266877
+VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Final,Global Esports vs Paper Rex,666499,Split,266878
+VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Lower Final,Global Esports vs Paper Rex,666499,Breeze,266879
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Grand Final,FULL SENSE vs Paper Rex,666493,Pearl,266855
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Grand Final,FULL SENSE vs Paper Rex,666493,Lotus,266856
 VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Grand Final,FULL SENSE vs Paper Rex,666493,Fracture,266857
+VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Grand Final,FULL SENSE vs Paper Rex,666493,Haven,266858
+VCT 2026: Pacific Stage 1,2775,Playoffs,5375,Grand Final,FULL SENSE vs Paper Rex,666493,Breeze,266859
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Titan Esports Club vs All Gamers,642914,Lotus,257925
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Titan Esports Club vs All Gamers,642914,Bind,257926
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Titan Esports Club vs All Gamers,642914,Breeze,257927
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Nova Esports vs EDward Gaming,642915,Fracture,257928
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Nova Esports vs EDward Gaming,642915,Breeze,257929
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,JDG Esports vs FunPlus Phoenix,642916,Lotus,257931
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,JDG Esports vs FunPlus Phoenix,642916,Pearl,260852
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,JDG Esports vs FunPlus Phoenix,642916,Split,257933
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Nova Esports vs EDward Gaming,642915,Haven,257930
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,JD Gaming vs FunPlus Phoenix,642916,Lotus,257931
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,JD Gaming vs FunPlus Phoenix,642916,Pearl,260852
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,JD Gaming vs FunPlus Phoenix,642916,Split,257933
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Dragon Ranger Gaming vs Xi Lai Gaming,642917,Lotus,257934
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Dragon Ranger Gaming vs Xi Lai Gaming,642917,Bind,257935
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Dragon Ranger Gaming vs Xi Lai Gaming,642917,Breeze,257936
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Wolves Esports vs Trace Esports,642918,Lotus,257937
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Wolves Esports vs Trace Esports,642918,Bind,257938
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Wolves Esports vs Trace Esports,642918,Fracture,257939
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Bilibili Gaming vs TYLOO,642919,Bind,257940
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Bilibili Gaming vs TYLOO,642919,Pearl,257941
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Bilibili Gaming vs TYLOO,642919,Breeze,257942
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Dragon Ranger Gaming vs Nova Esports,642920,Breeze,257943
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Dragon Ranger Gaming vs Nova Esports,642920,Haven,257944
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Dragon Ranger Gaming vs Nova Esports,642920,Lotus,257945
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,FunPlus Phoenix vs All Gamers,642921,Split,257946
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,FunPlus Phoenix vs All Gamers,642921,Pearl,257947
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,FunPlus Phoenix vs All Gamers,642921,Haven,257948
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,TYLOO vs Titan Esports Club,642922,Split,257949
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,TYLOO vs Titan Esports Club,642922,Fracture,257950
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,TYLOO vs Titan Esports Club,642922,Breeze,257951
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Wolves Esports vs EDward Gaming,642923,Fracture,257952
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Wolves Esports vs EDward Gaming,642923,Lotus,257953
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Wolves Esports vs EDward Gaming,642923,Bind,257954
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Trace Esports vs Xi Lai Gaming,642924,Breeze,257955
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Trace Esports vs Xi Lai Gaming,642924,Lotus,257956
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Trace Esports vs Xi Lai Gaming,642924,Bind,257957
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Bilibili Gaming vs JDG Esports,642925,Haven,257958
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Bilibili Gaming vs JDG Esports,642925,Fracture,257959
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Bilibili Gaming vs JD Gaming,642925,Haven,257958
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Bilibili Gaming vs JD Gaming,642925,Fracture,257959
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 1,Bilibili Gaming vs JD Gaming,642925,Lotus,257960
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,FunPlus Phoenix vs TYLOO,642927,Bind,257961
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,FunPlus Phoenix vs TYLOO,642927,Pearl,262074
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,FunPlus Phoenix vs TYLOO,642927,Split,257963
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Titan Esports Club vs Bilibili Gaming,642928,Fracture,257964
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Titan Esports Club vs Bilibili Gaming,642928,Breeze,257965
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Titan Esports Club vs Bilibili Gaming,642928,Lotus,257966
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Xi Lai Gaming vs Nova Esports,642929,Haven,257967
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Xi Lai Gaming vs Nova Esports,642929,Bind,257968
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Xi Lai Gaming vs Nova Esports,642929,Split,257969
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,EDward Gaming vs Trace Esports,642930,Lotus,257970
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,EDward Gaming vs Trace Esports,642930,Haven,257971
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JDG Esports vs All Gamers,642931,Lotus,257973
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JDG Esports vs All Gamers,642931,Haven,257974
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,EDward Gaming vs Trace Esports,642930,Bind,257972
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JD Gaming vs All Gamers,642931,Lotus,257973
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JD Gaming vs All Gamers,642931,Haven,257974
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JD Gaming vs All Gamers,642931,Bind,257975
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Dragon Ranger Gaming vs Wolves Esports,642932,Breeze,257976
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Dragon Ranger Gaming vs Wolves Esports,642932,Pearl,257977
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Dragon Ranger Gaming vs Wolves Esports,642932,Lotus,257978
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Nova Esports vs Trace Esports,642933,Lotus,257979
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Nova Esports vs Trace Esports,642933,Split,257980
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Nova Esports vs Trace Esports,642933,Bind,257981
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,FunPlus Phoenix vs Bilibili Gaming,642934,Lotus,257982
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,FunPlus Phoenix vs Bilibili Gaming,642934,Fracture,257983
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,FunPlus Phoenix vs Bilibili Gaming,642934,Pearl,257984
@@ -437,31 +1391,36 @@ VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,All Gamers vs TYLOO,642935,
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,EDward Gaming vs Dragon Ranger Gaming,642936,Breeze,257988
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,EDward Gaming vs Dragon Ranger Gaming,642936,Lotus,257989
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,EDward Gaming vs Dragon Ranger Gaming,642936,Split,257990
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JDG Esports vs Titan Esports Club,642937,Fracture,257991
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JDG Esports vs Titan Esports Club,642937,Haven,257992
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JD Gaming vs Titan Esports Club,642937,Fracture,257991
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JD Gaming vs Titan Esports Club,642937,Haven,257992
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,JD Gaming vs Titan Esports Club,642937,Split,257993
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Xi Lai Gaming vs Wolves Esports,642938,Fracture,257994
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Xi Lai Gaming vs Wolves Esports,642938,Bind,257995
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 2,Xi Lai Gaming vs Wolves Esports,642938,Lotus,257996
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,TYLOO vs JDG Esports,642939,Bind,257997
-VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,TYLOO vs JDG Esports,642939,Haven,257998
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,TYLOO vs JD Gaming,642939,Bind,257997
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,TYLOO vs JD Gaming,642939,Haven,257998
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,TYLOO vs JD Gaming,642939,Split,257999
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,Trace Esports vs Dragon Ranger Gaming,642940,Lotus,258000
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,Trace Esports vs Dragon Ranger Gaming,642940,Bind,258001
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,Trace Esports vs Dragon Ranger Gaming,642940,Breeze,258002
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,Titan Esports Club vs FunPlus Phoenix,642941,Fracture,258003
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,Titan Esports Club vs FunPlus Phoenix,642941,Split,258004
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,Titan Esports Club vs FunPlus Phoenix,642941,Bind,258005
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,All Gamers vs Bilibili Gaming,642942,Lotus,258006
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,All Gamers vs Bilibili Gaming,642942,Pearl,258007
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,All Gamers vs Bilibili Gaming,642942,Bind,258008
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,Nova Esports vs Wolves Esports,642943,Lotus,258009
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,Nova Esports vs Wolves Esports,642943,Fracture,258010
+VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,Nova Esports vs Wolves Esports,642943,Bind,258011
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,EDward Gaming vs Xi Lai Gaming,642944,Lotus,258012
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,EDward Gaming vs Xi Lai Gaming,642944,Haven,258013
 VCT 2026: China Stage 1,2864,Group Stage,5605,Week 3,EDward Gaming vs Xi Lai Gaming,642944,Split,258014
 VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,TYLOO vs Dragon Ranger Gaming,642947,Haven,258021
 VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,TYLOO vs Dragon Ranger Gaming,642947,Breeze,258022
-VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,JDG Esports vs EDward Gaming,642946,Fracture,258018
-VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,JDG Esports vs EDward Gaming,642946,Haven,258019
-VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,JDG Esports vs EDward Gaming,642946,Bind,258020
+VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,TYLOO vs Dragon Ranger Gaming,642947,Split,258023
+VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,JD Gaming vs EDward Gaming,642946,Fracture,258018
+VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,JD Gaming vs EDward Gaming,642946,Haven,258019
+VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,JD Gaming vs EDward Gaming,642946,Bind,258020
 VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,Titan Esports Club vs Trace Esports,642948,Fracture,258024
 VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,Titan Esports Club vs Trace Esports,642948,Split,258025
 VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,Titan Esports Club vs Trace Esports,642948,Breeze,258026
@@ -470,11 +1429,13 @@ VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,All Gamers vs Xi Lai Gamin
 VCT 2026: China Stage 1,2864,Group Stage,5605,Seeding,All Gamers vs Xi Lai Gaming,642945,Split,258017
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,Xi Lai Gaming vs Titan Esports Club,659474,Breeze,265283
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,Xi Lai Gaming vs Titan Esports Club,659474,Lotus,265284
-VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,JDG Esports vs TYLOO,659475,Haven,265286
-VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,JDG Esports vs TYLOO,659475,Fracture,265287
-VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,JDG Esports vs TYLOO,659475,Pearl,265288
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,Xi Lai Gaming vs Titan Esports Club,659474,Split,265285
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,JD Gaming vs TYLOO,659475,Haven,265286
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,JD Gaming vs TYLOO,659475,Fracture,265287
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,JD Gaming vs TYLOO,659475,Pearl,265288
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,All Gamers vs Trace Esports,659476,Split,265289
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,All Gamers vs Trace Esports,659476,Lotus,265290
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,All Gamers vs Trace Esports,659476,Fracture,265291
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,EDward Gaming vs Dragon Ranger Gaming,659477,Lotus,265292
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,EDward Gaming vs Dragon Ranger Gaming,659477,Split,265293
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Quarterfinals,EDward Gaming vs Dragon Ranger Gaming,659477,Breeze,265294
@@ -483,17 +1444,22 @@ VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 1,Titan Esports Club vs T
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 1,Titan Esports Club vs TYLOO,659482,Split,265311
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 1,Trace Esports vs Dragon Ranger Gaming,659483,Ascent,265312
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 1,Trace Esports vs Dragon Ranger Gaming,659483,Lotus,265313
-VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Semifinals,Xi Lai Gaming vs JDG Esports,659478,Lotus,265295
-VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Semifinals,Xi Lai Gaming vs JDG Esports,659478,Pearl,265296
+VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 1,Trace Esports vs Dragon Ranger Gaming,659483,Breeze,265314
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Semifinals,Xi Lai Gaming vs JD Gaming,659478,Lotus,265295
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Semifinals,Xi Lai Gaming vs JD Gaming,659478,Pearl,265296
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Semifinals,Xi Lai Gaming vs JD Gaming,659478,Haven,265297
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Semifinals,All Gamers vs EDward Gaming,659479,Fracture,265298
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Semifinals,All Gamers vs EDward Gaming,659479,Lotus,265299
-VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 2,JDG Esports vs Dragon Ranger Gaming,659485,Haven,265318
-VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 2,JDG Esports vs Dragon Ranger Gaming,659485,Lotus,265319
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Semifinals,All Gamers vs EDward Gaming,659479,Split,265300
+VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,659485,Haven,265318
+VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,659485,Lotus,265319
+VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,659485,Ascent,265320
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 2,All Gamers vs TYLOO,659484,Fracture,265315
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 2,All Gamers vs TYLOO,659484,Haven,265316
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 2,All Gamers vs TYLOO,659484,Split,265317
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Final,Xi Lai Gaming vs EDward Gaming,659480,Split,265301
 VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Final,Xi Lai Gaming vs EDward Gaming,659480,Breeze,265302
+VCT 2026: China Stage 1,2864,Playoffs,5606,Upper Final,Xi Lai Gaming vs EDward Gaming,659480,Haven,265303
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 3,All Gamers vs Dragon Ranger Gaming,659486,Lotus,265321
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 3,All Gamers vs Dragon Ranger Gaming,659486,Split,265322
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Round 3,All Gamers vs Dragon Ranger Gaming,659486,Haven,265323
@@ -501,6 +1467,7 @@ VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Final,Xi Lai Gaming vs Dragon R
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Final,Xi Lai Gaming vs Dragon Ranger Gaming,659487,Breeze,265325
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Final,Xi Lai Gaming vs Dragon Ranger Gaming,659487,Haven,265326
 VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Final,Xi Lai Gaming vs Dragon Ranger Gaming,659487,Split,265327
+VCT 2026: China Stage 1,2864,Playoffs,5606,Lower Final,Xi Lai Gaming vs Dragon Ranger Gaming,659487,Pearl,265328
 VCT 2026: China Stage 1,2864,Playoffs,5606,Grand Final,EDward Gaming vs Xi Lai Gaming,659481,Fracture,265304
 VCT 2026: China Stage 1,2864,Playoffs,5606,Grand Final,EDward Gaming vs Xi Lai Gaming,659481,Split,265305
 VCT 2026: China Stage 1,2864,Playoffs,5606,Grand Final,EDward Gaming vs Xi Lai Gaming,659481,Breeze,265306
@@ -508,35 +1475,46 @@ VCT 2026: China Stage 1,2864,Playoffs,5606,Grand Final,EDward Gaming vs Xi Lai G
 VCT 2026: China Stage 1,2864,Playoffs,5606,Grand Final,EDward Gaming vs Xi Lai Gaming,659481,Pearl,265308
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,Gentle Mates vs EDward Gaming,625788,Haven,254143
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,Gentle Mates vs EDward Gaming,625788,Pearl,254144
+Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,Gentle Mates vs EDward Gaming,625788,Abyss,254145
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,Xi Lai Gaming vs NRG,625791,Haven,254152
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,Xi Lai Gaming vs NRG,625791,Abyss,254153
+Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,Xi Lai Gaming vs NRG,625791,Pearl,254154
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,G2 Esports vs Paper Rex,625790,Split,254149
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,G2 Esports vs Paper Rex,625790,Corrode,254150
+Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,G2 Esports vs Paper Rex,625790,Breeze,254151
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,T1 vs Team Liquid,625789,Breeze,254146
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,T1 vs Team Liquid,625789,Split,254147
+Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 1,T1 vs Team Liquid,625789,Haven,254148
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (1-0),Paper Rex vs NRG,626529,Split,254342
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (1-0),Paper Rex vs NRG,626529,Pearl,254343
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (1-0),Paper Rex vs NRG,626529,Haven,254344
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (1-0),Gentle Mates vs Team Liquid,626530,Pearl,254345
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (1-0),Gentle Mates vs Team Liquid,626530,Bind,254346
+Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (1-0),Gentle Mates vs Team Liquid,626530,Split,254347
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (0-1),EDward Gaming vs T1,626532,Bind,254348
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (0-1),EDward Gaming vs T1,626532,Haven,254349
+Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (0-1),EDward Gaming vs T1,626532,Split,254350
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (0-1),Xi Lai Gaming vs G2 Esports,626533,Abyss,254351
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (0-1),Xi Lai Gaming vs G2 Esports,626533,Haven,254352
+Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 2 (0-1),Xi Lai Gaming vs G2 Esports,626533,Breeze,254353
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 3,NRG vs Team Liquid,626535,Breeze,254357
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 3,NRG vs Team Liquid,626535,Abyss,254358
+Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 3,NRG vs Team Liquid,626535,Pearl,254359
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 3,G2 Esports vs T1,626534,Breeze,254354
 Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 3,G2 Esports vs T1,626534,Haven,254355
+Valorant Masters Santiago 2026,2760,Swiss Stage,5359,Round 3,G2 Esports vs T1,626534,Split,254356
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,FURIA vs Paper Rex,626539,Haven,254366
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,FURIA vs Paper Rex,626539,Breeze,254367
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,FURIA vs Paper Rex,626539,Split,254368
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,Nongshim RedForce vs Gentle Mates,626537,Haven,254360
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,Nongshim RedForce vs Gentle Mates,626537,Corrode,254361
+Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,Nongshim RedForce vs Gentle Mates,626537,Bind,254362
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,BBL Esports vs NRG,626540,Pearl,254369
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,BBL Esports vs NRG,626540,Abyss,254370
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,BBL Esports vs NRG,626540,Split,254371
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,All Gamers vs G2 Esports,626538,Split,254363
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,All Gamers vs G2 Esports,626538,Abyss,254364
+Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Quarterfinals,All Gamers vs G2 Esports,626538,Bind,254365
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 1,FURIA vs BBL Esports,626546,Haven,254389
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 1,FURIA vs BBL Esports,626546,Breeze,254390
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 1,FURIA vs BBL Esports,626546,Abyss,254391
@@ -548,13 +1526,16 @@ Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Semifinals,Nongshim RedF
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Semifinals,Nongshim RedForce vs G2 Esports,626541,Split,254374
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Semifinals,Paper Rex vs NRG,626542,Pearl,254375
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Semifinals,Paper Rex vs NRG,626542,Bind,254376
+Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Semifinals,Paper Rex vs NRG,626542,Split,254377
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 2,G2 Esports vs BBL Esports,626548,Haven,254395
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 2,G2 Esports vs BBL Esports,626548,Breeze,256892
+Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 2,G2 Esports vs BBL Esports,626548,Abyss,254397
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 2,Paper Rex vs All Gamers,626547,Corrode,254392
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 2,Paper Rex vs All Gamers,626547,Pearl,254393
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 2,Paper Rex vs All Gamers,626547,Split,254394
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Final,Nongshim RedForce vs NRG,626543,Bind,254378
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Final,Nongshim RedForce vs NRG,626543,Abyss,254379
+Valorant Masters Santiago 2026,2760,Playoffs,5546,Upper Final,Nongshim RedForce vs NRG,626543,Haven,254380
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 3,Paper Rex vs G2 Esports,626549,Haven,254398
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 3,Paper Rex vs G2 Esports,626549,Breeze,254399
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Round 3,Paper Rex vs G2 Esports,626549,Corrode,254400
@@ -562,14 +1543,18 @@ Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Final,NRG vs Paper Rex,6
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Final,NRG vs Paper Rex,626550,Split,254402
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Final,NRG vs Paper Rex,626550,Corrode,254403
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Final,NRG vs Paper Rex,626550,Breeze,254404
+Valorant Masters Santiago 2026,2760,Playoffs,5546,Lower Final,NRG vs Paper Rex,626550,Haven,254405
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Grand Final,Nongshim RedForce vs Paper Rex,626544,Corrode,254381
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Grand Final,Nongshim RedForce vs Paper Rex,626544,Split,254382
 Valorant Masters Santiago 2026,2760,Playoffs,5546,Grand Final,Nongshim RedForce vs Paper Rex,626544,Abyss,254383
+Valorant Masters Santiago 2026,2760,Playoffs,5546,Grand Final,Nongshim RedForce vs Paper Rex,626544,Haven,254384
+Valorant Masters Santiago 2026,2760,Playoffs,5546,Grand Final,Nongshim RedForce vs Paper Rex,626544,Bind,254385
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,ENVY vs Evil Geniuses,596399,Abyss,244778
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,ENVY vs Evil Geniuses,596399,Corrode,244779
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,ENVY vs Evil Geniuses,596399,Bind,244780
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,LOUD vs Cloud9,596398,Haven,244775
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,LOUD vs Cloud9,596398,Abyss,244776
+VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,LOUD vs Cloud9,596398,Bind,244777
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,KRÜ Esports vs FURIA,596400,Pearl,244781
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,KRÜ Esports vs FURIA,596400,Breeze,244782
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,KRÜ Esports vs FURIA,596400,Abyss,244783
@@ -578,10 +1563,13 @@ VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,100 Thieves vs LEVIAT
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 1,100 Thieves vs LEVIATÁN,596401,Split,244786
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,NRG vs Cloud9,596402,Pearl,244787
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,NRG vs Cloud9,596402,Breeze,244788
+VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,NRG vs Cloud9,596402,Bind,244789
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,MIBR vs ENVY,596403,Abyss,244790
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,MIBR vs ENVY,596403,Corrode,244791
+VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,MIBR vs ENVY,596403,Bind,244792
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,Sentinels vs FURIA,596404,Split,244793
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,Sentinels vs FURIA,596404,Breeze,244794
+VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,Sentinels vs FURIA,596404,Abyss,244795
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,G2 Esports vs 100 Thieves,596405,Bind,244796
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,G2 Esports vs 100 Thieves,596405,Corrode,244797
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 2,G2 Esports vs 100 Thieves,596405,Split,244798
@@ -590,13 +1578,16 @@ VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,LOUD vs 100 Thieves,
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,LOUD vs 100 Thieves,596409,Bind,244812
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,Evil Geniuses vs Sentinels,596410,Abyss,244813
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,Evil Geniuses vs Sentinels,596410,Pearl,244814
+VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,Evil Geniuses vs Sentinels,596410,Corrode,244815
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,KRÜ Esports vs ENVY,596411,Abyss,244816
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,KRÜ Esports vs ENVY,596411,Pearl,244817
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,KRÜ Esports vs ENVY,596411,Breeze,244818
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,LEVIATÁN vs Cloud9,596412,Pearl,244819
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,LEVIATÁN vs Cloud9,596412,Split,244820
+VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 1,LEVIATÁN vs Cloud9,596412,Haven,244821
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 2,100 Thieves vs Sentinels,596413,Corrode,244822
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 2,100 Thieves vs Sentinels,596413,Split,244823
+VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 2,100 Thieves vs Sentinels,596413,Pearl,244824
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 2,ENVY vs Cloud9,596414,Pearl,244825
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 2,ENVY vs Cloud9,596414,Breeze,244826
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 2,ENVY vs Cloud9,596414,Split,244827
@@ -608,22 +1599,31 @@ VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 3,FURIA vs G2 Esports,5
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Round 3,FURIA vs G2 Esports,596407,Split,244804
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 1,LOUD vs Evil Geniuses,596419,Haven,244842
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 1,LOUD vs Evil Geniuses,596419,Abyss,244843
+VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 1,LOUD vs Evil Geniuses,596419,Corrode,244844
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 1,KRÜ Esports vs LEVIATÁN,596420,Bind,244845
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 1,KRÜ Esports vs LEVIATÁN,596420,Split,244846
+VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 1,KRÜ Esports vs LEVIATÁN,596420,Abyss,244847
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 3,NRG vs 100 Thieves,596415,Haven,244828
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 3,NRG vs 100 Thieves,596415,Corrode,244829
+VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 3,NRG vs 100 Thieves,596415,Split,244830
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 3,G2 Esports vs Cloud9,596416,Corrode,244831
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 3,G2 Esports vs Cloud9,596416,Bind,244832
+VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 3,G2 Esports vs Cloud9,596416,Split,244833
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 2,ENVY vs Evil Geniuses,596421,Pearl,244848
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 2,ENVY vs Evil Geniuses,596421,Corrode,244849
+VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 2,ENVY vs Evil Geniuses,596421,Bind,244850
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 2,Sentinels vs LEVIATÁN,596422,Corrode,244851
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 2,Sentinels vs LEVIATÁN,596422,Bind,244852
+VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 2,Sentinels vs LEVIATÁN,596422,Abyss,244853
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 3,100 Thieves vs Evil Geniuses,596423,Haven,244854
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 3,100 Thieves vs Evil Geniuses,596423,Bind,244855
+VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 3,100 Thieves vs Evil Geniuses,596423,Split,244856
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 3,Cloud9 vs LEVIATÁN,596424,Bind,244857
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 3,Cloud9 vs LEVIATÁN,596424,Breeze,244858
+VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 3,Cloud9 vs LEVIATÁN,596424,Abyss,244859
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 4,NRG vs G2 Esports,596417,Pearl,244834
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 4,NRG vs G2 Esports,596417,Split,244835
+VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Round 4,NRG vs G2 Esports,596417,Haven,244836
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 4,100 Thieves vs Cloud9,596425,Pearl,244860
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 4,100 Thieves vs Cloud9,596425,Split,244861
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 4,100 Thieves vs Cloud9,596425,Abyss,244862
@@ -634,9 +1634,12 @@ VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Final,MIBR vs FURIA,596408,Br
 VCT 2026: Americas Kickoff,2682,Main Event,0,Upper Final,MIBR vs FURIA,596408,Split,244809
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 5,NRG vs 100 Thieves,596426,Pearl,244863
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 5,NRG vs 100 Thieves,596426,Abyss,244864
+VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Round 5,NRG vs 100 Thieves,596426,Split,244865
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Final,MIBR vs G2 Esports,596418,Breeze,244837
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Final,MIBR vs G2 Esports,596418,Haven,244838
 VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Final,MIBR vs G2 Esports,596418,Corrode,244839
+VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Final,MIBR vs G2 Esports,596418,Split,244840
+VCT 2026: Americas Kickoff,2682,Main Event,0,Middle Final,MIBR vs G2 Esports,596418,Bind,244841
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Final,MIBR vs NRG,596427,Bind,244866
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Final,MIBR vs NRG,596427,Corrode,244867
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Final,MIBR vs NRG,596427,Split,244868
@@ -644,20 +1647,25 @@ VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Final,MIBR vs NRG,596427,Abys
 VCT 2026: Americas Kickoff,2682,Main Event,0,Lower Final,MIBR vs NRG,596427,Haven,244870
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,Natus Vincere vs Karmine Corp,594740,Split,244304
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,Natus Vincere vs Karmine Corp,594740,Haven,244305
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,Natus Vincere vs Karmine Corp,594740,Bind,244306
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,FUT Esports vs Gentle Mates,594741,Abyss,244307
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,FUT Esports vs Gentle Mates,594741,Split,244308
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,FUT Esports vs Gentle Mates,594741,Corrode,244309
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,PCIFIC Esports vs BBL Esports,594742,Breeze,244310
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,PCIFIC Esports vs BBL Esports,594742,Abyss,244311
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,PCIFIC Esports vs BBL Esports,594742,Pearl,244312
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,ULF Esports vs Team Vitality,594743,Breeze,244313
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,ULF Esports vs Team Vitality,594743,Corrode,244314
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 1,ULF Esports vs Team Vitality,594743,Abyss,244315
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,Team Heretics vs Natus Vincere,594744,Bind,244316
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,Team Heretics vs Natus Vincere,594744,Haven,244317
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,Team Heretics vs Natus Vincere,594744,Split,244318
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,GIANTX vs Gentle Mates,594745,Pearl,244319
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,GIANTX vs Gentle Mates,594745,Bind,244320
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,GIANTX vs Gentle Mates,594745,Split,244321
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,FNATIC vs BBL Esports,594746,Breeze,244322
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,FNATIC vs BBL Esports,594746,Haven,244323
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,FNATIC vs BBL Esports,594746,Abyss,244324
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,Team Liquid vs Team Vitality,594747,Breeze,244325
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,Team Liquid vs Team Vitality,594747,Pearl,244326
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 2,Team Liquid vs Team Vitality,594747,Corrode,244327
@@ -672,24 +1680,31 @@ VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 1,PCIFIC Esports vs GIANTX
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 1,PCIFIC Esports vs GIANTX,594753,Split,244347
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 1,ULF Esports vs Team Heretics,594754,Haven,244348
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 1,ULF Esports vs Team Heretics,594754,Bind,244349
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 1,ULF Esports vs Team Heretics,594754,Breeze,244350
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 3,Natus Vincere vs Gentle Mates,594748,Abyss,244328
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 3,Natus Vincere vs Gentle Mates,594748,Bind,244329
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 3,Natus Vincere vs Gentle Mates,594748,Split,244330
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 3,BBL Esports vs Team Vitality,594749,Haven,244331
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 3,BBL Esports vs Team Vitality,594749,Abyss,244332
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Round 3,BBL Esports vs Team Vitality,594749,Breeze,244333
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 2,Team Liquid vs FNATIC,594755,Corrode,244351
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 2,Team Liquid vs FNATIC,594755,Split,244352
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 2,Team Liquid vs FNATIC,594755,Breeze,244353
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 2,GIANTX vs Team Heretics,594756,Abyss,244354
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 2,GIANTX vs Team Heretics,594756,Haven,244355
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 2,GIANTX vs Team Heretics,594756,Breeze,244356
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 1,Karmine Corp vs FUT Esports,594761,Haven,244371
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 1,Karmine Corp vs FUT Esports,594761,Split,244372
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 1,Karmine Corp vs FUT Esports,594761,Pearl,244373
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 1,PCIFIC Esports vs ULF Esports,594762,Split,244374
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 1,PCIFIC Esports vs ULF Esports,594762,Abyss,244375
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 1,PCIFIC Esports vs ULF Esports,594762,Breeze,244376
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 3,Natus Vincere vs FNATIC,594757,Split,244357
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 3,Natus Vincere vs FNATIC,594757,Breeze,244358
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 3,Natus Vincere vs FNATIC,594757,Bind,244359
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 3,Team Vitality vs GIANTX,594758,Abyss,244360
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 3,Team Vitality vs GIANTX,594758,Breeze,244361
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 3,Team Vitality vs GIANTX,594758,Haven,244362
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 2,Team Heretics vs Karmine Corp,594763,Abyss,252723
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 2,Team Heretics vs Karmine Corp,594763,Haven,244378
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 2,Team Heretics vs Karmine Corp,594763,Corrode,244379
@@ -698,13 +1713,16 @@ VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 2,Team Liquid vs ULF Esport
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 2,Team Liquid vs ULF Esports,594764,Pearl,244382
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 3,Natus Vincere vs Team Heretics,594765,Haven,244383
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 3,Natus Vincere vs Team Heretics,594765,Breeze,244384
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 3,Natus Vincere vs Team Heretics,594765,Bind,244385
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 3,GIANTX vs Team Liquid,594766,Breeze,244386
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 3,GIANTX vs Team Liquid,594766,Pearl,244387
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 3,GIANTX vs Team Liquid,594766,Bind,244388
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 4,Team Heretics vs Team Liquid,594767,Abyss,244389
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 4,Team Heretics vs Team Liquid,594767,Bind,244390
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Round 4,Team Heretics vs Team Liquid,594767,Breeze,244391
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 4,FNATIC vs Team Vitality,594759,Abyss,244363
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 4,FNATIC vs Team Vitality,594759,Bind,244364
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Round 4,FNATIC vs Team Vitality,594759,Corrode,244365
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Final,Gentle Mates vs BBL Esports,594750,Haven,244334
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Final,Gentle Mates vs BBL Esports,594750,Abyss,244335
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Upper Final,Gentle Mates vs BBL Esports,594750,Pearl,244336
@@ -721,14 +1739,20 @@ VCT 2026: EMEA Kickoff,2684,Main Event,0,Middle Final,Gentle Mates vs FNATIC,594
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Final,FNATIC vs Team Liquid,594769,Corrode,244395
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Final,FNATIC vs Team Liquid,594769,Bind,244396
 VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Final,FNATIC vs Team Liquid,594769,Abyss,244397
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Final,FNATIC vs Team Liquid,594769,Breeze,244398
+VCT 2026: EMEA Kickoff,2684,Main Event,0,Lower Final,FNATIC vs Team Liquid,594769,Split,244399
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,Nongshim RedForce vs Team Secret,595630,Haven,244560
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,Nongshim RedForce vs Team Secret,595630,Split,244561
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,Nongshim RedForce vs Team Secret,595630,Breeze,244562
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,ZETA DIVISION vs FULL SENSE,595631,Corrode,244563
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,ZETA DIVISION vs FULL SENSE,595631,Split,244564
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,ZETA DIVISION vs FULL SENSE,595631,Breeze,244565
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,VARREL vs Global Esports,595632,Split,248947
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,VARREL vs Global Esports,595632,Abyss,244567
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,VARREL vs Global Esports,595632,Haven,244568
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,DetonatioN FocusMe vs Gen.G,595633,Abyss,244569
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,DetonatioN FocusMe vs Gen.G,595633,Pearl,244570
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 1,DetonatioN FocusMe vs Gen.G,595633,Haven,244571
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 2,T1 vs Nongshim RedForce,595634,Split,249401
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 2,T1 vs Nongshim RedForce,595634,Haven,244573
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 2,T1 vs Nongshim RedForce,595634,Corrode,244574
@@ -740,10 +1764,13 @@ VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 2,Paper Rex vs Global Es
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 2,Paper Rex vs Global Esports,595636,Bind,244580
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 2,Rex Regum Qeon vs DetonatioN FocusMe,595637,Haven,244581
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 2,Rex Regum Qeon vs DetonatioN FocusMe,595637,Corrode,244582
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 2,Rex Regum Qeon vs DetonatioN FocusMe,595637,Bind,244583
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,Team Secret vs DetonatioN FocusMe,595641,Split,244595
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,Team Secret vs DetonatioN FocusMe,595641,Bind,251314
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,Team Secret vs DetonatioN FocusMe,595641,Breeze,244597
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,ZETA DIVISION vs Global Esports,595642,Haven,244598
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,ZETA DIVISION vs Global Esports,595642,Abyss,244599
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,ZETA DIVISION vs Global Esports,595642,Split,244600
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,VARREL vs KIWOOM DRX,595643,Corrode,244601
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,VARREL vs KIWOOM DRX,595643,Split,244602
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,VARREL vs KIWOOM DRX,595643,Bind,244603
@@ -752,13 +1779,16 @@ VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,Gen.G vs T1,595644,Bi
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 1,Gen.G vs T1,595644,Haven,244606
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 3,Nongshim RedForce vs FULL SENSE,595638,Split,244584
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 3,Nongshim RedForce vs FULL SENSE,595638,Bind,244585
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 3,Nongshim RedForce vs FULL SENSE,595638,Corrode,244586
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 3,Paper Rex vs Rex Regum Qeon,595639,Bind,244587
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 3,Paper Rex vs Rex Regum Qeon,595639,Pearl,244588
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Round 3,Paper Rex vs Rex Regum Qeon,595639,Breeze,244589
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 2,DetonatioN FocusMe vs Global Esports,595645,Breeze,244607
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 2,DetonatioN FocusMe vs Global Esports,595645,Pearl,244608
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 2,DetonatioN FocusMe vs Global Esports,595645,Split,244609
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 2,KIWOOM DRX vs T1,595646,Split,244610
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 2,KIWOOM DRX vs T1,595646,Bind,244611
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 2,KIWOOM DRX vs T1,595646,Breeze,244612
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 1,Team Secret vs ZETA DIVISION,595651,Bind,244627
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 1,Team Secret vs ZETA DIVISION,595651,Split,244628
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 1,Team Secret vs ZETA DIVISION,595651,Abyss,244629
@@ -779,6 +1809,7 @@ VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 2,Global Esports vs Gen.
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 2,Global Esports vs Gen.G,595654,Haven,244638
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 3,FULL SENSE vs KIWOOM DRX,595655,Corrode,244639
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 3,FULL SENSE vs KIWOOM DRX,595655,Abyss,244640
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 3,FULL SENSE vs KIWOOM DRX,595655,Split,244641
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 3,Paper Rex vs Global Esports,595656,Corrode,244642
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 3,Paper Rex vs Global Esports,595656,Breeze,244643
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 3,Paper Rex vs Global Esports,595656,Split,244644
@@ -787,6 +1818,7 @@ VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 4,KIWOOM DRX vs Paper Re
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 4,KIWOOM DRX vs Paper Rex,595657,Breeze,244647
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 4,DetonatioN FocusMe vs T1,595649,Pearl,244619
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 4,DetonatioN FocusMe vs T1,595649,Split,244620
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Round 4,DetonatioN FocusMe vs T1,595649,Bind,244621
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Final,Nongshim RedForce vs Rex Regum Qeon,595640,Corrode,244590
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Final,Nongshim RedForce vs Rex Regum Qeon,595640,Bind,244591
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Final,Nongshim RedForce vs Rex Regum Qeon,595640,Haven,244592
@@ -794,77 +1826,92 @@ VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Final,Nongshim RedForce vs Rex
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Upper Final,Nongshim RedForce vs Rex Regum Qeon,595640,Breeze,244594
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 5,DetonatioN FocusMe vs Paper Rex,595658,Haven,244648
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 5,DetonatioN FocusMe vs Paper Rex,595658,Split,244649
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Round 5,DetonatioN FocusMe vs Paper Rex,595658,Bind,244650
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Final,Rex Regum Qeon vs T1,595650,Pearl,244622
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Final,Rex Regum Qeon vs T1,595650,Breeze,244623
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Final,Rex Regum Qeon vs T1,595650,Abyss,244624
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Final,Rex Regum Qeon vs T1,595650,Haven,244625
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Middle Final,Rex Regum Qeon vs T1,595650,Bind,244626
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Final,Rex Regum Qeon vs Paper Rex,595659,Haven,244651
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Final,Rex Regum Qeon vs Paper Rex,595659,Corrode,244652
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Final,Rex Regum Qeon vs Paper Rex,595659,Breeze,244653
 VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Final,Rex Regum Qeon vs Paper Rex,595659,Pearl,244654
+VCT 2026: Pacific Kickoff,2683,Main Event,0,Lower Final,Rex Regum Qeon vs Paper Rex,595659,Bind,244655
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,Trace Esports vs Wolves Esports,598923,Abyss,245204
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,Trace Esports vs Wolves Esports,598923,Haven,245205
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,Trace Esports vs Wolves Esports,598923,Bind,245206
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,FunPlus Phoenix vs TYLOO,598924,Pearl,245207
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,FunPlus Phoenix vs TYLOO,598924,Haven,245208
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,FunPlus Phoenix vs TYLOO,598924,Abyss,245209
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,All Gamers vs Nova Esports,598921,Split,245198
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,All Gamers vs Nova Esports,598921,Pearl,245199
-VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,JDG Esports vs Titan Esports Club,598922,Corrode,245201
-VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,JDG Esports vs Titan Esports Club,598922,Haven,245202
-VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,JDG Esports vs Titan Esports Club,598922,Abyss,245203
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,All Gamers vs Nova Esports,598921,Corrode,245200
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,JD Gaming vs Titan Esports Club,598922,Corrode,245201
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,JD Gaming vs Titan Esports Club,598922,Haven,245202
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 1,JD Gaming vs Titan Esports Club,598922,Abyss,245203
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Xi Lai Gaming vs Wolves Esports,598927,Breeze,245216
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Xi Lai Gaming vs Wolves Esports,598927,Abyss,245217
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Xi Lai Gaming vs Wolves Esports,598927,Bind,245218
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,EDward Gaming vs TYLOO,598928,Abyss,245219
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,EDward Gaming vs TYLOO,598928,Bind,245220
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,EDward Gaming vs TYLOO,598928,Pearl,245221
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Bilibili Gaming vs All Gamers,598925,Split,245210
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Bilibili Gaming vs All Gamers,598925,Abyss,245211
-VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,598926,Abyss,245213
-VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,598926,Breeze,245214
-VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,598926,Corrode,245215
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Bilibili Gaming vs All Gamers,598925,Bind,245212
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,598926,Abyss,245213
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,598926,Breeze,245214
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,598926,Corrode,245215
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Nova Esports vs TYLOO,598932,Split,245233
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Nova Esports vs TYLOO,598932,Corrode,245234
+VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Nova Esports vs TYLOO,598932,Breeze,245235
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Titan Esports Club vs Wolves Esports,598933,Breeze,245236
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Titan Esports Club vs Wolves Esports,598933,Bind,245237
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Titan Esports Club vs Wolves Esports,598933,Haven,245238
-VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Trace Esports vs JDG Esports,598934,Split,245239
-VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Trace Esports vs JDG Esports,598934,Pearl,245240
-VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Trace Esports vs JDG Esports,598934,Corrode,245241
+VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Trace Esports vs JD Gaming,598934,Split,245239
+VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Trace Esports vs JD Gaming,598934,Pearl,245240
+VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,Trace Esports vs JD Gaming,598934,Corrode,245241
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,FunPlus Phoenix vs Bilibili Gaming,598935,Pearl,245242
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,FunPlus Phoenix vs Bilibili Gaming,598935,Bind,245243
+VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 1,FunPlus Phoenix vs Bilibili Gaming,598935,Breeze,245244
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 2,TYLOO vs Titan Esports Club,598936,Corrode,245245
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 2,TYLOO vs Titan Esports Club,598936,Breeze,245246
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 2,TYLOO vs Titan Esports Club,598936,Split,245247
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 2,Trace Esports vs Bilibili Gaming,598937,Abyss,245248
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 2,Trace Esports vs Bilibili Gaming,598937,Breeze,245249
+VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 2,Trace Esports vs Bilibili Gaming,598937,Haven,245250
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 1,Nova Esports vs Wolves Esports,598942,Abyss,245265
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 1,Nova Esports vs Wolves Esports,598942,Haven,245266
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 1,Nova Esports vs Wolves Esports,598942,Pearl,245267
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 3,All Gamers vs Dragon Ranger Gaming,598929,Corrode,245222
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 3,All Gamers vs Dragon Ranger Gaming,598929,Bind,245223
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 3,All Gamers vs Dragon Ranger Gaming,598929,Abyss,245224
-VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 1,JDG Esports vs FunPlus Phoenix,598943,Pearl,245268
-VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 1,JDG Esports vs FunPlus Phoenix,598943,Bind,245269
-VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 1,JDG Esports vs FunPlus Phoenix,598943,Haven,245270
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 1,JD Gaming vs FunPlus Phoenix,598943,Pearl,245268
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 1,JD Gaming vs FunPlus Phoenix,598943,Bind,245269
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 1,JD Gaming vs FunPlus Phoenix,598943,Haven,245270
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 3,Xi Lai Gaming vs EDward Gaming,598930,Split,245225
 VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 3,Xi Lai Gaming vs EDward Gaming,598930,Pearl,245226
+VCT 2026: China Kickoff,2685,Main Event,0,Upper Round 3,Xi Lai Gaming vs EDward Gaming,598930,Bind,245227
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 2,Trace Esports vs Wolves Esports,598944,Abyss,245271
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 2,Trace Esports vs Wolves Esports,598944,Bind,245272
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 2,Trace Esports vs Wolves Esports,598944,Split,245273
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 3,Dragon Ranger Gaming vs TYLOO,598938,Corrode,245251
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 3,Dragon Ranger Gaming vs TYLOO,598938,Split,245252
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 3,Dragon Ranger Gaming vs TYLOO,598938,Pearl,245253
-VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 2,Titan Esports Club vs JDG Esports,598945,Bind,245274
-VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 2,Titan Esports Club vs JDG Esports,598945,Haven,245275
-VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 2,Titan Esports Club vs JDG Esports,598945,Split,245276
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 2,Titan Esports Club vs JD Gaming,598945,Bind,245274
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 2,Titan Esports Club vs JD Gaming,598945,Haven,245275
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 2,Titan Esports Club vs JD Gaming,598945,Split,245276
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 3,EDward Gaming vs Bilibili Gaming,598939,Abyss,245254
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 3,EDward Gaming vs Bilibili Gaming,598939,Haven,245255
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 3,EDward Gaming vs Bilibili Gaming,598939,Breeze,245256
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 3,TYLOO vs Trace Esports,598946,Haven,245277
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 3,TYLOO vs Trace Esports,598946,Abyss,245278
-VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 3,EDward Gaming vs JDG Esports,598947,Abyss,245280
-VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 3,EDward Gaming vs JDG Esports,598947,Haven,245281
-VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 3,EDward Gaming vs JDG Esports,598947,Corrode,245282
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 3,TYLOO vs Trace Esports,598946,Breeze,245279
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 3,EDward Gaming vs JD Gaming,598947,Abyss,245280
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 3,EDward Gaming vs JD Gaming,598947,Haven,245281
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 3,EDward Gaming vs JD Gaming,598947,Corrode,245282
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 4,Dragon Ranger Gaming vs Bilibili Gaming,598940,Split,245257
 VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 4,Dragon Ranger Gaming vs Bilibili Gaming,598940,Abyss,245258
+VCT 2026: China Kickoff,2685,Main Event,0,Middle Round 4,Dragon Ranger Gaming vs Bilibili Gaming,598940,Breeze,245259
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 4,TYLOO vs EDward Gaming,598948,Bind,245283
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 4,TYLOO vs EDward Gaming,598948,Haven,245284
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Round 4,TYLOO vs EDward Gaming,598948,Corrode,245285
@@ -885,3 +1932,4 @@ VCT 2026: China Kickoff,2685,Main Event,0,Lower Final,Bilibili Gaming vs EDward 
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Final,Bilibili Gaming vs EDward Gaming,598950,Haven,245290
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Final,Bilibili Gaming vs EDward Gaming,598950,Abyss,245291
 VCT 2026: China Kickoff,2685,Main Event,0,Lower Final,Bilibili Gaming vs EDward Gaming,598950,Split,253654
+VCT 2026: China Kickoff,2685,Main Event,0,Lower Final,Bilibili Gaming vs EDward Gaming,598950,Bind,245293

@@ -1,106 +1,106 @@
 {
- "dibuat": "2026-12-22T03:21:45+00:00",
+ "dibuat": "2026-12-22T10:00:08+00:00",
  "turnamen_terakhir": [
-  "Valorant Masters London 2026"
+  "Valorant Champions 2026"
  ],
- "jumlah_komposisi": 8184,
+ "jumlah_komposisi": 9588,
  "jendela_bulan": 6,
  "skala": 128,
  "agent": [
   {
    "nama": "astra",
    "peran": "Controller",
-   "dipakai": 1529
+   "dipakai": 1672
   },
   {
    "nama": "breach",
    "peran": "Initiator",
-   "dipakai": 1671
+   "dipakai": 1682
   },
   {
    "nama": "brimstone",
    "peran": "Controller",
-   "dipakai": 1106
+   "dipakai": 1119
   },
   {
    "nama": "chamber",
    "peran": "Sentinel",
-   "dipakai": 446
+   "dipakai": 763
   },
   {
    "nama": "clove",
    "peran": "Controller",
-   "dipakai": 76
+   "dipakai": 77
   },
   {
    "nama": "cypher",
    "peran": "Sentinel",
-   "dipakai": 2264
+   "dipakai": 2838
   },
   {
    "nama": "deadlock",
    "peran": "Sentinel",
-   "dipakai": 286
+   "dipakai": 315
   },
   {
    "nama": "fade",
    "peran": "Initiator",
-   "dipakai": 2093
+   "dipakai": 2597
   },
   {
    "nama": "gekko",
    "peran": "Initiator",
-   "dipakai": 789
+   "dipakai": 792
   },
   {
    "nama": "harbor",
    "peran": "Controller",
-   "dipakai": 561
+   "dipakai": 729
   },
   {
    "nama": "iso",
    "peran": "Duelist",
-   "dipakai": 160
+   "dipakai": 162
   },
   {
    "nama": "jett",
    "peran": "Duelist",
-   "dipakai": 2647
+   "dipakai": 2909
   },
   {
    "nama": "kayo",
    "peran": "Initiator",
-   "dipakai": 1626
+   "dipakai": 1735
   },
   {
    "nama": "killjoy",
    "peran": "Sentinel",
-   "dipakai": 2533
+   "dipakai": 2568
   },
   {
    "nama": "miks",
    "peran": "Controller",
-   "dipakai": 2
+   "dipakai": 3
   },
   {
    "nama": "neon",
    "peran": "Duelist",
-   "dipakai": 1869
+   "dipakai": 2739
   },
   {
    "nama": "omen",
    "peran": "Controller",
-   "dipakai": 4739
+   "dipakai": 5864
   },
   {
    "nama": "phoenix",
    "peran": "Duelist",
-   "dipakai": 347
+   "dipakai": 759
   },
   {
    "nama": "raze",
    "peran": "Duelist",
-   "dipakai": 2815
+   "dipakai": 3095
   },
   {
    "nama": "reyna",
@@ -110,89 +110,89 @@
   {
    "nama": "sage",
    "peran": "Sentinel",
-   "dipakai": 387
+   "dipakai": 544
   },
   {
    "nama": "skye",
    "peran": "Initiator",
-   "dipakai": 1677
+   "dipakai": 1839
   },
   {
    "nama": "sova",
    "peran": "Initiator",
-   "dipakai": 3127
+   "dipakai": 3850
   },
   {
    "nama": "tejo",
    "peran": "Initiator",
-   "dipakai": 886
+   "dipakai": 903
   },
   {
    "nama": "veto",
    "peran": "Sentinel",
-   "dipakai": 75
+   "dipakai": 94
   },
   {
    "nama": "viper",
    "peran": "Controller",
-   "dipakai": 4029
+   "dipakai": 4511
   },
   {
    "nama": "vyse",
    "peran": "Sentinel",
-   "dipakai": 836
+   "dipakai": 988
   },
   {
    "nama": "waylay",
    "peran": "Duelist",
-   "dipakai": 666
+   "dipakai": 899
   },
   {
    "nama": "yoru",
    "peran": "Duelist",
-   "dipakai": 1604
+   "dipakai": 1820
   }
  ],
  "map": [
   {
    "nama": "Abyss",
    "file": "abyss",
-   "aktif": false,
-   "komposisi": 286,
-   "terbaru": 126
+   "aktif": true,
+   "komposisi": 338,
+   "terbaru": 52
   },
   {
    "nama": "Ascent",
    "file": "ascent",
    "aktif": true,
-   "komposisi": 840,
-   "terbaru": 50
+   "komposisi": 1042,
+   "terbaru": 252
   },
   {
    "nama": "Bind",
    "file": "bind",
-   "aktif": true,
+   "aktif": false,
    "komposisi": 846,
-   "terbaru": 178
+   "terbaru": 76
   },
   {
    "nama": "Breeze",
    "file": "breeze",
    "aktif": true,
-   "komposisi": 398,
-   "terbaru": 238
+   "komposisi": 530,
+   "terbaru": 274
   },
   {
    "nama": "Corrode",
    "file": "corrode",
    "aktif": false,
    "komposisi": 230,
-   "terbaru": 90
+   "terbaru": 0
   },
   {
    "nama": "Fracture",
    "file": "fracture",
-   "aktif": true,
+   "aktif": false,
    "komposisi": 476,
    "terbaru": 114
   },
@@ -200,8 +200,8 @@
    "nama": "Haven",
    "file": "haven",
    "aktif": true,
-   "komposisi": 974,
-   "terbaru": 264
+   "komposisi": 1168,
+   "terbaru": 348
   },
   {
    "nama": "Icebox",
@@ -214,55 +214,62 @@
    "nama": "Lotus",
    "file": "lotus",
    "aktif": true,
-   "komposisi": 1344,
-   "terbaru": 200
+   "komposisi": 1550,
+   "terbaru": 406
   },
   {
    "nama": "Pearl",
    "file": "pearl",
-   "aktif": true,
+   "aktif": false,
    "komposisi": 634,
-   "terbaru": 224
+   "terbaru": 126
   },
   {
    "nama": "Split",
    "file": "split",
    "aktif": true,
-   "komposisi": 982,
-   "terbaru": 288
+   "komposisi": 1178,
+   "terbaru": 348
   },
   {
    "nama": "Sunset",
    "file": "sunset",
-   "aktif": false,
-   "komposisi": 534,
-   "terbaru": 0
+   "aktif": true,
+   "komposisi": 766,
+   "terbaru": 232
+  },
+  {
+   "nama": "Summit",
+   "file": "summit",
+   "aktif": true,
+   "komposisi": 190,
+   "terbaru": 190
   }
  ],
  "akurasi": {
   "terpopuler per map": {
-   "top1": 59.1,
-   "top3": 79.5,
-   "top1_sisa1": 32.8,
-   "top3_sisa1": 52.1
+   "top1": 62.3,
+   "top3": 78.6,
+   "top1_sisa1": 35.6,
+   "top3_sisa1": 52.7
   },
   "lama, tanpa pembaruan": {
-   "top1": 64.5,
-   "top3": 85.3,
-   "top1_sisa1": 46.9,
-   "top3_sisa1": 66.1
+   "top1": 65.8,
+   "top3": 84.8,
+   "top1_sisa1": 45.9,
+   "top3_sisa1": 65.1
   },
   "lama, dilatih ulang": {
-   "top1": 67.3,
-   "top3": 87.3,
-   "top1_sisa1": 50.4,
-   "top3_sisa1": 71.3
+   "top1": 71.1,
+   "top3": 89.0,
+   "top1_sisa1": 53.2,
+   "top3_sisa1": 75.3
   },
   "baru": {
-   "top1": 70.3,
-   "top3": 88.8,
-   "top1_sisa1": 53.7,
-   "top3_sisa1": 75.0
+   "top1": 74.0,
+   "top3": 91.1,
+   "top1_sisa1": 57.9,
+   "top3_sisa1": 80.1
   }
  }
 }

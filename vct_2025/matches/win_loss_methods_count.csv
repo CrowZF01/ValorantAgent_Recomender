@@ -13,12 +13,12 @@ Valorant Champions 2025,Group Stage,Opening (C),NRG vs EDward Gaming,Abyss,Mega 
 Valorant Champions 2025,Group Stage,Opening (C),NRG vs EDward Gaming,Abyss,EDward Gaming,9,3,3,0,12,3,1,1
 Valorant Champions 2025,Group Stage,Opening (C),NRG vs EDward Gaming,Corrode,Mega Minors,9,0,3,1,8,1,2,0
 Valorant Champions 2025,Group Stage,Opening (C),NRG vs EDward Gaming,Corrode,EDward Gaming,8,1,2,0,9,0,3,1
-Valorant Champions 2025,Group Stage,Opening (C),Team Liquid vs DRX,Abyss,Team Liquid,3,1,4,0,5,4,3,1
-Valorant Champions 2025,Group Stage,Opening (C),Team Liquid vs DRX,Abyss,DRX,5,4,3,1,3,1,4,0
-Valorant Champions 2025,Group Stage,Opening (C),Team Liquid vs DRX,Bind,Team Liquid,5,2,3,0,7,1,2,3
-Valorant Champions 2025,Group Stage,Opening (C),Team Liquid vs DRX,Bind,DRX,7,1,2,3,5,2,3,0
-Valorant Champions 2025,Group Stage,Opening (D),Dragon Ranger Gaming vs T1,Lotus,Dragon Ranger Gaming,8,2,3,0,11,2,3,0
-Valorant Champions 2025,Group Stage,Opening (D),Dragon Ranger Gaming vs T1,Lotus,T1,11,2,3,0,8,2,3,0
+Valorant Champions 2025,Group Stage,Opening (C),Team Liquid vs KIWOOM DRX,Abyss,Team Liquid,3,1,4,0,5,4,3,1
+Valorant Champions 2025,Group Stage,Opening (C),Team Liquid vs KIWOOM DRX,Abyss,KIWOOM DRX,5,4,3,1,3,1,4,0
+Valorant Champions 2025,Group Stage,Opening (C),Team Liquid vs KIWOOM DRX,Bind,Team Liquid,5,2,3,0,7,1,2,3
+Valorant Champions 2025,Group Stage,Opening (C),Team Liquid vs KIWOOM DRX,Bind,KIWOOM DRX,7,1,2,3,5,2,3,0
+Valorant Champions 2025,Group Stage,Opening (D),Dragon Ranger Gaming vs T1,Lotus,Dragon Ranger Gaming,8,2,3,0,10,2,3,0
+Valorant Champions 2025,Group Stage,Opening (D),Dragon Ranger Gaming vs T1,Lotus,T1,10,2,3,0,8,2,3,0
 Valorant Champions 2025,Group Stage,Opening (D),Dragon Ranger Gaming vs T1,Sunset,Dragon Ranger Gaming,9,0,5,0,13,1,2,0
 Valorant Champions 2025,Group Stage,Opening (D),Dragon Ranger Gaming vs T1,Sunset,T1,13,1,2,0,9,0,5,0
 Valorant Champions 2025,Group Stage,Opening (D),G2 Esports vs Team Heretics,Corrode,G2 Esports,6,1,3,0,11,1,1,0
@@ -39,12 +39,12 @@ Valorant Champions 2025,Group Stage,Winner's (A),Paper Rex vs GIANTX,Lotus,Paper
 Valorant Champions 2025,Group Stage,Winner's (A),Paper Rex vs GIANTX,Lotus,GIANTX,4,2,2,2,10,2,1,0
 Valorant Champions 2025,Group Stage,Winner's (A),Paper Rex vs GIANTX,Sunset,Paper Rex,10,1,2,0,3,0,1,2
 Valorant Champions 2025,Group Stage,Winner's (A),Paper Rex vs GIANTX,Sunset,GIANTX,3,0,1,2,10,1,2,0
-Valorant Champions 2025,Group Stage,Winner's (C),DRX vs NRG,Haven,DRX,11,1,1,0,2,0,2,0
-Valorant Champions 2025,Group Stage,Winner's (C),DRX vs NRG,Haven,Mega Minors,2,0,2,0,11,1,1,0
-Valorant Champions 2025,Group Stage,Winner's (C),DRX vs NRG,Corrode,DRX,7,3,1,0,9,3,1,0
-Valorant Champions 2025,Group Stage,Winner's (C),DRX vs NRG,Corrode,Mega Minors,9,3,1,0,7,3,1,0
-Valorant Champions 2025,Group Stage,Winner's (C),DRX vs NRG,Lotus,DRX,8,1,2,0,7,2,4,0
-Valorant Champions 2025,Group Stage,Winner's (C),DRX vs NRG,Lotus,Mega Minors,7,2,4,0,8,1,2,0
+Valorant Champions 2025,Group Stage,Winner's (C),KIWOOM DRX vs NRG,Haven,KIWOOM DRX,11,1,1,0,2,0,2,0
+Valorant Champions 2025,Group Stage,Winner's (C),KIWOOM DRX vs NRG,Haven,Mega Minors,2,0,2,0,11,1,1,0
+Valorant Champions 2025,Group Stage,Winner's (C),KIWOOM DRX vs NRG,Corrode,KIWOOM DRX,7,3,1,0,9,3,1,0
+Valorant Champions 2025,Group Stage,Winner's (C),KIWOOM DRX vs NRG,Corrode,Mega Minors,9,3,1,0,7,3,1,0
+Valorant Champions 2025,Group Stage,Winner's (C),KIWOOM DRX vs NRG,Lotus,KIWOOM DRX,8,1,2,0,7,2,4,0
+Valorant Champions 2025,Group Stage,Winner's (C),KIWOOM DRX vs NRG,Lotus,Mega Minors,7,2,4,0,8,1,2,0
 Valorant Champions 2025,Group Stage,Winner's (D),Team Heretics vs T1,Lotus,Team Heretics,8,0,5,0,8,0,2,0
 Valorant Champions 2025,Group Stage,Winner's (D),Team Heretics vs T1,Lotus,T1,8,0,2,0,8,0,5,0
 Valorant Champions 2025,Group Stage,Winner's (D),Team Heretics vs T1,Sunset,Team Heretics,8,2,2,1,8,2,0,1
@@ -77,10 +77,10 @@ Valorant Champions 2025,Group Stage,Elimination (D),G2 Esports vs Dragon Ranger 
 Valorant Champions 2025,Group Stage,Elimination (D),G2 Esports vs Dragon Ranger Gaming,Lotus,Dragon Ranger Gaming,1,0,6,0,8,2,3,0
 Valorant Champions 2025,Group Stage,Elimination (D),G2 Esports vs Dragon Ranger Gaming,Abyss,G2 Esports,6,1,5,1,5,1,1,0
 Valorant Champions 2025,Group Stage,Elimination (D),G2 Esports vs Dragon Ranger Gaming,Abyss,Dragon Ranger Gaming,5,1,1,0,6,1,5,1
-Valorant Champions 2025,Group Stage,Decider (C),DRX vs Team Liquid,Corrode,DRX,6,2,4,1,3,4,1,0
-Valorant Champions 2025,Group Stage,Decider (C),DRX vs Team Liquid,Corrode,Team Liquid,3,4,1,0,6,2,4,1
-Valorant Champions 2025,Group Stage,Decider (C),DRX vs Team Liquid,Abyss,DRX,8,1,4,0,5,1,0,1
-Valorant Champions 2025,Group Stage,Decider (C),DRX vs Team Liquid,Abyss,Team Liquid,5,1,0,1,8,1,4,0
+Valorant Champions 2025,Group Stage,Decider (C),KIWOOM DRX vs Team Liquid,Corrode,KIWOOM DRX,6,2,4,1,3,4,1,0
+Valorant Champions 2025,Group Stage,Decider (C),KIWOOM DRX vs Team Liquid,Corrode,Team Liquid,3,4,1,0,6,2,4,1
+Valorant Champions 2025,Group Stage,Decider (C),KIWOOM DRX vs Team Liquid,Abyss,KIWOOM DRX,8,1,4,0,5,1,0,1
+Valorant Champions 2025,Group Stage,Decider (C),KIWOOM DRX vs Team Liquid,Abyss,Team Liquid,5,1,0,1,8,1,4,0
 Valorant Champions 2025,Group Stage,Decider (A),GIANTX vs Xi Lai Gaming,Bind,GIANTX,8,3,3,0,9,0,3,0
 Valorant Champions 2025,Group Stage,Decider (A),GIANTX vs Xi Lai Gaming,Bind,Xi Lai Gaming,9,0,3,0,8,3,3,0
 Valorant Champions 2025,Group Stage,Decider (A),GIANTX vs Xi Lai Gaming,Ascent,GIANTX,9,2,2,0,9,1,0,0
@@ -99,12 +99,12 @@ Valorant Champions 2025,Playoffs,Upper Quarterfinals,Paper Rex vs G2 Esports,Cor
 Valorant Champions 2025,Playoffs,Upper Quarterfinals,Paper Rex vs G2 Esports,Corrode,G2 Esports,10,1,4,0,11,0,2,0
 Valorant Champions 2025,Playoffs,Upper Quarterfinals,Paper Rex vs G2 Esports,Ascent,Paper Rex,11,0,2,0,4,5,2,0
 Valorant Champions 2025,Playoffs,Upper Quarterfinals,Paper Rex vs G2 Esports,Ascent,G2 Esports,4,5,2,0,11,0,2,0
-Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs DRX,Haven,FNATIC,9,3,1,0,4,6,1,0
-Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs DRX,Haven,DRX,4,6,1,0,9,3,1,0
-Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs DRX,Ascent,FNATIC,8,0,0,0,5,5,1,2
-Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs DRX,Ascent,DRX,5,5,1,2,8,0,0,0
-Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs DRX,Lotus,FNATIC,7,3,3,0,4,0,1,0
-Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs DRX,Lotus,DRX,4,0,1,0,7,3,3,0
+Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs KIWOOM DRX,Haven,FNATIC,9,3,1,0,4,6,1,0
+Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs KIWOOM DRX,Haven,KIWOOM DRX,4,6,1,0,9,3,1,0
+Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs KIWOOM DRX,Ascent,FNATIC,8,0,0,0,5,5,1,2
+Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs KIWOOM DRX,Ascent,KIWOOM DRX,5,5,1,2,8,0,0,0
+Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs KIWOOM DRX,Lotus,FNATIC,7,3,3,0,4,0,1,0
+Valorant Champions 2025,Playoffs,Upper Quarterfinals,FNATIC vs KIWOOM DRX,Lotus,KIWOOM DRX,4,0,1,0,7,3,3,0
 Valorant Champions 2025,Playoffs,Upper Quarterfinals,Team Heretics vs MIBR,Corrode,Team Heretics,5,5,2,0,8,3,3,0
 Valorant Champions 2025,Playoffs,Upper Quarterfinals,Team Heretics vs MIBR,Corrode,MIBR,8,3,3,0,5,5,2,0
 Valorant Champions 2025,Playoffs,Upper Quarterfinals,Team Heretics vs MIBR,Sunset,Team Heretics,1,2,3,0,10,0,3,0
@@ -113,12 +113,12 @@ Valorant Champions 2025,Playoffs,Upper Quarterfinals,NRG vs GIANTX,Haven,Mega Mi
 Valorant Champions 2025,Playoffs,Upper Quarterfinals,NRG vs GIANTX,Haven,GIANTX,0,0,1,0,9,3,1,0
 Valorant Champions 2025,Playoffs,Upper Quarterfinals,NRG vs GIANTX,Lotus,Mega Minors,7,4,1,1,5,0,1,0
 Valorant Champions 2025,Playoffs,Upper Quarterfinals,NRG vs GIANTX,Lotus,GIANTX,5,0,1,0,7,4,1,1
-Valorant Champions 2025,Playoffs,Lower Round 1,DRX vs G2 Esports,Lotus,DRX,6,0,1,0,5,4,4,0
-Valorant Champions 2025,Playoffs,Lower Round 1,DRX vs G2 Esports,Lotus,G2 Esports,5,4,4,0,6,0,1,0
-Valorant Champions 2025,Playoffs,Lower Round 1,DRX vs G2 Esports,Abyss,DRX,10,1,2,0,4,3,2,1
-Valorant Champions 2025,Playoffs,Lower Round 1,DRX vs G2 Esports,Abyss,G2 Esports,4,3,2,1,10,1,2,0
-Valorant Champions 2025,Playoffs,Lower Round 1,DRX vs G2 Esports,Bind,DRX,7,1,3,2,3,1,1,2
-Valorant Champions 2025,Playoffs,Lower Round 1,DRX vs G2 Esports,Bind,G2 Esports,3,1,1,2,7,1,3,2
+Valorant Champions 2025,Playoffs,Lower Round 1,KIWOOM DRX vs G2 Esports,Lotus,KIWOOM DRX,6,0,1,0,5,4,4,0
+Valorant Champions 2025,Playoffs,Lower Round 1,KIWOOM DRX vs G2 Esports,Lotus,G2 Esports,5,4,4,0,6,0,1,0
+Valorant Champions 2025,Playoffs,Lower Round 1,KIWOOM DRX vs G2 Esports,Abyss,KIWOOM DRX,10,1,2,0,4,3,2,1
+Valorant Champions 2025,Playoffs,Lower Round 1,KIWOOM DRX vs G2 Esports,Abyss,G2 Esports,4,3,2,1,10,1,2,0
+Valorant Champions 2025,Playoffs,Lower Round 1,KIWOOM DRX vs G2 Esports,Bind,KIWOOM DRX,7,1,3,2,3,1,1,2
+Valorant Champions 2025,Playoffs,Lower Round 1,KIWOOM DRX vs G2 Esports,Bind,G2 Esports,3,1,1,2,7,1,3,2
 Valorant Champions 2025,Playoffs,Lower Round 1,Team Heretics vs GIANTX,Ascent,Team Heretics,13,0,0,0,3,1,0,0
 Valorant Champions 2025,Playoffs,Lower Round 1,Team Heretics vs GIANTX,Ascent,GIANTX,3,1,0,0,13,0,0,0
 Valorant Champions 2025,Playoffs,Lower Round 1,Team Heretics vs GIANTX,Lotus,Team Heretics,0,0,3,0,9,3,1,0
@@ -143,28 +143,28 @@ Valorant Champions 2025,Playoffs,Lower Round 2,Paper Rex vs Team Heretics,Bind,P
 Valorant Champions 2025,Playoffs,Lower Round 2,Paper Rex vs Team Heretics,Bind,Team Heretics,6,3,4,0,8,0,1,0
 Valorant Champions 2025,Playoffs,Lower Round 2,Paper Rex vs Team Heretics,Lotus,Paper Rex,8,2,3,0,2,0,2,0
 Valorant Champions 2025,Playoffs,Lower Round 2,Paper Rex vs Team Heretics,Lotus,Team Heretics,2,0,2,0,8,2,3,0
-Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs DRX,Sunset,MIBR,11,1,1,0,7,0,3,0
-Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs DRX,Sunset,DRX,7,0,3,0,11,1,1,0
-Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs DRX,Ascent,MIBR,9,2,1,1,13,2,0,0
-Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs DRX,Ascent,DRX,13,2,0,0,9,2,1,1
-Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs DRX,Bind,MIBR,5,2,2,1,7,2,3,1
-Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs DRX,Bind,DRX,7,2,3,1,5,2,2,1
+Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs KIWOOM DRX,Sunset,MIBR,11,1,1,0,7,0,3,0
+Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs KIWOOM DRX,Sunset,KIWOOM DRX,7,0,3,0,11,1,1,0
+Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs KIWOOM DRX,Ascent,MIBR,9,2,1,1,13,2,0,0
+Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs KIWOOM DRX,Ascent,KIWOOM DRX,13,2,0,0,9,2,1,1
+Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs KIWOOM DRX,Bind,MIBR,5,2,2,1,7,2,3,1
+Valorant Champions 2025,Playoffs,Lower Round 2,MIBR vs KIWOOM DRX,Bind,KIWOOM DRX,7,2,3,1,5,2,2,1
 Valorant Champions 2025,Playoffs,Upper Final,FNATIC vs NRG,Ascent,FNATIC,6,1,4,1,8,2,0,4
 Valorant Champions 2025,Playoffs,Upper Final,FNATIC vs NRG,Ascent,Mega Minors,8,2,0,4,6,1,4,1
 Valorant Champions 2025,Playoffs,Upper Final,FNATIC vs NRG,Abyss,FNATIC,4,0,1,0,11,2,0,0
 Valorant Champions 2025,Playoffs,Upper Final,FNATIC vs NRG,Abyss,Mega Minors,11,2,0,0,4,0,1,0
-Valorant Champions 2025,Playoffs,Lower Round 3,DRX vs Paper Rex,Ascent,DRX,12,1,1,1,13,0,0,0
-Valorant Champions 2025,Playoffs,Lower Round 3,DRX vs Paper Rex,Ascent,Paper Rex,13,0,0,0,12,1,1,1
-Valorant Champions 2025,Playoffs,Lower Round 3,DRX vs Paper Rex,Lotus,DRX,11,0,2,0,3,2,2,1
-Valorant Champions 2025,Playoffs,Lower Round 3,DRX vs Paper Rex,Lotus,Paper Rex,3,2,2,1,11,0,2,0
-Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs DRX,Sunset,FNATIC,5,1,2,0,9,2,2,0
-Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs DRX,Sunset,DRX,9,2,2,0,5,1,2,0
-Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs DRX,Corrode,FNATIC,10,2,1,0,3,0,0,0
-Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs DRX,Corrode,DRX,3,0,0,0,10,2,1,0
-Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs DRX,Haven,FNATIC,7,3,3,0,6,3,0,2
-Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs DRX,Haven,DRX,6,3,0,2,7,3,3,0
-Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs DRX,Bind,FNATIC,9,3,1,0,4,0,0,0
-Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs DRX,Bind,DRX,4,0,0,0,9,3,1,0
+Valorant Champions 2025,Playoffs,Lower Round 3,KIWOOM DRX vs Paper Rex,Ascent,KIWOOM DRX,12,1,1,1,13,0,0,0
+Valorant Champions 2025,Playoffs,Lower Round 3,KIWOOM DRX vs Paper Rex,Ascent,Paper Rex,13,0,0,0,12,1,1,1
+Valorant Champions 2025,Playoffs,Lower Round 3,KIWOOM DRX vs Paper Rex,Lotus,KIWOOM DRX,11,0,2,0,3,2,2,1
+Valorant Champions 2025,Playoffs,Lower Round 3,KIWOOM DRX vs Paper Rex,Lotus,Paper Rex,3,2,2,1,11,0,2,0
+Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs KIWOOM DRX,Sunset,FNATIC,5,1,2,0,9,2,2,0
+Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs KIWOOM DRX,Sunset,KIWOOM DRX,9,2,2,0,5,1,2,0
+Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs KIWOOM DRX,Corrode,FNATIC,10,2,1,0,3,0,0,0
+Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs KIWOOM DRX,Corrode,KIWOOM DRX,3,0,0,0,10,2,1,0
+Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs KIWOOM DRX,Haven,FNATIC,7,3,3,0,6,3,0,2
+Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs KIWOOM DRX,Haven,KIWOOM DRX,6,3,0,2,7,3,3,0
+Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs KIWOOM DRX,Bind,FNATIC,9,3,1,0,4,0,0,0
+Valorant Champions 2025,Playoffs,Lower Final,FNATIC vs KIWOOM DRX,Bind,KIWOOM DRX,4,0,0,0,9,3,1,0
 Valorant Champions 2025,Playoffs,Grand Final,NRG vs FNATIC,Corrode,Mega Minors,8,0,5,0,3,0,0,0
 Valorant Champions 2025,Playoffs,Grand Final,NRG vs FNATIC,Corrode,FNATIC,3,0,0,0,8,0,5,0
 Valorant Champions 2025,Playoffs,Grand Final,NRG vs FNATIC,Lotus,Mega Minors,9,2,1,1,4,1,1,0
@@ -371,8 +371,6 @@ VCT 2025: Americas Stage 2,Playoffs,Lower Round 3,NRG vs Cloud9,Lotus,Mega Minor
 VCT 2025: Americas Stage 2,Playoffs,Lower Round 3,NRG vs Cloud9,Lotus,Cloud9,4,2,4,0,6,2,4,1
 VCT 2025: Americas Stage 2,Playoffs,Lower Round 3,NRG vs Cloud9,Haven,Mega Minors,7,1,2,0,10,0,2,1
 VCT 2025: Americas Stage 2,Playoffs,Lower Round 3,NRG vs Cloud9,Haven,Cloud9,10,0,2,1,7,1,2,0
-VCT 2025: Americas Stage 2,Showmatch,Override,Team Alpha vs Team Omega,Corrode,Team Alpha,10,2,1,0,3,0,1,0
-VCT 2025: Americas Stage 2,Showmatch,Override,Team Alpha vs Team Omega,Corrode,Team Omega,3,0,1,0,10,2,1,0
 VCT 2025: Americas Stage 2,Playoffs,Lower Final,Sentinels vs NRG,Lotus,Sentinels,2,1,1,0,6,1,5,1
 VCT 2025: Americas Stage 2,Playoffs,Lower Final,Sentinels vs NRG,Lotus,Mega Minors,6,1,5,1,2,1,1,0
 VCT 2025: Americas Stage 2,Playoffs,Lower Final,Sentinels vs NRG,Icebox,Sentinels,6,2,3,0,7,2,4,0
@@ -601,8 +599,6 @@ VCT 2025: EMEA Stage 2,Playoffs,Lower Final,BBL Esports vs GIANTX,Sunset,BBL Esp
 VCT 2025: EMEA Stage 2,Playoffs,Lower Final,BBL Esports vs GIANTX,Sunset,GIANTX,9,2,2,0,4,2,2,0
 VCT 2025: EMEA Stage 2,Playoffs,Lower Final,BBL Esports vs GIANTX,Bind,BBL Esports,5,1,0,0,12,0,1,0
 VCT 2025: EMEA Stage 2,Playoffs,Lower Final,BBL Esports vs GIANTX,Bind,GIANTX,12,0,1,0,5,1,0,0
-VCT 2025: EMEA Stage 2,Showmatch,Main Event,Team France vs Team EMEA,Corrode,Team France,3,0,3,1,9,2,2,0
-VCT 2025: EMEA Stage 2,Showmatch,Main Event,Team France vs Team EMEA,Corrode,Team EMEA,9,2,2,0,3,0,3,1
 VCT 2025: EMEA Stage 2,Playoffs,Grand Final,Team Liquid vs GIANTX,Bind,Team Liquid,6,4,2,1,8,0,2,0
 VCT 2025: EMEA Stage 2,Playoffs,Grand Final,Team Liquid vs GIANTX,Bind,GIANTX,8,0,2,0,6,4,2,1
 VCT 2025: EMEA Stage 2,Playoffs,Grand Final,Team Liquid vs GIANTX,Lotus,Team Liquid,10,1,2,0,7,0,2,0
@@ -623,10 +619,10 @@ VCT 2025: Pacific Stage 2,Group Stage,Week 1,T1 vs Paper Rex,Haven,T1,10,0,5,0,1
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,T1 vs Paper Rex,Haven,Paper Rex,10,0,7,0,10,0,5,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,T1 vs Paper Rex,Lotus,T1,8,1,3,0,11,1,2,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,T1 vs Paper Rex,Lotus,Paper Rex,11,1,2,0,8,1,3,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Gen.G,Haven,DRX,5,1,1,1,8,2,3,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Gen.G,Haven,Gen.G,8,2,3,0,5,1,1,1
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Gen.G,Corrode,DRX,4,0,2,0,6,2,2,3
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Gen.G,Corrode,Gen.G,6,2,2,3,4,0,2,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Gen.G,Haven,KIWOOM DRX,5,1,1,1,8,2,3,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Gen.G,Haven,Gen.G,8,2,3,0,5,1,1,1
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Gen.G,Corrode,KIWOOM DRX,4,0,2,0,6,2,2,3
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Gen.G,Corrode,Gen.G,6,2,2,3,4,0,2,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Corrode,Rex Regum Qeon,2,2,3,0,10,0,3,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Corrode,Global Esports,10,0,3,0,2,2,3,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Haven,Rex Regum Qeon,4,0,1,0,6,0,6,1
@@ -637,12 +633,12 @@ VCT 2025: Pacific Stage 2,Group Stage,Week 1,ZETA DIVISION vs DetonatioN FocusMe
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,ZETA DIVISION vs DetonatioN FocusMe,Lotus,DetonatioN FocusMe,0,0,0,1,10,3,0,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,ZETA DIVISION vs DetonatioN FocusMe,Icebox,ZETA DIVISION,3,1,2,1,9,1,2,1
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,ZETA DIVISION vs DetonatioN FocusMe,Icebox,DetonatioN FocusMe,9,1,2,1,3,1,2,1
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Nongshim RedForce,Icebox,DRX,7,0,4,2,3,2,0,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Nongshim RedForce,Icebox,Nongshim RedForce,3,2,0,0,7,0,4,2
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Nongshim RedForce,Bind,DRX,2,2,0,0,8,1,4,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Nongshim RedForce,Bind,Nongshim RedForce,8,1,4,0,2,2,0,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Nongshim RedForce,Lotus,DRX,6,2,5,0,5,2,3,1
-VCT 2025: Pacific Stage 2,Group Stage,Week 1,DRX vs Nongshim RedForce,Lotus,Nongshim RedForce,5,2,3,1,6,2,5,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Nongshim RedForce,Icebox,KIWOOM DRX,7,0,4,2,3,2,0,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Nongshim RedForce,Icebox,Nongshim RedForce,3,2,0,0,7,0,4,2
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Nongshim RedForce,Bind,KIWOOM DRX,2,2,0,0,8,1,4,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Nongshim RedForce,Bind,Nongshim RedForce,8,1,4,0,2,2,0,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Nongshim RedForce,Lotus,KIWOOM DRX,6,2,5,0,5,2,3,1
+VCT 2025: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Nongshim RedForce,Lotus,Nongshim RedForce,5,2,3,1,6,2,5,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,BOOM Esports vs T1,Ascent,BOOM Esports,6,1,2,0,11,2,0,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,BOOM Esports vs T1,Ascent,T1,11,2,0,0,6,1,2,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 1,BOOM Esports vs T1,Corrode,BOOM Esports,8,1,1,0,8,3,1,1
@@ -689,10 +685,10 @@ VCT 2025: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs Nongshim RedForce
 VCT 2025: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs Nongshim RedForce,Haven,Nongshim RedForce,7,1,0,0,8,1,3,1
 VCT 2025: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs Nongshim RedForce,Icebox,Rex Regum Qeon,9,3,1,0,1,0,2,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs Nongshim RedForce,Icebox,Nongshim RedForce,1,0,2,0,9,3,1,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 2,DRX vs Team Secret,Corrode,DRX,9,0,3,1,2,1,1,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 2,DRX vs Team Secret,Corrode,Team Secret,2,1,1,0,9,0,3,1
-VCT 2025: Pacific Stage 2,Group Stage,Week 2,DRX vs Team Secret,Icebox,DRX,10,1,1,1,1,0,3,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 2,DRX vs Team Secret,Icebox,Team Secret,1,0,3,0,10,1,1,1
+VCT 2025: Pacific Stage 2,Group Stage,Week 2,KIWOOM DRX vs Team Secret,Corrode,KIWOOM DRX,9,0,3,1,2,1,1,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 2,KIWOOM DRX vs Team Secret,Corrode,Team Secret,2,1,1,0,9,0,3,1
+VCT 2025: Pacific Stage 2,Group Stage,Week 2,KIWOOM DRX vs Team Secret,Icebox,KIWOOM DRX,10,1,1,1,1,0,3,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 2,KIWOOM DRX vs Team Secret,Icebox,Team Secret,1,0,3,0,10,1,1,1
 VCT 2025: Pacific Stage 2,Group Stage,Week 2,BOOM Esports vs Paper Rex,Bind,BOOM Esports,4,2,2,0,6,2,4,1
 VCT 2025: Pacific Stage 2,Group Stage,Week 2,BOOM Esports vs Paper Rex,Bind,Paper Rex,6,2,4,1,4,2,2,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 2,BOOM Esports vs Paper Rex,Lotus,BOOM Esports,8,0,2,0,11,2,0,0
@@ -709,10 +705,10 @@ VCT 2025: Pacific Stage 2,Group Stage,Week 3,BOOM Esports vs DetonatioN FocusMe,
 VCT 2025: Pacific Stage 2,Group Stage,Week 3,BOOM Esports vs DetonatioN FocusMe,Lotus,DetonatioN FocusMe,6,2,5,0,6,0,3,1
 VCT 2025: Pacific Stage 2,Group Stage,Week 3,BOOM Esports vs DetonatioN FocusMe,Corrode,BOOM Esports,2,0,0,0,9,3,1,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 3,BOOM Esports vs DetonatioN FocusMe,Corrode,DetonatioN FocusMe,9,3,1,0,2,0,0,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 3,Rex Regum Qeon vs DRX,Bind,Rex Regum Qeon,5,3,4,0,5,4,4,1
-VCT 2025: Pacific Stage 2,Group Stage,Week 3,Rex Regum Qeon vs DRX,Bind,DRX,5,4,4,1,5,3,4,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 3,Rex Regum Qeon vs DRX,Ascent,Rex Regum Qeon,5,0,1,1,9,2,2,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 3,Rex Regum Qeon vs DRX,Ascent,DRX,9,2,2,0,5,0,1,1
+VCT 2025: Pacific Stage 2,Group Stage,Week 3,Rex Regum Qeon vs KIWOOM DRX,Bind,Rex Regum Qeon,5,3,4,0,5,4,4,1
+VCT 2025: Pacific Stage 2,Group Stage,Week 3,Rex Regum Qeon vs KIWOOM DRX,Bind,KIWOOM DRX,5,4,4,1,5,3,4,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 3,Rex Regum Qeon vs KIWOOM DRX,Ascent,Rex Regum Qeon,5,0,1,1,9,2,2,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 3,Rex Regum Qeon vs KIWOOM DRX,Ascent,KIWOOM DRX,9,2,2,0,5,0,1,1
 VCT 2025: Pacific Stage 2,Group Stage,Week 3,Nongshim RedForce vs Global Esports,Corrode,Nongshim RedForce,10,1,2,0,6,1,0,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 3,Nongshim RedForce vs Global Esports,Corrode,Global Esports,6,1,0,0,10,1,2,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 3,Nongshim RedForce vs Global Esports,Bind,Nongshim RedForce,9,2,2,0,4,2,2,0
@@ -729,10 +725,10 @@ VCT 2025: Pacific Stage 2,Group Stage,Week 4,TALON vs Paper Rex,Bind,TALON,5,3,3
 VCT 2025: Pacific Stage 2,Group Stage,Week 4,TALON vs Paper Rex,Bind,Paper Rex,11,0,0,2,5,3,3,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 4,TALON vs Paper Rex,Icebox,TALON,8,2,4,0,13,0,3,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 4,TALON vs Paper Rex,Icebox,Paper Rex,13,0,3,0,8,2,4,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 4,DRX vs Global Esports,Lotus,DRX,8,4,1,0,7,2,1,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 4,DRX vs Global Esports,Lotus,Global Esports,7,2,1,0,8,4,1,0
-VCT 2025: Pacific Stage 2,Group Stage,Week 4,DRX vs Global Esports,Icebox,DRX,5,4,4,0,5,2,2,1
-VCT 2025: Pacific Stage 2,Group Stage,Week 4,DRX vs Global Esports,Icebox,Global Esports,5,2,2,1,5,4,4,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs Global Esports,Lotus,KIWOOM DRX,8,4,1,0,7,2,1,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs Global Esports,Lotus,Global Esports,7,2,1,0,8,4,1,0
+VCT 2025: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs Global Esports,Icebox,KIWOOM DRX,5,4,4,0,5,2,2,1
+VCT 2025: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs Global Esports,Icebox,Global Esports,5,2,2,1,5,4,4,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 4,BOOM Esports vs ZETA DIVISION,Lotus,BOOM Esports,12,2,1,0,9,1,3,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 4,BOOM Esports vs ZETA DIVISION,Lotus,ZETA DIVISION,9,1,3,0,12,2,1,0
 VCT 2025: Pacific Stage 2,Group Stage,Week 4,BOOM Esports vs ZETA DIVISION,Corrode,BOOM Esports,6,3,0,0,8,1,3,1
@@ -759,12 +755,12 @@ VCT 2025: Pacific Stage 2,Playoffs,Upper Round 1,Rex Regum Qeon vs T1,Haven,Rex 
 VCT 2025: Pacific Stage 2,Playoffs,Upper Round 1,Rex Regum Qeon vs T1,Haven,T1,5,1,0,1,7,1,4,1
 VCT 2025: Pacific Stage 2,Playoffs,Upper Round 1,Rex Regum Qeon vs T1,Sunset,Rex Regum Qeon,6,0,2,0,11,1,1,0
 VCT 2025: Pacific Stage 2,Playoffs,Upper Round 1,Rex Regum Qeon vs T1,Sunset,T1,11,1,1,0,6,0,2,0
-VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,DRX vs TALON,Bind,DRX,9,1,2,1,6,1,3,1
-VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,DRX vs TALON,Bind,TALON,6,1,3,1,9,1,2,1
-VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,DRX vs TALON,Haven,DRX,9,0,0,0,9,3,1,0
-VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,DRX vs TALON,Haven,TALON,9,3,1,0,9,0,0,0
-VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,DRX vs TALON,Lotus,DRX,6,1,1,0,10,1,3,0
-VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,DRX vs TALON,Lotus,TALON,10,1,3,0,6,1,1,0
+VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,KIWOOM DRX vs TALON,Bind,KIWOOM DRX,9,1,2,1,6,1,3,1
+VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,KIWOOM DRX vs TALON,Bind,TALON,6,1,3,1,9,1,2,1
+VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,KIWOOM DRX vs TALON,Haven,KIWOOM DRX,9,0,0,0,9,3,1,0
+VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,KIWOOM DRX vs TALON,Haven,TALON,9,3,1,0,9,0,0,0
+VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,KIWOOM DRX vs TALON,Lotus,KIWOOM DRX,5,1,1,0,9,1,3,0
+VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,KIWOOM DRX vs TALON,Lotus,TALON,9,1,3,0,5,1,1,0
 VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,Paper Rex vs T1,Sunset,Paper Rex,8,2,3,0,6,0,2,0
 VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,Paper Rex vs T1,Sunset,T1,6,0,2,0,8,2,3,0
 VCT 2025: Pacific Stage 2,Playoffs,Upper Semifinals,Paper Rex vs T1,Bind,Paper Rex,10,0,3,0,3,2,1,0
@@ -783,10 +779,10 @@ VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,T1 vs Nongshim RedForce,Ascent,
 VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,T1 vs Nongshim RedForce,Ascent,Nongshim RedForce,6,0,2,1,11,0,2,0
 VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,T1 vs Nongshim RedForce,Lotus,T1,11,0,2,0,3,1,2,0
 VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,T1 vs Nongshim RedForce,Lotus,Nongshim RedForce,3,1,2,0,11,0,2,0
-VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,DRX vs Rex Regum Qeon,Icebox,DRX,3,2,2,0,6,2,5,0
-VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,DRX vs Rex Regum Qeon,Icebox,Rex Regum Qeon,6,2,5,0,3,2,2,0
-VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,DRX vs Rex Regum Qeon,Corrode,DRX,5,1,3,0,7,3,3,0
-VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,DRX vs Rex Regum Qeon,Corrode,Rex Regum Qeon,7,3,3,0,5,1,3,0
+VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,KIWOOM DRX vs Rex Regum Qeon,Icebox,KIWOOM DRX,3,2,2,0,6,2,5,0
+VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,KIWOOM DRX vs Rex Regum Qeon,Icebox,Rex Regum Qeon,6,2,5,0,3,2,2,0
+VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,KIWOOM DRX vs Rex Regum Qeon,Corrode,KIWOOM DRX,5,1,3,0,7,3,3,0
+VCT 2025: Pacific Stage 2,Playoffs,Lower Round 2,KIWOOM DRX vs Rex Regum Qeon,Corrode,Rex Regum Qeon,7,3,3,0,5,1,3,0
 VCT 2025: Pacific Stage 2,Playoffs,Upper Final,TALON vs Paper Rex,Haven,TALON,5,3,3,0,9,1,3,0
 VCT 2025: Pacific Stage 2,Playoffs,Upper Final,TALON vs Paper Rex,Haven,Paper Rex,9,1,3,0,5,3,3,0
 VCT 2025: Pacific Stage 2,Playoffs,Upper Final,TALON vs Paper Rex,Bind,TALON,6,1,0,0,12,0,1,0
@@ -797,8 +793,6 @@ VCT 2025: Pacific Stage 2,Playoffs,Lower Round 3,T1 vs Rex Regum Qeon,Haven,T1,1
 VCT 2025: Pacific Stage 2,Playoffs,Lower Round 3,T1 vs Rex Regum Qeon,Haven,Rex Regum Qeon,7,3,5,0,11,1,1,0
 VCT 2025: Pacific Stage 2,Playoffs,Lower Round 3,T1 vs Rex Regum Qeon,Ascent,T1,5,0,2,0,9,1,3,0
 VCT 2025: Pacific Stage 2,Playoffs,Lower Round 3,T1 vs Rex Regum Qeon,Ascent,Rex Regum Qeon,9,1,3,0,5,0,2,0
-VCT 2025: Pacific Stage 2,Showmatch,Main Event,Team World vs Glory Once Again,Corrode,Team World,12,0,1,0,7,0,1,0
-VCT 2025: Pacific Stage 2,Showmatch,Main Event,Team World vs Glory Once Again,Corrode,Glory Once Again,7,0,1,0,12,0,1,0
 VCT 2025: Pacific Stage 2,Playoffs,Lower Final,TALON vs Rex Regum Qeon,Bind,TALON,7,1,4,1,3,0,1,0
 VCT 2025: Pacific Stage 2,Playoffs,Lower Final,TALON vs Rex Regum Qeon,Bind,Rex Regum Qeon,3,0,1,0,7,1,4,1
 VCT 2025: Pacific Stage 2,Playoffs,Lower Final,TALON vs Rex Regum Qeon,Haven,TALON,7,5,1,0,4,0,3,0
@@ -841,12 +835,12 @@ VCT 2025: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Nova Esports,
 VCT 2025: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Nova Esports,Icebox,Nova Esports,9,2,3,0,9,1,2,0
 VCT 2025: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Nova Esports,Ascent,Dragon Ranger Gaming,9,2,2,0,5,0,0,0
 VCT 2025: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Nova Esports,Ascent,Nova Esports,5,0,0,0,9,2,2,0
-VCT 2025: China Stage 2,Group Stage,Week 1,JDG Esports vs Trace Esports,Icebox,JDG Esports,3,0,4,0,6,1,6,0
-VCT 2025: China Stage 2,Group Stage,Week 1,JDG Esports vs Trace Esports,Icebox,Trace Esports,6,1,6,0,3,0,4,0
-VCT 2025: China Stage 2,Group Stage,Week 1,JDG Esports vs Trace Esports,Lotus,JDG Esports,8,1,4,0,0,0,4,0
-VCT 2025: China Stage 2,Group Stage,Week 1,JDG Esports vs Trace Esports,Lotus,Trace Esports,0,0,4,0,8,1,4,0
-VCT 2025: China Stage 2,Group Stage,Week 1,JDG Esports vs Trace Esports,Haven,JDG Esports,4,0,0,0,7,1,3,2
-VCT 2025: China Stage 2,Group Stage,Week 1,JDG Esports vs Trace Esports,Haven,Trace Esports,7,1,3,2,4,0,0,0
+VCT 2025: China Stage 2,Group Stage,Week 1,JD Gaming vs Trace Esports,Icebox,JD Gaming,3,0,4,0,6,1,6,0
+VCT 2025: China Stage 2,Group Stage,Week 1,JD Gaming vs Trace Esports,Icebox,Trace Esports,6,1,6,0,3,0,4,0
+VCT 2025: China Stage 2,Group Stage,Week 1,JD Gaming vs Trace Esports,Lotus,JD Gaming,8,1,4,0,0,0,4,0
+VCT 2025: China Stage 2,Group Stage,Week 1,JD Gaming vs Trace Esports,Lotus,Trace Esports,0,0,4,0,8,1,4,0
+VCT 2025: China Stage 2,Group Stage,Week 1,JD Gaming vs Trace Esports,Haven,JD Gaming,4,0,0,0,7,1,3,2
+VCT 2025: China Stage 2,Group Stage,Week 1,JD Gaming vs Trace Esports,Haven,Trace Esports,7,1,3,2,4,0,0,0
 VCT 2025: China Stage 2,Group Stage,Week 2,Trace Esports vs TYLOO,Corrode,Trace Esports,6,0,0,1,7,2,4,0
 VCT 2025: China Stage 2,Group Stage,Week 2,Trace Esports vs TYLOO,Corrode,TYLOO,7,2,4,0,6,0,0,1
 VCT 2025: China Stage 2,Group Stage,Week 2,Trace Esports vs TYLOO,Bind,Trace Esports,2,4,0,4,8,1,3,1
@@ -861,12 +855,12 @@ VCT 2025: China Stage 2,Group Stage,Week 2,All Gamers vs Wolves Esports,Bind,All
 VCT 2025: China Stage 2,Group Stage,Week 2,All Gamers vs Wolves Esports,Bind,Wolves Esports,2,0,0,0,9,1,3,0
 VCT 2025: China Stage 2,Group Stage,Week 2,All Gamers vs Wolves Esports,Corrode,All Gamers,13,0,0,0,3,0,1,0
 VCT 2025: China Stage 2,Group Stage,Week 2,All Gamers vs Wolves Esports,Corrode,Wolves Esports,3,0,1,0,13,0,0,0
-VCT 2025: China Stage 2,Group Stage,Week 2,JDG Esports vs Bilibili Gaming,Sunset,JDG Esports,4,2,1,0,11,1,1,0
-VCT 2025: China Stage 2,Group Stage,Week 2,JDG Esports vs Bilibili Gaming,Sunset,Bilibili Gaming,11,1,1,0,4,2,1,0
-VCT 2025: China Stage 2,Group Stage,Week 2,JDG Esports vs Bilibili Gaming,Ascent,JDG Esports,9,1,5,0,10,0,2,1
-VCT 2025: China Stage 2,Group Stage,Week 2,JDG Esports vs Bilibili Gaming,Ascent,Bilibili Gaming,10,0,2,1,9,1,5,0
-VCT 2025: China Stage 2,Group Stage,Week 2,JDG Esports vs Bilibili Gaming,Icebox,JDG Esports,1,0,3,0,8,3,2,0
-VCT 2025: China Stage 2,Group Stage,Week 2,JDG Esports vs Bilibili Gaming,Icebox,Bilibili Gaming,8,3,2,0,1,0,3,0
+VCT 2025: China Stage 2,Group Stage,Week 2,JD Gaming vs Bilibili Gaming,Sunset,JD Gaming,4,2,1,0,11,1,1,0
+VCT 2025: China Stage 2,Group Stage,Week 2,JD Gaming vs Bilibili Gaming,Sunset,Bilibili Gaming,11,1,1,0,4,2,1,0
+VCT 2025: China Stage 2,Group Stage,Week 2,JD Gaming vs Bilibili Gaming,Ascent,JD Gaming,9,1,5,0,10,0,2,1
+VCT 2025: China Stage 2,Group Stage,Week 2,JD Gaming vs Bilibili Gaming,Ascent,Bilibili Gaming,10,0,2,1,9,1,5,0
+VCT 2025: China Stage 2,Group Stage,Week 2,JD Gaming vs Bilibili Gaming,Icebox,JD Gaming,1,0,3,0,8,3,2,0
+VCT 2025: China Stage 2,Group Stage,Week 2,JD Gaming vs Bilibili Gaming,Icebox,Bilibili Gaming,8,3,2,0,1,0,3,0
 VCT 2025: China Stage 2,Group Stage,Week 2,TYLOO vs Titan Esports Club,Haven,TYLOO,10,0,2,1,2,0,0,0
 VCT 2025: China Stage 2,Group Stage,Week 2,TYLOO vs Titan Esports Club,Haven,Titan Esports Club,2,0,0,0,10,0,2,1
 VCT 2025: China Stage 2,Group Stage,Week 2,TYLOO vs Titan Esports Club,Lotus,TYLOO,7,1,4,1,5,1,4,0
@@ -907,12 +901,12 @@ VCT 2025: China Stage 2,Group Stage,Week 3,TYLOO vs EDward Gaming,Corrode,TYLOO,
 VCT 2025: China Stage 2,Group Stage,Week 3,TYLOO vs EDward Gaming,Corrode,EDward Gaming,11,1,1,0,4,1,3,2
 VCT 2025: China Stage 2,Group Stage,Week 3,TYLOO vs EDward Gaming,Ascent,TYLOO,5,0,3,1,11,1,1,0
 VCT 2025: China Stage 2,Group Stage,Week 3,TYLOO vs EDward Gaming,Ascent,EDward Gaming,11,1,1,0,5,0,3,1
-VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JDG Esports,Lotus,Titan Esports Club,7,1,1,0,9,1,3,0
-VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JDG Esports,Lotus,JDG Esports,9,1,3,0,7,1,1,0
-VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JDG Esports,Haven,Titan Esports Club,10,0,3,0,6,0,2,1
-VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JDG Esports,Haven,JDG Esports,6,0,2,1,10,0,3,0
-VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JDG Esports,Sunset,Titan Esports Club,6,0,5,0,10,0,1,2
-VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JDG Esports,Sunset,JDG Esports,10,0,1,2,6,0,5,0
+VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JD Gaming,Lotus,Titan Esports Club,7,1,1,0,9,1,3,0
+VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JD Gaming,Lotus,JD Gaming,9,1,3,0,7,1,1,0
+VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JD Gaming,Haven,Titan Esports Club,10,0,3,0,6,0,2,1
+VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JD Gaming,Haven,JD Gaming,6,0,2,1,10,0,3,0
+VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JD Gaming,Sunset,Titan Esports Club,6,0,5,0,10,0,1,2
+VCT 2025: China Stage 2,Group Stage,Week 3,Titan Esports Club vs JD Gaming,Sunset,JD Gaming,10,0,1,2,6,0,5,0
 VCT 2025: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Trace Esports,Haven,Bilibili Gaming,8,2,2,1,2,2,1,1
 VCT 2025: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Trace Esports,Haven,Trace Esports,2,2,1,1,8,2,2,1
 VCT 2025: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Trace Esports,Icebox,Bilibili Gaming,10,1,2,0,11,1,2,1
@@ -933,12 +927,12 @@ VCT 2025: China Stage 2,Group Stage,Week 4,Nova Esports vs Xi Lai Gaming,Sunset,
 VCT 2025: China Stage 2,Group Stage,Week 4,Nova Esports vs Xi Lai Gaming,Sunset,Xi Lai Gaming,10,2,0,1,8,0,2,0
 VCT 2025: China Stage 2,Group Stage,Week 4,Nova Esports vs Xi Lai Gaming,Haven,Nova Esports,0,1,2,0,9,3,1,0
 VCT 2025: China Stage 2,Group Stage,Week 4,Nova Esports vs Xi Lai Gaming,Haven,Xi Lai Gaming,9,3,1,0,0,1,2,0
-VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JDG Esports,Corrode,EDward Gaming,12,0,0,1,3,2,0,0
-VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JDG Esports,Corrode,JDG Esports,3,2,0,0,12,0,0,1
-VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JDG Esports,Lotus,EDward Gaming,9,1,0,0,9,2,1,1
-VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JDG Esports,Lotus,JDG Esports,9,2,1,1,9,1,0,0
-VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JDG Esports,Haven,EDward Gaming,11,0,2,0,4,4,1,1
-VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JDG Esports,Haven,JDG Esports,4,4,1,1,11,0,2,0
+VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JD Gaming,Corrode,EDward Gaming,12,0,0,1,3,2,0,0
+VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JD Gaming,Corrode,JD Gaming,3,2,0,0,12,0,0,1
+VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JD Gaming,Lotus,EDward Gaming,9,1,0,0,9,2,1,1
+VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JD Gaming,Lotus,JD Gaming,9,2,1,1,9,1,0,0
+VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JD Gaming,Haven,EDward Gaming,11,0,2,0,4,4,1,1
+VCT 2025: China Stage 2,Group Stage,Week 4,EDward Gaming vs JD Gaming,Haven,JD Gaming,4,4,1,1,11,0,2,0
 VCT 2025: China Stage 2,Group Stage,Week 4,All Gamers vs FunPlus Phoenix,Icebox,All Gamers,10,0,4,0,3,5,4,0
 VCT 2025: China Stage 2,Group Stage,Week 4,All Gamers vs FunPlus Phoenix,Icebox,FunPlus Phoenix,3,5,4,0,10,0,4,0
 VCT 2025: China Stage 2,Group Stage,Week 4,All Gamers vs FunPlus Phoenix,Bind,All Gamers,7,1,4,1,5,0,0,3
@@ -959,12 +953,12 @@ VCT 2025: China Stage 2,Group Stage,Week 4,Dragon Ranger Gaming vs Xi Lai Gaming
 VCT 2025: China Stage 2,Group Stage,Week 4,Dragon Ranger Gaming vs Xi Lai Gaming,Haven,Xi Lai Gaming,7,0,5,1,2,0,2,0
 VCT 2025: China Stage 2,Group Stage,Week 4,Dragon Ranger Gaming vs Xi Lai Gaming,Lotus,Dragon Ranger Gaming,12,0,1,0,5,0,1,0
 VCT 2025: China Stage 2,Group Stage,Week 4,Dragon Ranger Gaming vs Xi Lai Gaming,Lotus,Xi Lai Gaming,5,0,1,0,12,0,1,0
-VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JDG Esports,Haven,TYLOO,5,0,2,0,7,2,3,1
-VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JDG Esports,Haven,JDG Esports,7,2,3,1,5,0,2,0
-VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JDG Esports,Ascent,TYLOO,10,0,2,1,5,0,0,0
-VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JDG Esports,Ascent,JDG Esports,5,0,0,0,10,0,2,1
-VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JDG Esports,Corrode,TYLOO,8,0,5,0,5,1,0,0
-VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JDG Esports,Corrode,JDG Esports,5,1,0,0,8,0,5,0
+VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JD Gaming,Haven,TYLOO,5,0,2,0,7,2,3,1
+VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JD Gaming,Haven,JD Gaming,7,2,3,1,5,0,2,0
+VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JD Gaming,Ascent,TYLOO,10,0,2,1,5,0,0,0
+VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JD Gaming,Ascent,JD Gaming,5,0,0,0,10,0,2,1
+VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JD Gaming,Corrode,TYLOO,8,0,5,0,5,1,0,0
+VCT 2025: China Stage 2,Group Stage,Week 4,TYLOO vs JD Gaming,Corrode,JD Gaming,5,1,0,0,8,0,5,0
 VCT 2025: China Stage 2,Group Stage,Week 4,Bilibili Gaming vs EDward Gaming,Lotus,Bilibili Gaming,8,0,4,1,3,2,1,0
 VCT 2025: China Stage 2,Group Stage,Week 4,Bilibili Gaming vs EDward Gaming,Lotus,EDward Gaming,3,2,1,0,8,0,4,1
 VCT 2025: China Stage 2,Group Stage,Week 4,Bilibili Gaming vs EDward Gaming,Sunset,Bilibili Gaming,8,0,5,2,7,0,6,0
@@ -1011,8 +1005,6 @@ VCT 2025: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs All Gamers,Icebo
 VCT 2025: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs All Gamers,Icebox,All Gamers,7,1,4,1,4,0,5,0
 VCT 2025: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs All Gamers,Lotus,Xi Lai Gaming,7,6,0,0,1,0,0,0
 VCT 2025: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs All Gamers,Lotus,All Gamers,1,0,0,0,7,6,0,0
-VCT 2025: China Stage 2,Showmatch,All-Star Match,Pure Aim vs Precise Defeat,Abyss,Pure Aim,8,0,2,0,11,0,2,0
-VCT 2025: China Stage 2,Showmatch,All-Star Match,Pure Aim vs Precise Defeat,Abyss,Precise Defeat,11,0,2,0,8,0,2,0
 VCT 2025: China Stage 2,Playoffs,Upper Final,Dragon Ranger Gaming vs Bilibili Gaming,Haven,Dragon Ranger Gaming,10,0,3,0,6,1,2,1
 VCT 2025: China Stage 2,Playoffs,Upper Final,Dragon Ranger Gaming vs Bilibili Gaming,Haven,Bilibili Gaming,6,1,2,1,10,0,3,0
 VCT 2025: China Stage 2,Playoffs,Upper Final,Dragon Ranger Gaming vs Bilibili Gaming,Lotus,Dragon Ranger Gaming,6,1,1,1,11,1,1,0
@@ -1375,12 +1367,12 @@ VCT 2025: Pacific Stage 1,Group Stage,Week 1,T1 vs ZETA DIVISION,Split,T1,9,0,0,
 VCT 2025: Pacific Stage 1,Group Stage,Week 1,T1 vs ZETA DIVISION,Split,ZETA DIVISION,10,0,4,0,9,0,0,3
 VCT 2025: Pacific Stage 1,Group Stage,Week 1,T1 vs ZETA DIVISION,Haven,T1,12,0,1,0,4,0,1,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 1,T1 vs ZETA DIVISION,Haven,ZETA DIVISION,4,0,1,0,12,0,1,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 1,DRX vs Paper Rex,Haven,DRX,7,5,1,0,8,0,1,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 1,DRX vs Paper Rex,Haven,Paper Rex,8,0,1,0,7,5,1,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 1,DRX vs Paper Rex,Icebox,DRX,7,3,0,0,8,3,2,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 1,DRX vs Paper Rex,Icebox,Paper Rex,8,3,2,0,7,3,0,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 1,DRX vs Paper Rex,Lotus,DRX,7,4,2,0,5,1,1,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 1,DRX vs Paper Rex,Lotus,Paper Rex,5,1,1,0,7,4,2,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 1,KIWOOM DRX vs Paper Rex,Haven,KIWOOM DRX,7,5,1,0,8,0,1,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 1,KIWOOM DRX vs Paper Rex,Haven,Paper Rex,8,0,1,0,7,5,1,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 1,KIWOOM DRX vs Paper Rex,Icebox,KIWOOM DRX,7,3,0,0,8,3,2,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 1,KIWOOM DRX vs Paper Rex,Icebox,Paper Rex,8,3,2,0,7,3,0,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 1,KIWOOM DRX vs Paper Rex,Lotus,KIWOOM DRX,7,4,2,0,5,1,1,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 1,KIWOOM DRX vs Paper Rex,Lotus,Paper Rex,5,1,1,0,7,4,2,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 1,TALON vs Team Secret,Pearl,TALON,1,0,4,0,8,0,4,1
 VCT 2025: Pacific Stage 1,Group Stage,Week 1,TALON vs Team Secret,Pearl,Team Secret,8,0,4,1,1,0,4,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 1,TALON vs Team Secret,Fracture,TALON,12,1,0,0,1,0,1,0
@@ -1411,10 +1403,10 @@ VCT 2025: Pacific Stage 1,Group Stage,Week 2,Gen.G vs Paper Rex,Fracture,Gen.G,5
 VCT 2025: Pacific Stage 1,Group Stage,Week 2,Gen.G vs Paper Rex,Fracture,Paper Rex,12,0,1,0,5,0,1,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 2,Gen.G vs Paper Rex,Haven,Gen.G,12,1,0,0,2,0,2,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 2,Gen.G vs Paper Rex,Haven,Paper Rex,2,0,2,0,12,1,0,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 2,DRX vs DetonatioN FocusMe,Lotus,DRX,11,0,2,0,2,1,0,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 2,DRX vs DetonatioN FocusMe,Lotus,DetonatioN FocusMe,2,1,0,0,11,0,2,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 2,DRX vs DetonatioN FocusMe,Ascent,DRX,10,0,1,2,3,1,4,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 2,DRX vs DetonatioN FocusMe,Ascent,DetonatioN FocusMe,3,1,4,0,10,0,1,2
+VCT 2025: Pacific Stage 1,Group Stage,Week 2,KIWOOM DRX vs DetonatioN FocusMe,Lotus,KIWOOM DRX,11,0,2,0,2,1,0,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 2,KIWOOM DRX vs DetonatioN FocusMe,Lotus,DetonatioN FocusMe,2,1,0,0,11,0,2,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 2,KIWOOM DRX vs DetonatioN FocusMe,Ascent,KIWOOM DRX,10,0,1,2,3,1,4,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 2,KIWOOM DRX vs DetonatioN FocusMe,Ascent,DetonatioN FocusMe,3,1,4,0,10,0,1,2
 VCT 2025: Pacific Stage 1,Group Stage,Week 2,TALON vs Rex Regum Qeon,Lotus,TALON,5,0,3,0,7,1,5,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 2,TALON vs Rex Regum Qeon,Lotus,Rex Regum Qeon,7,1,5,0,5,0,3,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 2,TALON vs Rex Regum Qeon,Ascent,TALON,4,0,1,0,9,3,1,0
@@ -1443,10 +1435,10 @@ VCT 2025: Pacific Stage 1,Group Stage,Week 3,TALON vs Nongshim RedForce,Lotus,TA
 VCT 2025: Pacific Stage 1,Group Stage,Week 3,TALON vs Nongshim RedForce,Lotus,Nongshim RedForce,4,2,2,0,8,1,4,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 3,TALON vs Nongshim RedForce,Fracture,TALON,9,0,4,0,4,0,2,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 3,TALON vs Nongshim RedForce,Fracture,Nongshim RedForce,4,0,2,0,9,0,4,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 3,DRX vs Global Esports,Ascent,DRX,9,3,1,0,2,0,1,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 3,DRX vs Global Esports,Ascent,Global Esports,2,0,1,0,9,3,1,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 3,DRX vs Global Esports,Split,DRX,12,1,0,0,6,0,4,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 3,DRX vs Global Esports,Split,Global Esports,6,0,4,0,12,1,0,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 3,KIWOOM DRX vs Global Esports,Ascent,KIWOOM DRX,9,3,1,0,2,0,1,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 3,KIWOOM DRX vs Global Esports,Ascent,Global Esports,2,0,1,0,9,3,1,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 3,KIWOOM DRX vs Global Esports,Split,KIWOOM DRX,12,1,0,0,6,0,4,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 3,KIWOOM DRX vs Global Esports,Split,Global Esports,6,0,4,0,12,1,0,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 3,T1 vs Team Secret,Haven,T1,10,2,1,0,2,0,4,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 3,T1 vs Team Secret,Haven,Team Secret,2,0,4,0,10,2,1,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 3,T1 vs Team Secret,Icebox,T1,7,1,1,0,11,0,2,0
@@ -1457,12 +1449,12 @@ VCT 2025: Pacific Stage 1,Group Stage,Week 4,Nongshim RedForce vs Team Secret,Pe
 VCT 2025: Pacific Stage 1,Group Stage,Week 4,Nongshim RedForce vs Team Secret,Pearl,Team Secret,6,1,2,1,8,0,2,3
 VCT 2025: Pacific Stage 1,Group Stage,Week 4,Nongshim RedForce vs Team Secret,Split,Nongshim RedForce,7,0,5,1,3,0,0,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 4,Nongshim RedForce vs Team Secret,Split,Team Secret,3,0,0,0,7,0,5,1
-VCT 2025: Pacific Stage 1,Group Stage,Week 4,DRX vs BOOM Esports,Icebox,DRX,4,2,1,1,7,3,2,1
-VCT 2025: Pacific Stage 1,Group Stage,Week 4,DRX vs BOOM Esports,Icebox,BOOM Esports,7,3,2,1,4,2,1,1
-VCT 2025: Pacific Stage 1,Group Stage,Week 4,DRX vs BOOM Esports,Haven,DRX,8,1,4,1,10,0,2,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 4,DRX vs BOOM Esports,Haven,BOOM Esports,10,0,2,0,8,1,4,1
-VCT 2025: Pacific Stage 1,Group Stage,Week 4,DRX vs BOOM Esports,Ascent,DRX,5,2,1,0,11,1,0,1
-VCT 2025: Pacific Stage 1,Group Stage,Week 4,DRX vs BOOM Esports,Ascent,BOOM Esports,11,1,0,1,5,2,1,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 4,KIWOOM DRX vs BOOM Esports,Icebox,KIWOOM DRX,4,2,1,1,7,3,2,1
+VCT 2025: Pacific Stage 1,Group Stage,Week 4,KIWOOM DRX vs BOOM Esports,Icebox,BOOM Esports,7,3,2,1,4,2,1,1
+VCT 2025: Pacific Stage 1,Group Stage,Week 4,KIWOOM DRX vs BOOM Esports,Haven,KIWOOM DRX,8,1,4,1,10,0,2,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 4,KIWOOM DRX vs BOOM Esports,Haven,BOOM Esports,10,0,2,0,8,1,4,1
+VCT 2025: Pacific Stage 1,Group Stage,Week 4,KIWOOM DRX vs BOOM Esports,Ascent,KIWOOM DRX,5,2,1,0,11,1,0,1
+VCT 2025: Pacific Stage 1,Group Stage,Week 4,KIWOOM DRX vs BOOM Esports,Ascent,BOOM Esports,11,1,0,1,5,2,1,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 4,T1 vs Rex Regum Qeon,Pearl,T1,8,1,2,2,7,1,2,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 4,T1 vs Rex Regum Qeon,Pearl,Rex Regum Qeon,7,1,2,0,8,1,2,2
 VCT 2025: Pacific Stage 1,Group Stage,Week 4,T1 vs Rex Regum Qeon,Icebox,T1,9,0,1,0,10,0,3,0
@@ -1491,12 +1483,12 @@ VCT 2025: Pacific Stage 1,Group Stage,Week 5,T1 vs TALON,Icebox,T1,1,0,5,0,6,2,5
 VCT 2025: Pacific Stage 1,Group Stage,Week 5,T1 vs TALON,Icebox,TALON,6,2,5,0,1,0,5,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 5,T1 vs TALON,Haven,T1,4,1,2,0,9,1,3,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 5,T1 vs TALON,Haven,TALON,9,1,3,0,4,1,2,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 5,DRX vs Gen.G,Lotus,DRX,6,1,1,0,8,3,2,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 5,DRX vs Gen.G,Lotus,Gen.G,8,3,2,0,6,1,1,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 5,DRX vs Gen.G,Split,DRX,8,1,3,1,4,2,4,0
-VCT 2025: Pacific Stage 1,Group Stage,Week 5,DRX vs Gen.G,Split,Gen.G,4,2,4,0,8,1,3,1
-VCT 2025: Pacific Stage 1,Group Stage,Week 5,DRX vs Gen.G,Ascent,DRX,10,1,1,1,8,0,0,1
-VCT 2025: Pacific Stage 1,Group Stage,Week 5,DRX vs Gen.G,Ascent,Gen.G,8,0,0,1,10,1,1,1
+VCT 2025: Pacific Stage 1,Group Stage,Week 5,KIWOOM DRX vs Gen.G,Lotus,KIWOOM DRX,6,1,1,0,8,3,2,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 5,KIWOOM DRX vs Gen.G,Lotus,Gen.G,8,3,2,0,6,1,1,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 5,KIWOOM DRX vs Gen.G,Split,KIWOOM DRX,8,1,3,1,4,2,4,0
+VCT 2025: Pacific Stage 1,Group Stage,Week 5,KIWOOM DRX vs Gen.G,Split,Gen.G,4,2,4,0,8,1,3,1
+VCT 2025: Pacific Stage 1,Group Stage,Week 5,KIWOOM DRX vs Gen.G,Ascent,KIWOOM DRX,10,1,1,1,8,0,0,1
+VCT 2025: Pacific Stage 1,Group Stage,Week 5,KIWOOM DRX vs Gen.G,Ascent,Gen.G,8,0,0,1,10,1,1,1
 VCT 2025: Pacific Stage 1,Group Stage,Week 5,Nongshim RedForce vs ZETA DIVISION,Lotus,Nongshim RedForce,12,1,0,0,3,0,2,1
 VCT 2025: Pacific Stage 1,Group Stage,Week 5,Nongshim RedForce vs ZETA DIVISION,Lotus,ZETA DIVISION,3,0,2,1,12,1,0,0
 VCT 2025: Pacific Stage 1,Group Stage,Week 5,Nongshim RedForce vs ZETA DIVISION,Pearl,Nongshim RedForce,8,0,2,1,7,1,4,1
@@ -1519,20 +1511,20 @@ VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,TALON vs Gen.G,Icebox,TALON,1,1
 VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,TALON vs Gen.G,Icebox,Gen.G,8,3,2,0,1,1,4,0
 VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,TALON vs Gen.G,Pearl,TALON,3,0,0,0,9,0,3,1
 VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,TALON vs Gen.G,Pearl,Gen.G,9,0,3,1,3,0,0,0
-VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,DRX vs T1,Lotus,DRX,12,2,1,0,9,1,3,0
-VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,DRX vs T1,Lotus,T1,9,1,3,0,12,2,1,0
-VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,DRX vs T1,Fracture,DRX,9,1,4,0,4,5,2,1
-VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,DRX vs T1,Fracture,T1,4,5,2,1,9,1,4,0
+VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,KIWOOM DRX vs T1,Lotus,KIWOOM DRX,12,2,1,0,9,1,3,0
+VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,KIWOOM DRX vs T1,Lotus,T1,9,1,3,0,12,2,1,0
+VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,KIWOOM DRX vs T1,Fracture,KIWOOM DRX,9,1,4,0,4,5,2,1
+VCT 2025: Pacific Stage 1,Playoffs,Upper Round 1,KIWOOM DRX vs T1,Fracture,T1,4,5,2,1,9,1,4,0
 VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,BOOM Esports vs Gen.G,Split,BOOM Esports,5,3,0,0,9,2,2,0
 VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,BOOM Esports vs Gen.G,Split,Gen.G,9,2,2,0,5,3,0,0
 VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,BOOM Esports vs Gen.G,Ascent,BOOM Esports,3,0,2,1,10,0,2,1
 VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,BOOM Esports vs Gen.G,Ascent,Gen.G,10,0,2,1,3,0,2,1
-VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs DRX,Fracture,Rex Regum Qeon,5,1,4,1,8,1,4,0
-VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs DRX,Fracture,DRX,8,1,4,0,5,1,4,1
-VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs DRX,Icebox,Rex Regum Qeon,7,1,5,0,4,0,0,0
-VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs DRX,Icebox,DRX,4,0,0,0,7,1,5,0
-VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs DRX,Lotus,Rex Regum Qeon,8,2,4,0,9,2,1,0
-VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs DRX,Lotus,DRX,9,2,1,0,8,2,4,0
+VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs KIWOOM DRX,Fracture,Rex Regum Qeon,5,1,4,1,8,1,4,0
+VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs KIWOOM DRX,Fracture,KIWOOM DRX,8,1,4,0,5,1,4,1
+VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs KIWOOM DRX,Icebox,Rex Regum Qeon,7,1,5,0,4,0,0,0
+VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs KIWOOM DRX,Icebox,KIWOOM DRX,4,0,0,0,7,1,5,0
+VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs KIWOOM DRX,Lotus,Rex Regum Qeon,8,2,4,0,9,2,1,0
+VCT 2025: Pacific Stage 1,Playoffs,Upper Semifinals,Rex Regum Qeon vs KIWOOM DRX,Lotus,KIWOOM DRX,9,2,1,0,8,2,4,0
 VCT 2025: Pacific Stage 1,Playoffs,Lower Round 1,TALON vs Nongshim RedForce,Haven,TALON,8,4,1,0,3,3,2,1
 VCT 2025: Pacific Stage 1,Playoffs,Lower Round 1,TALON vs Nongshim RedForce,Haven,Nongshim RedForce,3,3,2,1,8,4,1,0
 VCT 2025: Pacific Stage 1,Playoffs,Lower Round 1,TALON vs Nongshim RedForce,Pearl,TALON,3,2,2,0,11,1,1,0
@@ -1545,10 +1537,10 @@ VCT 2025: Pacific Stage 1,Playoffs,Lower Round 1,T1 vs Paper Rex,Ascent,T1,2,2,0
 VCT 2025: Pacific Stage 1,Playoffs,Lower Round 1,T1 vs Paper Rex,Ascent,Paper Rex,10,0,3,0,2,2,0,0
 VCT 2025: Pacific Stage 1,Playoffs,Lower Round 1,T1 vs Paper Rex,Lotus,T1,2,0,0,0,6,0,7,0
 VCT 2025: Pacific Stage 1,Playoffs,Lower Round 1,T1 vs Paper Rex,Lotus,Paper Rex,6,0,7,0,2,0,0,0
-VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,DRX vs TALON,Icebox,DRX,8,3,2,0,3,0,1,0
-VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,DRX vs TALON,Icebox,TALON,3,0,1,0,8,3,2,0
-VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,DRX vs TALON,Fracture,DRX,9,2,1,2,5,4,2,1
-VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,DRX vs TALON,Fracture,TALON,5,4,2,1,9,2,1,2
+VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,KIWOOM DRX vs TALON,Icebox,KIWOOM DRX,8,3,2,0,3,0,1,0
+VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,KIWOOM DRX vs TALON,Icebox,TALON,3,0,1,0,8,3,2,0
+VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,KIWOOM DRX vs TALON,Fracture,KIWOOM DRX,9,2,1,2,5,4,2,1
+VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,KIWOOM DRX vs TALON,Fracture,TALON,5,4,2,1,9,2,1,2
 VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,BOOM Esports vs Paper Rex,Lotus,BOOM Esports,2,1,2,0,9,0,3,1
 VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,BOOM Esports vs Paper Rex,Lotus,Paper Rex,9,0,3,1,2,1,2,0
 VCT 2025: Pacific Stage 1,Playoffs,Lower Round 2,BOOM Esports vs Paper Rex,Fracture,BOOM Esports,2,3,3,0,8,1,4,0
@@ -1557,10 +1549,10 @@ VCT 2025: Pacific Stage 1,Playoffs,Upper Final,Gen.G vs Rex Regum Qeon,Lotus,Gen
 VCT 2025: Pacific Stage 1,Playoffs,Upper Final,Gen.G vs Rex Regum Qeon,Lotus,Rex Regum Qeon,0,1,4,0,10,1,0,2
 VCT 2025: Pacific Stage 1,Playoffs,Upper Final,Gen.G vs Rex Regum Qeon,Icebox,Gen.G,7,2,3,1,4,2,2,0
 VCT 2025: Pacific Stage 1,Playoffs,Upper Final,Gen.G vs Rex Regum Qeon,Icebox,Rex Regum Qeon,4,2,2,0,7,2,3,1
-VCT 2025: Pacific Stage 1,Playoffs,Lower Round 3,DRX vs Paper Rex,Lotus,DRX,9,2,0,0,8,0,5,0
-VCT 2025: Pacific Stage 1,Playoffs,Lower Round 3,DRX vs Paper Rex,Lotus,Paper Rex,8,0,5,0,9,2,0,0
-VCT 2025: Pacific Stage 1,Playoffs,Lower Round 3,DRX vs Paper Rex,Icebox,DRX,5,1,1,1,9,0,4,0
-VCT 2025: Pacific Stage 1,Playoffs,Lower Round 3,DRX vs Paper Rex,Icebox,Paper Rex,9,0,4,0,5,1,1,1
+VCT 2025: Pacific Stage 1,Playoffs,Lower Round 3,KIWOOM DRX vs Paper Rex,Lotus,KIWOOM DRX,9,2,0,0,8,0,5,0
+VCT 2025: Pacific Stage 1,Playoffs,Lower Round 3,KIWOOM DRX vs Paper Rex,Lotus,Paper Rex,8,0,5,0,9,2,0,0
+VCT 2025: Pacific Stage 1,Playoffs,Lower Round 3,KIWOOM DRX vs Paper Rex,Icebox,KIWOOM DRX,5,1,1,1,9,0,4,0
+VCT 2025: Pacific Stage 1,Playoffs,Lower Round 3,KIWOOM DRX vs Paper Rex,Icebox,Paper Rex,9,0,4,0,5,1,1,1
 VCT 2025: Pacific Stage 1,Playoffs,Lower Final,Rex Regum Qeon vs Paper Rex,Fracture,Rex Regum Qeon,0,0,2,0,7,5,1,0
 VCT 2025: Pacific Stage 1,Playoffs,Lower Final,Rex Regum Qeon vs Paper Rex,Fracture,Paper Rex,7,5,1,0,0,0,2,0
 VCT 2025: Pacific Stage 1,Playoffs,Lower Final,Rex Regum Qeon vs Paper Rex,Split,Rex Regum Qeon,7,3,4,0,8,1,3,0
@@ -1599,10 +1591,10 @@ VCT 2025: China Stage 1,Group Stage,Week 1,TYLOO vs EDward Gaming,Fracture,TYLOO
 VCT 2025: China Stage 1,Group Stage,Week 1,TYLOO vs EDward Gaming,Fracture,EDward Gaming,12,0,1,0,5,0,2,0
 VCT 2025: China Stage 1,Group Stage,Week 1,TYLOO vs EDward Gaming,Haven,TYLOO,5,0,1,0,12,0,1,0
 VCT 2025: China Stage 1,Group Stage,Week 1,TYLOO vs EDward Gaming,Haven,EDward Gaming,12,0,1,0,5,0,1,0
-VCT 2025: China Stage 1,Group Stage,Week 1,JDG Esports vs Wolves Esports,Pearl,JDG Esports,6,0,2,1,8,1,3,1
-VCT 2025: China Stage 1,Group Stage,Week 1,JDG Esports vs Wolves Esports,Pearl,Wolves Esports,8,1,3,1,6,0,2,1
-VCT 2025: China Stage 1,Group Stage,Week 1,JDG Esports vs Wolves Esports,Haven,JDG Esports,6,3,2,0,9,2,2,0
-VCT 2025: China Stage 1,Group Stage,Week 1,JDG Esports vs Wolves Esports,Haven,Wolves Esports,9,2,2,0,6,3,2,0
+VCT 2025: China Stage 1,Group Stage,Week 1,JD Gaming vs Wolves Esports,Pearl,JD Gaming,6,0,2,1,8,1,3,1
+VCT 2025: China Stage 1,Group Stage,Week 1,JD Gaming vs Wolves Esports,Pearl,Wolves Esports,8,1,3,1,6,0,2,1
+VCT 2025: China Stage 1,Group Stage,Week 1,JD Gaming vs Wolves Esports,Haven,JD Gaming,6,3,2,0,9,2,2,0
+VCT 2025: China Stage 1,Group Stage,Week 1,JD Gaming vs Wolves Esports,Haven,Wolves Esports,9,2,2,0,6,3,2,0
 VCT 2025: China Stage 1,Group Stage,Week 1,FunPlus Phoenix vs Titan Esports Club,Icebox,FunPlus Phoenix,13,0,0,0,5,0,0,0
 VCT 2025: China Stage 1,Group Stage,Week 1,FunPlus Phoenix vs Titan Esports Club,Icebox,Titan Esports Club,5,0,0,0,13,0,0,0
 VCT 2025: China Stage 1,Group Stage,Week 1,FunPlus Phoenix vs Titan Esports Club,Haven,FunPlus Phoenix,9,0,4,0,5,0,1,0
@@ -1631,16 +1623,16 @@ VCT 2025: China Stage 1,Group Stage,Week 2,Titan Esports Club vs Dragon Ranger G
 VCT 2025: China Stage 1,Group Stage,Week 2,Titan Esports Club vs Dragon Ranger Gaming,Fracture,Dragon Ranger Gaming,6,1,1,1,12,1,0,0
 VCT 2025: China Stage 1,Group Stage,Week 2,Titan Esports Club vs Dragon Ranger Gaming,Icebox,Titan Esports Club,11,0,2,0,2,0,1,0
 VCT 2025: China Stage 1,Group Stage,Week 2,Titan Esports Club vs Dragon Ranger Gaming,Icebox,Dragon Ranger Gaming,2,0,1,0,11,0,2,0
-VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JDG Esports,Pearl,Bilibili Gaming,11,1,1,0,7,0,3,0
-VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JDG Esports,Pearl,JDG Esports,7,0,3,0,11,1,1,0
-VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JDG Esports,Icebox,Bilibili Gaming,4,0,1,0,9,3,1,0
-VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JDG Esports,Icebox,JDG Esports,9,3,1,0,4,0,1,0
-VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JDG Esports,Fracture,Bilibili Gaming,12,1,0,0,6,2,0,0
-VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JDG Esports,Fracture,JDG Esports,6,2,0,0,12,1,0,0
-VCT 2025: China Stage 1,Group Stage,Week 3,JDG Esports vs Trace Esports,Lotus,JDG Esports,4,1,2,0,9,1,2,1
-VCT 2025: China Stage 1,Group Stage,Week 3,JDG Esports vs Trace Esports,Lotus,Trace Esports,9,1,2,1,4,1,2,0
-VCT 2025: China Stage 1,Group Stage,Week 3,JDG Esports vs Trace Esports,Haven,JDG Esports,8,1,2,0,4,7,2,0
-VCT 2025: China Stage 1,Group Stage,Week 3,JDG Esports vs Trace Esports,Haven,Trace Esports,4,7,2,0,8,1,2,0
+VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JD Gaming,Pearl,Bilibili Gaming,11,1,1,0,7,0,3,0
+VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JD Gaming,Pearl,JD Gaming,7,0,3,0,11,1,1,0
+VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JD Gaming,Icebox,Bilibili Gaming,4,0,1,0,9,3,1,0
+VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JD Gaming,Icebox,JD Gaming,9,3,1,0,4,0,1,0
+VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JD Gaming,Fracture,Bilibili Gaming,12,1,0,0,6,2,0,0
+VCT 2025: China Stage 1,Group Stage,Week 2,Bilibili Gaming vs JD Gaming,Fracture,JD Gaming,6,2,0,0,12,1,0,0
+VCT 2025: China Stage 1,Group Stage,Week 3,JD Gaming vs Trace Esports,Lotus,JD Gaming,4,1,2,0,9,1,2,1
+VCT 2025: China Stage 1,Group Stage,Week 3,JD Gaming vs Trace Esports,Lotus,Trace Esports,9,1,2,1,4,1,2,0
+VCT 2025: China Stage 1,Group Stage,Week 3,JD Gaming vs Trace Esports,Haven,JD Gaming,8,1,2,0,4,7,2,0
+VCT 2025: China Stage 1,Group Stage,Week 3,JD Gaming vs Trace Esports,Haven,Trace Esports,4,7,2,0,8,1,2,0
 VCT 2025: China Stage 1,Group Stage,Week 3,Wolves Esports vs Xi Lai Gaming,Fracture,Wolves Esports,5,2,4,1,8,1,3,2
 VCT 2025: China Stage 1,Group Stage,Week 3,Wolves Esports vs Xi Lai Gaming,Fracture,Xi Lai Gaming,8,1,3,2,5,2,4,1
 VCT 2025: China Stage 1,Group Stage,Week 3,Wolves Esports vs Xi Lai Gaming,Icebox,Wolves Esports,5,2,3,0,8,2,2,1
@@ -1675,10 +1667,10 @@ VCT 2025: China Stage 1,Group Stage,Week 4,Bilibili Gaming vs Wolves Esports,Asc
 VCT 2025: China Stage 1,Group Stage,Week 4,Bilibili Gaming vs Wolves Esports,Ascent,Wolves Esports,3,0,0,1,13,0,0,0
 VCT 2025: China Stage 1,Group Stage,Week 4,Bilibili Gaming vs Wolves Esports,Lotus,Bilibili Gaming,9,1,0,0,10,1,2,0
 VCT 2025: China Stage 1,Group Stage,Week 4,Bilibili Gaming vs Wolves Esports,Lotus,Wolves Esports,10,1,2,0,9,1,0,0
-VCT 2025: China Stage 1,Group Stage,Week 4,All Gamers vs JDG Esports,Split,All Gamers,5,3,2,2,10,1,3,0
-VCT 2025: China Stage 1,Group Stage,Week 4,All Gamers vs JDG Esports,Split,JDG Esports,10,1,3,0,5,3,2,2
-VCT 2025: China Stage 1,Group Stage,Week 4,All Gamers vs JDG Esports,Pearl,All Gamers,2,2,0,0,9,0,3,1
-VCT 2025: China Stage 1,Group Stage,Week 4,All Gamers vs JDG Esports,Pearl,JDG Esports,9,0,3,1,2,2,0,0
+VCT 2025: China Stage 1,Group Stage,Week 4,All Gamers vs JD Gaming,Split,All Gamers,5,3,2,2,10,1,3,0
+VCT 2025: China Stage 1,Group Stage,Week 4,All Gamers vs JD Gaming,Split,JD Gaming,10,1,3,0,5,3,2,2
+VCT 2025: China Stage 1,Group Stage,Week 4,All Gamers vs JD Gaming,Pearl,All Gamers,2,2,0,0,9,0,3,1
+VCT 2025: China Stage 1,Group Stage,Week 4,All Gamers vs JD Gaming,Pearl,JD Gaming,9,0,3,1,2,2,0,0
 VCT 2025: China Stage 1,Group Stage,Week 4,EDward Gaming vs Titan Esports Club,Lotus,EDward Gaming,7,1,0,0,10,0,3,0
 VCT 2025: China Stage 1,Group Stage,Week 4,EDward Gaming vs Titan Esports Club,Lotus,Titan Esports Club,10,0,3,0,7,1,0,0
 VCT 2025: China Stage 1,Group Stage,Week 4,EDward Gaming vs Titan Esports Club,Icebox,EDward Gaming,11,0,1,1,7,1,1,0
@@ -1697,12 +1689,12 @@ VCT 2025: China Stage 1,Group Stage,Week 4,Trace Esports vs Xi Lai Gaming,Lotus,
 VCT 2025: China Stage 1,Group Stage,Week 4,Trace Esports vs Xi Lai Gaming,Lotus,Xi Lai Gaming,5,2,3,0,8,1,4,0
 VCT 2025: China Stage 1,Group Stage,Week 4,Trace Esports vs Xi Lai Gaming,Pearl,Trace Esports,4,4,3,0,7,4,2,0
 VCT 2025: China Stage 1,Group Stage,Week 4,Trace Esports vs Xi Lai Gaming,Pearl,Xi Lai Gaming,7,4,2,0,4,4,3,0
-VCT 2025: China Stage 1,Group Stage,Week 5,JDG Esports vs Xi Lai Gaming,Lotus,JDG Esports,6,0,0,0,10,0,2,1
-VCT 2025: China Stage 1,Group Stage,Week 5,JDG Esports vs Xi Lai Gaming,Lotus,Xi Lai Gaming,10,0,2,1,6,0,0,0
-VCT 2025: China Stage 1,Group Stage,Week 5,JDG Esports vs Xi Lai Gaming,Fracture,JDG Esports,4,2,0,0,6,2,5,0
-VCT 2025: China Stage 1,Group Stage,Week 5,JDG Esports vs Xi Lai Gaming,Fracture,Xi Lai Gaming,6,2,5,0,4,2,0,0
-VCT 2025: China Stage 1,Group Stage,Week 5,JDG Esports vs Xi Lai Gaming,Icebox,JDG Esports,11,1,1,0,8,1,2,0
-VCT 2025: China Stage 1,Group Stage,Week 5,JDG Esports vs Xi Lai Gaming,Icebox,Xi Lai Gaming,8,1,2,0,11,1,1,0
+VCT 2025: China Stage 1,Group Stage,Week 5,JD Gaming vs Xi Lai Gaming,Lotus,JD Gaming,6,0,0,0,10,0,2,1
+VCT 2025: China Stage 1,Group Stage,Week 5,JD Gaming vs Xi Lai Gaming,Lotus,Xi Lai Gaming,10,0,2,1,6,0,0,0
+VCT 2025: China Stage 1,Group Stage,Week 5,JD Gaming vs Xi Lai Gaming,Fracture,JD Gaming,4,2,0,0,6,2,5,0
+VCT 2025: China Stage 1,Group Stage,Week 5,JD Gaming vs Xi Lai Gaming,Fracture,Xi Lai Gaming,6,2,5,0,4,2,0,0
+VCT 2025: China Stage 1,Group Stage,Week 5,JD Gaming vs Xi Lai Gaming,Icebox,JD Gaming,11,1,1,0,8,1,2,0
+VCT 2025: China Stage 1,Group Stage,Week 5,JD Gaming vs Xi Lai Gaming,Icebox,Xi Lai Gaming,8,1,2,0,11,1,1,0
 VCT 2025: China Stage 1,Group Stage,Week 5,Dragon Ranger Gaming vs TYLOO,Haven,Dragon Ranger Gaming,7,2,4,0,7,1,2,0
 VCT 2025: China Stage 1,Group Stage,Week 5,Dragon Ranger Gaming vs TYLOO,Haven,TYLOO,7,1,2,0,7,2,4,0
 VCT 2025: China Stage 1,Group Stage,Week 5,Dragon Ranger Gaming vs TYLOO,Split,Dragon Ranger Gaming,6,1,2,0,10,1,1,1
@@ -2001,10 +1993,10 @@ Valorant Masters Bangkok 2025,Swiss Stage,Round 1,EDward Gaming vs Team Liquid,S
 Valorant Masters Bangkok 2025,Swiss Stage,Round 1,EDward Gaming vs Team Liquid,Split,Team Liquid,14,0,2,0,13,1,4,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 1,EDward Gaming vs Team Liquid,Pearl,EDward Gaming,9,1,2,1,3,1,1,1
 Valorant Masters Bangkok 2025,Swiss Stage,Round 1,EDward Gaming vs Team Liquid,Pearl,Team Liquid,3,1,1,1,9,1,2,1
-Valorant Masters Bangkok 2025,Swiss Stage,Round 1,DRX vs Sentinels,Lotus,DRX,8,4,0,1,0,0,3,0
-Valorant Masters Bangkok 2025,Swiss Stage,Round 1,DRX vs Sentinels,Lotus,Sentinels,0,0,3,0,8,4,0,1
-Valorant Masters Bangkok 2025,Swiss Stage,Round 1,DRX vs Sentinels,Haven,DRX,10,1,2,0,8,0,2,0
-Valorant Masters Bangkok 2025,Swiss Stage,Round 1,DRX vs Sentinels,Haven,Sentinels,8,0,2,0,10,1,2,0
+Valorant Masters Bangkok 2025,Swiss Stage,Round 1,KIWOOM DRX vs Sentinels,Lotus,KIWOOM DRX,8,4,0,1,0,0,3,0
+Valorant Masters Bangkok 2025,Swiss Stage,Round 1,KIWOOM DRX vs Sentinels,Lotus,Sentinels,0,0,3,0,8,4,0,1
+Valorant Masters Bangkok 2025,Swiss Stage,Round 1,KIWOOM DRX vs Sentinels,Haven,KIWOOM DRX,10,1,2,0,8,0,2,0
+Valorant Masters Bangkok 2025,Swiss Stage,Round 1,KIWOOM DRX vs Sentinels,Haven,Sentinels,8,0,2,0,10,1,2,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 1,Team Vitality vs T1,Fracture,Team Vitality,9,0,3,1,7,0,0,3
 Valorant Masters Bangkok 2025,Swiss Stage,Round 1,Team Vitality vs T1,Fracture,T1,7,0,0,3,9,0,3,1
 Valorant Masters Bangkok 2025,Swiss Stage,Round 1,Team Vitality vs T1,Bind,Team Vitality,10,1,2,0,6,1,1,1
@@ -2013,12 +2005,12 @@ Valorant Masters Bangkok 2025,Swiss Stage,Round 1,G2 Esports vs Trace Esports,Lo
 Valorant Masters Bangkok 2025,Swiss Stage,Round 1,G2 Esports vs Trace Esports,Lotus,Trace Esports,5,0,3,0,9,2,2,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 1,G2 Esports vs Trace Esports,Abyss,G2 Esports,9,1,3,0,2,1,0,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 1,G2 Esports vs Trace Esports,Abyss,Trace Esports,2,1,0,0,9,1,3,0
-Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),DRX vs Team Vitality,Bind,DRX,3,2,3,0,9,0,4,0
-Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),DRX vs Team Vitality,Bind,Team Vitality,9,0,4,0,3,2,3,0
-Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),DRX vs Team Vitality,Abyss,DRX,9,1,2,1,6,1,3,1
-Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),DRX vs Team Vitality,Abyss,Team Vitality,6,1,3,1,9,1,2,1
-Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),DRX vs Team Vitality,Split,DRX,7,2,1,1,8,1,3,1
-Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),DRX vs Team Vitality,Split,Team Vitality,8,1,3,1,7,2,1,1
+Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),KIWOOM DRX vs Team Vitality,Bind,KIWOOM DRX,3,2,3,0,9,0,4,0
+Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),KIWOOM DRX vs Team Vitality,Bind,Team Vitality,9,0,4,0,3,2,3,0
+Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),KIWOOM DRX vs Team Vitality,Abyss,KIWOOM DRX,9,1,2,1,6,1,3,1
+Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),KIWOOM DRX vs Team Vitality,Abyss,Team Vitality,6,1,3,1,9,1,2,1
+Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),KIWOOM DRX vs Team Vitality,Split,KIWOOM DRX,7,2,1,1,8,1,3,1
+Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),KIWOOM DRX vs Team Vitality,Split,Team Vitality,8,1,3,1,7,2,1,1
 Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),EDward Gaming vs G2 Esports,Pearl,EDward Gaming,12,0,4,0,12,1,5,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),EDward Gaming vs G2 Esports,Pearl,G2 Esports,12,1,5,0,12,0,4,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (1-0),EDward Gaming vs G2 Esports,Bind,EDward Gaming,10,1,1,1,5,1,2,0
@@ -2035,10 +2027,10 @@ Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (0-1),Team Liquid vs Sentinels
 Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (0-1),Team Liquid vs Sentinels,Abyss,Sentinels,7,1,6,0,9,2,5,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (0-1),Team Liquid vs Sentinels,Bind,Team Liquid,9,0,3,1,1,0,0,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 2 (0-1),Team Liquid vs Sentinels,Bind,Sentinels,1,0,0,0,9,0,3,1
-Valorant Masters Bangkok 2025,Swiss Stage,Round 3,T1 vs DRX,Fracture,T1,6,5,1,1,8,1,2,0
-Valorant Masters Bangkok 2025,Swiss Stage,Round 3,T1 vs DRX,Fracture,DRX,8,1,2,0,6,5,1,1
-Valorant Masters Bangkok 2025,Swiss Stage,Round 3,T1 vs DRX,Pearl,T1,10,1,2,0,2,2,0,0
-Valorant Masters Bangkok 2025,Swiss Stage,Round 3,T1 vs DRX,Pearl,DRX,2,2,0,0,10,1,2,0
+Valorant Masters Bangkok 2025,Swiss Stage,Round 3,T1 vs KIWOOM DRX,Fracture,T1,6,5,1,1,8,1,2,0
+Valorant Masters Bangkok 2025,Swiss Stage,Round 3,T1 vs KIWOOM DRX,Fracture,KIWOOM DRX,8,1,2,0,6,5,1,1
+Valorant Masters Bangkok 2025,Swiss Stage,Round 3,T1 vs KIWOOM DRX,Pearl,T1,10,1,2,0,2,2,0,0
+Valorant Masters Bangkok 2025,Swiss Stage,Round 3,T1 vs KIWOOM DRX,Pearl,KIWOOM DRX,2,2,0,0,10,1,2,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 3,G2 Esports vs Team Liquid,Haven,G2 Esports,7,1,4,1,5,0,0,0
 Valorant Masters Bangkok 2025,Swiss Stage,Round 3,G2 Esports vs Team Liquid,Haven,Team Liquid,5,0,0,0,7,1,4,1
 Valorant Masters Bangkok 2025,Swiss Stage,Round 3,G2 Esports vs Team Liquid,Lotus,G2 Esports,8,0,5,0,6,0,1,0
@@ -2071,8 +2063,6 @@ Valorant Masters Bangkok 2025,Playoffs,Lower Final,EDward Gaming vs T1,Fracture,
 Valorant Masters Bangkok 2025,Playoffs,Lower Final,EDward Gaming vs T1,Fracture,T1,9,1,2,0,8,2,4,0
 Valorant Masters Bangkok 2025,Playoffs,Lower Final,EDward Gaming vs T1,Split,EDward Gaming,4,1,0,0,11,2,0,0
 Valorant Masters Bangkok 2025,Playoffs,Lower Final,EDward Gaming vs T1,Split,T1,11,2,0,0,4,1,0,0
-Valorant Masters Bangkok 2025,Showmatch,Main Event,Team International vs Team Thailand,Ascent,Team International,7,0,2,0,10,0,3,0
-Valorant Masters Bangkok 2025,Showmatch,Main Event,Team International vs Team Thailand,Ascent,Team Thailand,10,0,3,0,7,0,2,0
 Valorant Masters Bangkok 2025,Playoffs,Grand Final,G2 Esports vs T1,Lotus,G2 Esports,9,2,1,1,3,0,1,1
 Valorant Masters Bangkok 2025,Playoffs,Grand Final,G2 Esports vs T1,Lotus,T1,3,0,1,1,9,2,1,1
 Valorant Masters Bangkok 2025,Playoffs,Grand Final,G2 Esports vs T1,Haven,G2 Esports,5,2,2,0,9,1,3,0
@@ -2225,12 +2215,12 @@ VCT 2025: Pacific Kickoff,Main Event,Upper Round 1,DetonatioN FocusMe vs Rex Reg
 VCT 2025: Pacific Kickoff,Main Event,Upper Round 1,DetonatioN FocusMe vs Rex Regum Qeon,Pearl,Rex Regum Qeon,10,3,0,0,3,0,0,0
 VCT 2025: Pacific Kickoff,Main Event,Upper Round 1,DetonatioN FocusMe vs Rex Regum Qeon,Haven,DetonatioN FocusMe,1,0,2,0,6,5,2,0
 VCT 2025: Pacific Kickoff,Main Event,Upper Round 1,DetonatioN FocusMe vs Rex Regum Qeon,Haven,Rex Regum Qeon,6,5,2,0,1,0,2,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,DRX vs Nongshim RedForce,Lotus,DRX,9,1,2,1,7,1,3,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,DRX vs Nongshim RedForce,Lotus,Nongshim RedForce,7,1,3,0,9,1,2,1
-VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,DRX vs Nongshim RedForce,Pearl,DRX,2,1,0,3,8,3,2,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,DRX vs Nongshim RedForce,Pearl,Nongshim RedForce,8,3,2,0,2,1,0,3
-VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,DRX vs Nongshim RedForce,Fracture,DRX,9,0,4,0,6,1,2,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,DRX vs Nongshim RedForce,Fracture,Nongshim RedForce,6,1,2,0,9,0,4,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,KIWOOM DRX vs Nongshim RedForce,Lotus,KIWOOM DRX,9,1,2,1,7,1,3,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,KIWOOM DRX vs Nongshim RedForce,Lotus,Nongshim RedForce,7,1,3,0,9,1,2,1
+VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,KIWOOM DRX vs Nongshim RedForce,Pearl,KIWOOM DRX,2,1,0,3,8,3,2,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,KIWOOM DRX vs Nongshim RedForce,Pearl,Nongshim RedForce,8,3,2,0,2,1,0,3
+VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,KIWOOM DRX vs Nongshim RedForce,Fracture,KIWOOM DRX,9,0,4,0,6,1,2,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,KIWOOM DRX vs Nongshim RedForce,Fracture,Nongshim RedForce,6,1,2,0,9,0,4,0
 VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,Paper Rex vs T1,Bind,Paper Rex,3,1,2,0,9,3,1,0
 VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,Paper Rex vs T1,Bind,T1,9,3,1,0,3,1,2,0
 VCT 2025: Pacific Kickoff,Main Event,Upper Quarterfinals,Paper Rex vs T1,Fracture,Paper Rex,10,2,1,0,4,3,1,0
@@ -2275,10 +2265,10 @@ VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,T1 vs TALON,Bind,T1,2,1,0,
 VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,T1 vs TALON,Bind,TALON,10,0,3,0,2,1,0,1
 VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,T1 vs TALON,Haven,T1,7,3,3,0,7,1,1,0
 VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,T1 vs TALON,Haven,TALON,7,1,1,0,7,3,3,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,Gen.G vs DRX,Abyss,Gen.G,7,1,1,0,9,2,2,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,Gen.G vs DRX,Abyss,DRX,9,2,2,0,7,1,1,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,Gen.G vs DRX,Bind,Gen.G,5,2,6,0,9,1,4,1
-VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,Gen.G vs DRX,Bind,DRX,9,1,4,1,5,2,6,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,Gen.G vs KIWOOM DRX,Abyss,Gen.G,7,1,1,0,9,2,2,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,Gen.G vs KIWOOM DRX,Abyss,KIWOOM DRX,9,2,2,0,7,1,1,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,Gen.G vs KIWOOM DRX,Bind,Gen.G,5,2,6,0,9,1,4,1
+VCT 2025: Pacific Kickoff,Main Event,Upper Semifinals,Gen.G vs KIWOOM DRX,Bind,KIWOOM DRX,9,1,4,1,5,2,6,0
 VCT 2025: Pacific Kickoff,Main Event,Lower Round 2,Nongshim RedForce vs Rex Regum Qeon,Fracture,Nongshim RedForce,4,4,1,3,11,0,2,1
 VCT 2025: Pacific Kickoff,Main Event,Lower Round 2,Nongshim RedForce vs Rex Regum Qeon,Fracture,Rex Regum Qeon,11,0,2,1,4,4,1,3
 VCT 2025: Pacific Kickoff,Main Event,Lower Round 2,Nongshim RedForce vs Rex Regum Qeon,Lotus,Nongshim RedForce,17,1,3,1,12,2,6,0
@@ -2299,12 +2289,12 @@ VCT 2025: Pacific Kickoff,Main Event,Lower Round 3,Gen.G vs DetonatioN FocusMe,A
 VCT 2025: Pacific Kickoff,Main Event,Lower Round 3,Gen.G vs DetonatioN FocusMe,Abyss,DetonatioN FocusMe,3,2,1,0,8,3,2,0
 VCT 2025: Pacific Kickoff,Main Event,Lower Round 3,Gen.G vs DetonatioN FocusMe,Lotus,Gen.G,9,2,2,0,5,1,0,0
 VCT 2025: Pacific Kickoff,Main Event,Lower Round 3,Gen.G vs DetonatioN FocusMe,Lotus,DetonatioN FocusMe,5,1,0,0,9,2,2,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs DRX,Lotus,T1,9,2,2,0,9,0,2,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs DRX,Lotus,DRX,9,0,2,0,9,2,2,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs DRX,Haven,T1,8,2,3,0,11,1,3,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs DRX,Haven,DRX,11,1,3,0,8,2,3,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs DRX,Fracture,T1,7,1,2,0,8,1,4,0
-VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs DRX,Fracture,DRX,8,1,4,0,7,1,2,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs KIWOOM DRX,Lotus,T1,9,2,2,0,9,0,2,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs KIWOOM DRX,Lotus,KIWOOM DRX,9,0,2,0,9,2,2,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs KIWOOM DRX,Haven,T1,8,2,3,0,11,1,3,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs KIWOOM DRX,Haven,KIWOOM DRX,11,1,3,0,8,2,3,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs KIWOOM DRX,Fracture,T1,7,1,2,0,8,1,4,0
+VCT 2025: Pacific Kickoff,Main Event,Upper Final,T1 vs KIWOOM DRX,Fracture,KIWOOM DRX,8,1,4,0,7,1,2,0
 VCT 2025: Pacific Kickoff,Main Event,Lower Round 4,TALON vs Gen.G,Bind,TALON,3,2,2,0,9,2,2,0
 VCT 2025: Pacific Kickoff,Main Event,Lower Round 4,TALON vs Gen.G,Bind,Gen.G,9,2,2,0,3,2,2,0
 VCT 2025: Pacific Kickoff,Main Event,Lower Round 4,TALON vs Gen.G,Lotus,TALON,2,0,0,0,9,3,1,0
@@ -2319,16 +2309,16 @@ VCT 2025: Pacific Kickoff,Main Event,Lower Final,T1 vs Gen.G,Split,T1,9,2,3,1,13
 VCT 2025: Pacific Kickoff,Main Event,Lower Final,T1 vs Gen.G,Split,Gen.G,13,0,1,3,9,2,3,1
 VCT 2025: Pacific Kickoff,Main Event,Lower Final,T1 vs Gen.G,Bind,T1,9,2,1,1,6,2,2,0
 VCT 2025: Pacific Kickoff,Main Event,Lower Final,T1 vs Gen.G,Bind,Gen.G,6,2,2,0,9,2,1,1
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Abyss,DRX,7,0,5,1,2,0,1,0
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Abyss,T1,2,0,1,0,7,0,5,1
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Lotus,DRX,4,1,1,0,7,1,5,0
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Lotus,T1,7,1,5,0,4,1,1,0
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Fracture,DRX,10,1,1,1,4,1,2,2
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Fracture,T1,4,1,2,2,10,1,1,1
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Bind,DRX,6,3,2,1,7,4,2,1
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Bind,T1,7,4,2,1,6,3,2,1
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Split,DRX,9,1,2,1,7,3,0,1
-VCT 2025: Pacific Kickoff,Main Event,Grand Final,DRX vs T1,Split,T1,7,3,0,1,9,1,2,1
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Abyss,KIWOOM DRX,7,0,5,1,2,0,1,0
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Abyss,T1,2,0,1,0,7,0,5,1
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Lotus,KIWOOM DRX,4,1,1,0,7,1,5,0
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Lotus,T1,7,1,5,0,4,1,1,0
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Fracture,KIWOOM DRX,10,1,1,1,4,1,2,2
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Fracture,T1,4,1,2,2,10,1,1,1
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Bind,KIWOOM DRX,6,3,2,1,7,4,2,1
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Bind,T1,7,4,2,1,6,3,2,1
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Split,KIWOOM DRX,9,1,2,1,7,3,0,1
+VCT 2025: Pacific Kickoff,Main Event,Grand Final,KIWOOM DRX vs T1,Split,T1,7,3,0,1,9,1,2,1
 VCT 2025: Americas Kickoff,Main Event,Upper Round 1,Evil Geniuses vs LOUD,Split,Evil Geniuses,7,3,0,2,10,1,3,0
 VCT 2025: Americas Kickoff,Main Event,Upper Round 1,Evil Geniuses vs LOUD,Split,LOUD,10,1,3,0,7,3,0,2
 VCT 2025: Americas Kickoff,Main Event,Upper Round 1,Evil Geniuses vs LOUD,Pearl,Evil Geniuses,6,2,2,0,8,0,5,0
@@ -2449,12 +2439,12 @@ VCT 2025: China Kickoff,Main Event,Upper Round 1,Xi Lai Gaming vs Wolves Esports
 VCT 2025: China Kickoff,Main Event,Upper Round 1,Xi Lai Gaming vs Wolves Esports,Lotus,Wolves Esports,8,0,3,0,8,0,4,1
 VCT 2025: China Kickoff,Main Event,Upper Round 1,Xi Lai Gaming vs Wolves Esports,Split,Xi Lai Gaming,11,0,2,0,5,1,1,2
 VCT 2025: China Kickoff,Main Event,Upper Round 1,Xi Lai Gaming vs Wolves Esports,Split,Wolves Esports,5,1,1,2,11,0,2,0
-VCT 2025: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Dragon Ranger Gaming,Abyss,JDG Esports,1,0,3,1,9,0,4,0
-VCT 2025: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Dragon Ranger Gaming,Abyss,Dragon Ranger Gaming,9,0,4,0,1,0,3,1
-VCT 2025: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Dragon Ranger Gaming,Haven,JDG Esports,12,1,2,0,8,4,1,0
-VCT 2025: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Dragon Ranger Gaming,Haven,Dragon Ranger Gaming,8,4,1,0,12,1,2,0
-VCT 2025: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Dragon Ranger Gaming,Bind,JDG Esports,6,0,1,0,9,1,1,2
-VCT 2025: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Dragon Ranger Gaming,Bind,Dragon Ranger Gaming,9,1,1,2,6,0,1,0
+VCT 2025: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Dragon Ranger Gaming,Abyss,JD Gaming,1,0,3,1,9,0,4,0
+VCT 2025: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Dragon Ranger Gaming,Abyss,Dragon Ranger Gaming,9,0,4,0,1,0,3,1
+VCT 2025: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Dragon Ranger Gaming,Haven,JD Gaming,12,1,2,0,8,4,1,0
+VCT 2025: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Dragon Ranger Gaming,Haven,Dragon Ranger Gaming,8,4,1,0,12,1,2,0
+VCT 2025: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Dragon Ranger Gaming,Bind,JD Gaming,6,0,1,0,9,1,1,2
+VCT 2025: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Dragon Ranger Gaming,Bind,Dragon Ranger Gaming,9,1,1,2,6,0,1,0
 VCT 2025: China Kickoff,Main Event,Upper Round 1,All Gamers vs Nova Esports,Abyss,All Gamers,3,2,3,0,10,1,1,1
 VCT 2025: China Kickoff,Main Event,Upper Round 1,All Gamers vs Nova Esports,Abyss,Nova Esports,10,1,1,1,3,2,3,0
 VCT 2025: China Kickoff,Main Event,Upper Round 1,All Gamers vs Nova Esports,Bind,All Gamers,2,0,1,0,10,0,2,1
@@ -2479,10 +2469,10 @@ VCT 2025: China Kickoff,Main Event,Upper Quarterfinals,EDward Gaming vs Nova Esp
 VCT 2025: China Kickoff,Main Event,Upper Quarterfinals,EDward Gaming vs Nova Esports,Split,Nova Esports,6,1,0,1,9,2,2,0
 VCT 2025: China Kickoff,Main Event,Upper Quarterfinals,EDward Gaming vs Nova Esports,Fracture,EDward Gaming,9,2,2,0,8,1,1,0
 VCT 2025: China Kickoff,Main Event,Upper Quarterfinals,EDward Gaming vs Nova Esports,Fracture,Nova Esports,8,1,1,0,9,2,2,0
-VCT 2025: China Kickoff,Main Event,Lower Round 1,Titan Esports Club vs JDG Esports,Fracture,Titan Esports Club,8,0,1,0,10,0,2,1
-VCT 2025: China Kickoff,Main Event,Lower Round 1,Titan Esports Club vs JDG Esports,Fracture,JDG Esports,10,0,2,1,8,0,1,0
-VCT 2025: China Kickoff,Main Event,Lower Round 1,Titan Esports Club vs JDG Esports,Abyss,Titan Esports Club,1,1,1,0,9,3,1,0
-VCT 2025: China Kickoff,Main Event,Lower Round 1,Titan Esports Club vs JDG Esports,Abyss,JDG Esports,9,3,1,0,1,1,1,0
+VCT 2025: China Kickoff,Main Event,Lower Round 1,Titan Esports Club vs JD Gaming,Fracture,Titan Esports Club,8,0,1,0,10,0,2,1
+VCT 2025: China Kickoff,Main Event,Lower Round 1,Titan Esports Club vs JD Gaming,Fracture,JD Gaming,10,0,2,1,8,0,1,0
+VCT 2025: China Kickoff,Main Event,Lower Round 1,Titan Esports Club vs JD Gaming,Abyss,Titan Esports Club,1,1,1,0,9,3,1,0
+VCT 2025: China Kickoff,Main Event,Lower Round 1,Titan Esports Club vs JD Gaming,Abyss,JD Gaming,9,3,1,0,1,1,1,0
 VCT 2025: China Kickoff,Main Event,Lower Round 1,Xi Lai Gaming vs All Gamers,Abyss,Xi Lai Gaming,4,1,3,0,5,1,6,1
 VCT 2025: China Kickoff,Main Event,Lower Round 1,Xi Lai Gaming vs All Gamers,Abyss,All Gamers,5,1,6,1,4,1,3,0
 VCT 2025: China Kickoff,Main Event,Lower Round 1,Xi Lai Gaming vs All Gamers,Bind,Xi Lai Gaming,12,0,1,0,0,1,0,0
@@ -2511,12 +2501,12 @@ VCT 2025: China Kickoff,Main Event,Lower Round 2,Nova Esports vs Dragon Ranger G
 VCT 2025: China Kickoff,Main Event,Lower Round 2,Nova Esports vs Dragon Ranger Gaming,Pearl,Dragon Ranger Gaming,9,2,1,1,4,1,3,0
 VCT 2025: China Kickoff,Main Event,Lower Round 2,Nova Esports vs Dragon Ranger Gaming,Bind,Nova Esports,5,2,0,0,8,0,4,1
 VCT 2025: China Kickoff,Main Event,Lower Round 2,Nova Esports vs Dragon Ranger Gaming,Bind,Dragon Ranger Gaming,8,0,4,1,5,2,0,0
-VCT 2025: China Kickoff,Main Event,Lower Round 2,JDG Esports vs Xi Lai Gaming,Pearl,JDG Esports,5,2,5,1,2,3,3,1
-VCT 2025: China Kickoff,Main Event,Lower Round 2,JDG Esports vs Xi Lai Gaming,Pearl,Xi Lai Gaming,2,3,3,1,5,2,5,1
-VCT 2025: China Kickoff,Main Event,Lower Round 2,JDG Esports vs Xi Lai Gaming,Bind,JDG Esports,0,0,4,0,7,4,2,0
-VCT 2025: China Kickoff,Main Event,Lower Round 2,JDG Esports vs Xi Lai Gaming,Bind,Xi Lai Gaming,7,4,2,0,0,0,4,0
-VCT 2025: China Kickoff,Main Event,Lower Round 2,JDG Esports vs Xi Lai Gaming,Haven,JDG Esports,4,0,2,0,7,1,4,1
-VCT 2025: China Kickoff,Main Event,Lower Round 2,JDG Esports vs Xi Lai Gaming,Haven,Xi Lai Gaming,7,1,4,1,4,0,2,0
+VCT 2025: China Kickoff,Main Event,Lower Round 2,JD Gaming vs Xi Lai Gaming,Pearl,JD Gaming,5,2,5,1,2,3,3,1
+VCT 2025: China Kickoff,Main Event,Lower Round 2,JD Gaming vs Xi Lai Gaming,Pearl,Xi Lai Gaming,2,3,3,1,5,2,5,1
+VCT 2025: China Kickoff,Main Event,Lower Round 2,JD Gaming vs Xi Lai Gaming,Bind,JD Gaming,0,0,4,0,7,4,2,0
+VCT 2025: China Kickoff,Main Event,Lower Round 2,JD Gaming vs Xi Lai Gaming,Bind,Xi Lai Gaming,7,4,2,0,0,0,4,0
+VCT 2025: China Kickoff,Main Event,Lower Round 2,JD Gaming vs Xi Lai Gaming,Haven,JD Gaming,4,0,2,0,7,1,4,1
+VCT 2025: China Kickoff,Main Event,Lower Round 2,JD Gaming vs Xi Lai Gaming,Haven,Xi Lai Gaming,7,1,4,1,4,0,2,0
 VCT 2025: China Kickoff,Main Event,Lower Round 3,FunPlus Phoenix vs Dragon Ranger Gaming,Abyss,FunPlus Phoenix,8,0,3,0,6,4,3,0
 VCT 2025: China Kickoff,Main Event,Lower Round 3,FunPlus Phoenix vs Dragon Ranger Gaming,Abyss,Dragon Ranger Gaming,6,4,3,0,8,0,3,0
 VCT 2025: China Kickoff,Main Event,Lower Round 3,FunPlus Phoenix vs Dragon Ranger Gaming,Pearl,FunPlus Phoenix,13,0,0,0,0,0,1,0

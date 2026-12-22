@@ -17,10 +17,20 @@ class DataTidakValid(ValueError):
     """Data gagal diperiksa. Pesannya memuat semua masalah yang ditemukan."""
 
 
+# Map dan agent yang rilis setelah notebook 3 dibuat. Ditambahkan di belakang daftar lama,
+# supaya hasil/meta_model.json (dipakai app.py dan model lama) tidak perlu diubah.
+# Tulis persis seperti di data mentah; agent baru diberi perannya.
+MAP_BARU = ["Summit"]
+AGENT_BARU = {}   # contoh: {"hush": "Duelist"}
+
+
 def baca_meta(akar=AKAR):
-    """Daftar agent, map, dan peran dari hasil notebook 3."""
+    """Daftar agent, map, dan peran dari hasil notebook 3, ditambah MAP_BARU dan AGENT_BARU."""
     meta = json.loads((Path(akar) / "hasil" / "meta_model.json").read_text(encoding="utf-8"))
-    return meta["AGENTS"], meta["MAPS"], meta["PERAN"], meta["ROLE"]
+    maps = meta["MAPS"] + [m for m in MAP_BARU if m not in meta["MAPS"]]
+    agents = meta["AGENTS"] + [a for a in AGENT_BARU if a not in meta["AGENTS"]]
+    role = {**meta["ROLE"], **AGENT_BARU}
+    return agents, maps, meta["PERAN"], role
 
 
 def baca_kalender(path=Path(__file__).with_name("kalender.json")):

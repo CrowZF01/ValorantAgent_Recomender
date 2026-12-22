@@ -1,4 +1,1684 @@
 Tournament,Stage,Match Type,Match Name,Team,Action,Map
+Valorant Champions 2026,Group Stage,Opening (C),Team Liquid vs Paper Rex,Paper Rex,ban,Abyss
+Valorant Champions 2026,Group Stage,Opening (C),Team Liquid vs Paper Rex,Team Liquid,ban,Sunset
+Valorant Champions 2026,Group Stage,Opening (C),Team Liquid vs Paper Rex,Paper Rex,pick,Ascent
+Valorant Champions 2026,Group Stage,Opening (C),Team Liquid vs Paper Rex,Team Liquid,pick,Haven
+Valorant Champions 2026,Group Stage,Opening (C),Team Liquid vs Paper Rex,Paper Rex,ban,Summit
+Valorant Champions 2026,Group Stage,Opening (C),Team Liquid vs Paper Rex,Team Liquid,ban,Split
+Valorant Champions 2026,Group Stage,Opening (C),TYLOO vs G2 Esports,G2 Esports,ban,Summit
+Valorant Champions 2026,Group Stage,Opening (C),TYLOO vs G2 Esports,TYLOO,ban,Abyss
+Valorant Champions 2026,Group Stage,Opening (C),TYLOO vs G2 Esports,G2 Esports,pick,Lotus
+Valorant Champions 2026,Group Stage,Opening (C),TYLOO vs G2 Esports,TYLOO,pick,Sunset
+Valorant Champions 2026,Group Stage,Opening (C),TYLOO vs G2 Esports,G2 Esports,ban,Split
+Valorant Champions 2026,Group Stage,Opening (C),TYLOO vs G2 Esports,TYLOO,ban,Ascent
+Valorant Champions 2026,Group Stage,Opening (D),Nongshim RedForce vs NRG,Mega Minors,ban,Abyss
+Valorant Champions 2026,Group Stage,Opening (D),Nongshim RedForce vs NRG,Nongshim RedForce,ban,Summit
+Valorant Champions 2026,Group Stage,Opening (D),Nongshim RedForce vs NRG,Mega Minors,pick,Lotus
+Valorant Champions 2026,Group Stage,Opening (D),Nongshim RedForce vs NRG,Nongshim RedForce,pick,Split
+Valorant Champions 2026,Group Stage,Opening (D),Nongshim RedForce vs NRG,Mega Minors,ban,Ascent
+Valorant Champions 2026,Group Stage,Opening (D),Nongshim RedForce vs NRG,Nongshim RedForce,ban,Haven
+Valorant Champions 2026,Group Stage,Opening (D),Karmine Corp vs Xi Lai Gaming,Karmine Corp,ban,Split
+Valorant Champions 2026,Group Stage,Opening (D),Karmine Corp vs Xi Lai Gaming,Xi Lai Gaming,ban,Haven
+Valorant Champions 2026,Group Stage,Opening (D),Karmine Corp vs Xi Lai Gaming,Karmine Corp,pick,Sunset
+Valorant Champions 2026,Group Stage,Opening (D),Karmine Corp vs Xi Lai Gaming,Xi Lai Gaming,pick,Abyss
+Valorant Champions 2026,Group Stage,Opening (D),Karmine Corp vs Xi Lai Gaming,Karmine Corp,ban,Summit
+Valorant Champions 2026,Group Stage,Opening (D),Karmine Corp vs Xi Lai Gaming,Xi Lai Gaming,ban,Lotus
+Valorant Champions 2026,Group Stage,Opening (B),Global Esports vs Team Vitality,Team Vitality,ban,Sunset
+Valorant Champions 2026,Group Stage,Opening (B),Global Esports vs Team Vitality,Global Esports,ban,Split
+Valorant Champions 2026,Group Stage,Opening (B),Global Esports vs Team Vitality,Team Vitality,pick,Abyss
+Valorant Champions 2026,Group Stage,Opening (B),Global Esports vs Team Vitality,Global Esports,pick,Ascent
+Valorant Champions 2026,Group Stage,Opening (B),Global Esports vs Team Vitality,Team Vitality,ban,Haven
+Valorant Champions 2026,Group Stage,Opening (B),Global Esports vs Team Vitality,Global Esports,ban,Lotus
+Valorant Champions 2026,Group Stage,Opening (B),LOUD vs EDward Gaming,EDward Gaming,ban,Ascent
+Valorant Champions 2026,Group Stage,Opening (B),LOUD vs EDward Gaming,LOUD,ban,Split
+Valorant Champions 2026,Group Stage,Opening (B),LOUD vs EDward Gaming,EDward Gaming,pick,Lotus
+Valorant Champions 2026,Group Stage,Opening (B),LOUD vs EDward Gaming,LOUD,pick,Summit
+Valorant Champions 2026,Group Stage,Opening (B),LOUD vs EDward Gaming,EDward Gaming,ban,Abyss
+Valorant Champions 2026,Group Stage,Opening (B),LOUD vs EDward Gaming,LOUD,ban,Haven
+Valorant Champions 2026,Group Stage,Opening (A),100 Thieves vs T1,T1,ban,Split
+Valorant Champions 2026,Group Stage,Opening (A),100 Thieves vs T1,100 Thieves,ban,Lotus
+Valorant Champions 2026,Group Stage,Opening (A),100 Thieves vs T1,T1,pick,Summit
+Valorant Champions 2026,Group Stage,Opening (A),100 Thieves vs T1,100 Thieves,pick,Ascent
+Valorant Champions 2026,Group Stage,Opening (A),100 Thieves vs T1,T1,ban,Haven
+Valorant Champions 2026,Group Stage,Opening (A),100 Thieves vs T1,100 Thieves,ban,Abyss
+Valorant Champions 2026,Group Stage,Opening (A),JD Gaming vs FUT Esports,FUT Esports,ban,Abyss
+Valorant Champions 2026,Group Stage,Opening (A),JD Gaming vs FUT Esports,JD Gaming,ban,Haven
+Valorant Champions 2026,Group Stage,Opening (A),JD Gaming vs FUT Esports,FUT Esports,pick,Ascent
+Valorant Champions 2026,Group Stage,Opening (A),JD Gaming vs FUT Esports,JD Gaming,pick,Summit
+Valorant Champions 2026,Group Stage,Opening (A),JD Gaming vs FUT Esports,FUT Esports,ban,Lotus
+Valorant Champions 2026,Group Stage,Opening (A),JD Gaming vs FUT Esports,JD Gaming,ban,Sunset
+Valorant Champions 2026,Group Stage,Winner's (C),G2 Esports vs Paper Rex,Paper Rex,ban,Abyss
+Valorant Champions 2026,Group Stage,Winner's (C),G2 Esports vs Paper Rex,G2 Esports,ban,Summit
+Valorant Champions 2026,Group Stage,Winner's (C),G2 Esports vs Paper Rex,Paper Rex,pick,Split
+Valorant Champions 2026,Group Stage,Winner's (C),G2 Esports vs Paper Rex,G2 Esports,pick,Haven
+Valorant Champions 2026,Group Stage,Winner's (C),G2 Esports vs Paper Rex,Paper Rex,ban,Ascent
+Valorant Champions 2026,Group Stage,Winner's (C),G2 Esports vs Paper Rex,G2 Esports,ban,Sunset
+Valorant Champions 2026,Group Stage,Winner's (D),Karmine Corp vs NRG,Karmine Corp,ban,Split
+Valorant Champions 2026,Group Stage,Winner's (D),Karmine Corp vs NRG,Mega Minors,ban,Sunset
+Valorant Champions 2026,Group Stage,Winner's (D),Karmine Corp vs NRG,Karmine Corp,pick,Ascent
+Valorant Champions 2026,Group Stage,Winner's (D),Karmine Corp vs NRG,Mega Minors,pick,Summit
+Valorant Champions 2026,Group Stage,Winner's (D),Karmine Corp vs NRG,Karmine Corp,ban,Lotus
+Valorant Champions 2026,Group Stage,Winner's (D),Karmine Corp vs NRG,Mega Minors,ban,Abyss
+Valorant Champions 2026,Group Stage,Winner's (B),Team Vitality vs LOUD,Team Vitality,ban,Sunset
+Valorant Champions 2026,Group Stage,Winner's (B),Team Vitality vs LOUD,LOUD,ban,Split
+Valorant Champions 2026,Group Stage,Winner's (B),Team Vitality vs LOUD,Team Vitality,pick,Ascent
+Valorant Champions 2026,Group Stage,Winner's (B),Team Vitality vs LOUD,LOUD,pick,Summit
+Valorant Champions 2026,Group Stage,Winner's (B),Team Vitality vs LOUD,Team Vitality,ban,Abyss
+Valorant Champions 2026,Group Stage,Winner's (B),Team Vitality vs LOUD,LOUD,ban,Haven
+Valorant Champions 2026,Group Stage,Winner's (A),100 Thieves vs FUT Esports,FUT Esports,ban,Abyss
+Valorant Champions 2026,Group Stage,Winner's (A),100 Thieves vs FUT Esports,100 Thieves,ban,Haven
+Valorant Champions 2026,Group Stage,Winner's (A),100 Thieves vs FUT Esports,FUT Esports,pick,Split
+Valorant Champions 2026,Group Stage,Winner's (A),100 Thieves vs FUT Esports,100 Thieves,pick,Lotus
+Valorant Champions 2026,Group Stage,Winner's (A),100 Thieves vs FUT Esports,FUT Esports,ban,Summit
+Valorant Champions 2026,Group Stage,Winner's (A),100 Thieves vs FUT Esports,100 Thieves,ban,Ascent
+Valorant Champions 2026,Group Stage,Elimination (C),TYLOO vs Team Liquid,Team Liquid,ban,Sunset
+Valorant Champions 2026,Group Stage,Elimination (C),TYLOO vs Team Liquid,TYLOO,ban,Haven
+Valorant Champions 2026,Group Stage,Elimination (C),TYLOO vs Team Liquid,Team Liquid,pick,Split
+Valorant Champions 2026,Group Stage,Elimination (C),TYLOO vs Team Liquid,TYLOO,pick,Summit
+Valorant Champions 2026,Group Stage,Elimination (C),TYLOO vs Team Liquid,Team Liquid,ban,Ascent
+Valorant Champions 2026,Group Stage,Elimination (C),TYLOO vs Team Liquid,TYLOO,ban,Abyss
+Valorant Champions 2026,Group Stage,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,Xi Lai Gaming,ban,Haven
+Valorant Champions 2026,Group Stage,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,Nongshim RedForce,ban,Lotus
+Valorant Champions 2026,Group Stage,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,Xi Lai Gaming,pick,Summit
+Valorant Champions 2026,Group Stage,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,Nongshim RedForce,pick,Sunset
+Valorant Champions 2026,Group Stage,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,Xi Lai Gaming,ban,Ascent
+Valorant Champions 2026,Group Stage,Elimination (D),Xi Lai Gaming vs Nongshim RedForce,Nongshim RedForce,ban,Split
+Valorant Champions 2026,Group Stage,Elimination (B),Global Esports vs EDward Gaming,Global Esports,ban,Split
+Valorant Champions 2026,Group Stage,Elimination (B),Global Esports vs EDward Gaming,EDward Gaming,ban,Ascent
+Valorant Champions 2026,Group Stage,Elimination (B),Global Esports vs EDward Gaming,Global Esports,pick,Summit
+Valorant Champions 2026,Group Stage,Elimination (B),Global Esports vs EDward Gaming,EDward Gaming,pick,Sunset
+Valorant Champions 2026,Group Stage,Elimination (B),Global Esports vs EDward Gaming,Global Esports,ban,Haven
+Valorant Champions 2026,Group Stage,Elimination (B),Global Esports vs EDward Gaming,EDward Gaming,ban,Abyss
+Valorant Champions 2026,Group Stage,Elimination (A),T1 vs JD Gaming,T1,ban,Split
+Valorant Champions 2026,Group Stage,Elimination (A),T1 vs JD Gaming,JD Gaming,ban,Ascent
+Valorant Champions 2026,Group Stage,Elimination (A),T1 vs JD Gaming,T1,pick,Lotus
+Valorant Champions 2026,Group Stage,Elimination (A),T1 vs JD Gaming,JD Gaming,pick,Abyss
+Valorant Champions 2026,Group Stage,Elimination (A),T1 vs JD Gaming,T1,ban,Summit
+Valorant Champions 2026,Group Stage,Elimination (A),T1 vs JD Gaming,JD Gaming,ban,Sunset
+Valorant Champions 2026,Group Stage,Decider (C),G2 Esports vs Team Liquid,Team Liquid,ban,Sunset
+Valorant Champions 2026,Group Stage,Decider (C),G2 Esports vs Team Liquid,G2 Esports,ban,Haven
+Valorant Champions 2026,Group Stage,Decider (C),G2 Esports vs Team Liquid,Team Liquid,pick,Split
+Valorant Champions 2026,Group Stage,Decider (C),G2 Esports vs Team Liquid,G2 Esports,pick,Abyss
+Valorant Champions 2026,Group Stage,Decider (C),G2 Esports vs Team Liquid,Team Liquid,ban,Summit
+Valorant Champions 2026,Group Stage,Decider (C),G2 Esports vs Team Liquid,G2 Esports,ban,Lotus
+Valorant Champions 2026,Group Stage,Decider (D),Karmine Corp vs Nongshim RedForce,Karmine Corp,ban,Split
+Valorant Champions 2026,Group Stage,Decider (D),Karmine Corp vs Nongshim RedForce,Nongshim RedForce,ban,Lotus
+Valorant Champions 2026,Group Stage,Decider (D),Karmine Corp vs Nongshim RedForce,Karmine Corp,pick,Sunset
+Valorant Champions 2026,Group Stage,Decider (D),Karmine Corp vs Nongshim RedForce,Nongshim RedForce,pick,Summit
+Valorant Champions 2026,Group Stage,Decider (D),Karmine Corp vs Nongshim RedForce,Karmine Corp,ban,Abyss
+Valorant Champions 2026,Group Stage,Decider (D),Karmine Corp vs Nongshim RedForce,Nongshim RedForce,ban,Ascent
+Valorant Champions 2026,Group Stage,Decider (B),LOUD vs Global Esports,Global Esports,ban,Lotus
+Valorant Champions 2026,Group Stage,Decider (B),LOUD vs Global Esports,LOUD,ban,Ascent
+Valorant Champions 2026,Group Stage,Decider (B),LOUD vs Global Esports,Global Esports,pick,Split
+Valorant Champions 2026,Group Stage,Decider (B),LOUD vs Global Esports,LOUD,pick,Sunset
+Valorant Champions 2026,Group Stage,Decider (B),LOUD vs Global Esports,Global Esports,ban,Summit
+Valorant Champions 2026,Group Stage,Decider (B),LOUD vs Global Esports,LOUD,ban,Haven
+Valorant Champions 2026,Group Stage,Decider (A),FUT Esports vs T1,T1,ban,Split
+Valorant Champions 2026,Group Stage,Decider (A),FUT Esports vs T1,FUT Esports,ban,Lotus
+Valorant Champions 2026,Group Stage,Decider (A),FUT Esports vs T1,T1,pick,Sunset
+Valorant Champions 2026,Group Stage,Decider (A),FUT Esports vs T1,FUT Esports,pick,Ascent
+Valorant Champions 2026,Group Stage,Decider (A),FUT Esports vs T1,T1,ban,Haven
+Valorant Champions 2026,Group Stage,Decider (A),FUT Esports vs T1,FUT Esports,ban,Abyss
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,NRG vs T1,T1,ban,Split
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,NRG vs T1,Mega Minors,ban,Sunset
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,NRG vs T1,T1,pick,Lotus
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,NRG vs T1,Mega Minors,pick,Summit
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,NRG vs T1,T1,ban,Haven
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,NRG vs T1,Mega Minors,ban,Ascent
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Paper Rex vs LOUD,Paper Rex,ban,Abyss
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Paper Rex vs LOUD,LOUD,ban,Ascent
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Paper Rex vs LOUD,Paper Rex,pick,Split
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Paper Rex vs LOUD,LOUD,pick,Sunset
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Paper Rex vs LOUD,Paper Rex,ban,Haven
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Paper Rex vs LOUD,LOUD,ban,Lotus
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,100 Thieves vs G2 Esports,G2 Esports,ban,Split
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,100 Thieves vs G2 Esports,100 Thieves,ban,Lotus
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,100 Thieves vs G2 Esports,G2 Esports,pick,Abyss
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,100 Thieves vs G2 Esports,100 Thieves,pick,Ascent
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,100 Thieves vs G2 Esports,G2 Esports,ban,Sunset
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,100 Thieves vs G2 Esports,100 Thieves,ban,Haven
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,Nongshim RedForce,ban,Lotus
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,Team Vitality,ban,Sunset
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,Nongshim RedForce,pick,Split
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,Team Vitality,pick,Abyss
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,Nongshim RedForce,ban,Ascent
+Valorant Champions 2026,Playoffs,Upper Quarterfinals,Team Vitality vs Nongshim RedForce,Team Vitality,ban,Summit
+Valorant Champions 2026,Playoffs,Lower Round 1,T1 vs Paper Rex,T1,ban,Split
+Valorant Champions 2026,Playoffs,Lower Round 1,T1 vs Paper Rex,Paper Rex,ban,Abyss
+Valorant Champions 2026,Playoffs,Lower Round 1,T1 vs Paper Rex,T1,pick,Lotus
+Valorant Champions 2026,Playoffs,Lower Round 1,T1 vs Paper Rex,Paper Rex,pick,Ascent
+Valorant Champions 2026,Playoffs,Lower Round 1,T1 vs Paper Rex,T1,ban,Haven
+Valorant Champions 2026,Playoffs,Lower Round 1,T1 vs Paper Rex,Paper Rex,ban,Sunset
+Valorant Champions 2026,Playoffs,Lower Round 1,100 Thieves vs Nongshim RedForce,100 Thieves,ban,Abyss
+Valorant Champions 2026,Playoffs,Lower Round 1,100 Thieves vs Nongshim RedForce,Nongshim RedForce,ban,Lotus
+Valorant Champions 2026,Playoffs,Lower Round 1,100 Thieves vs Nongshim RedForce,100 Thieves,pick,Summit
+Valorant Champions 2026,Playoffs,Lower Round 1,100 Thieves vs Nongshim RedForce,Nongshim RedForce,pick,Sunset
+Valorant Champions 2026,Playoffs,Lower Round 1,100 Thieves vs Nongshim RedForce,100 Thieves,ban,Split
+Valorant Champions 2026,Playoffs,Lower Round 1,100 Thieves vs Nongshim RedForce,Nongshim RedForce,ban,Haven
+Valorant Champions 2026,Playoffs,Upper Semifinals,NRG vs LOUD,Mega Minors,ban,Split
+Valorant Champions 2026,Playoffs,Upper Semifinals,NRG vs LOUD,LOUD,ban,Lotus
+Valorant Champions 2026,Playoffs,Upper Semifinals,NRG vs LOUD,Mega Minors,pick,Haven
+Valorant Champions 2026,Playoffs,Upper Semifinals,NRG vs LOUD,LOUD,pick,Sunset
+Valorant Champions 2026,Playoffs,Upper Semifinals,NRG vs LOUD,Mega Minors,ban,Abyss
+Valorant Champions 2026,Playoffs,Upper Semifinals,NRG vs LOUD,LOUD,ban,Ascent
+Valorant Champions 2026,Playoffs,Upper Semifinals,G2 Esports vs Team Vitality,G2 Esports,ban,Summit
+Valorant Champions 2026,Playoffs,Upper Semifinals,G2 Esports vs Team Vitality,Team Vitality,ban,Sunset
+Valorant Champions 2026,Playoffs,Upper Semifinals,G2 Esports vs Team Vitality,G2 Esports,pick,Abyss
+Valorant Champions 2026,Playoffs,Upper Semifinals,G2 Esports vs Team Vitality,Team Vitality,pick,Split
+Valorant Champions 2026,Playoffs,Upper Semifinals,G2 Esports vs Team Vitality,G2 Esports,ban,Haven
+Valorant Champions 2026,Playoffs,Upper Semifinals,G2 Esports vs Team Vitality,Team Vitality,ban,Lotus
+Valorant Champions 2026,Playoffs,Lower Round 2,NRG vs 100 Thieves,100 Thieves,ban,Lotus
+Valorant Champions 2026,Playoffs,Lower Round 2,NRG vs 100 Thieves,Mega Minors,ban,Ascent
+Valorant Champions 2026,Playoffs,Lower Round 2,NRG vs 100 Thieves,100 Thieves,pick,Sunset
+Valorant Champions 2026,Playoffs,Lower Round 2,NRG vs 100 Thieves,Mega Minors,pick,Haven
+Valorant Champions 2026,Playoffs,Lower Round 2,NRG vs 100 Thieves,100 Thieves,ban,Abyss
+Valorant Champions 2026,Playoffs,Lower Round 2,NRG vs 100 Thieves,Mega Minors,ban,Split
+Valorant Champions 2026,Playoffs,Lower Round 2,G2 Esports vs T1,T1,ban,Split
+Valorant Champions 2026,Playoffs,Lower Round 2,G2 Esports vs T1,G2 Esports,ban,Summit
+Valorant Champions 2026,Playoffs,Lower Round 2,G2 Esports vs T1,T1,pick,Lotus
+Valorant Champions 2026,Playoffs,Lower Round 2,G2 Esports vs T1,G2 Esports,pick,Abyss
+Valorant Champions 2026,Playoffs,Lower Round 2,G2 Esports vs T1,T1,ban,Haven
+Valorant Champions 2026,Playoffs,Lower Round 2,G2 Esports vs T1,G2 Esports,ban,Sunset
+Valorant Champions 2026,Playoffs,Upper Final,Team Vitality vs LOUD,Team Vitality,ban,Sunset
+Valorant Champions 2026,Playoffs,Upper Final,Team Vitality vs LOUD,LOUD,ban,Ascent
+Valorant Champions 2026,Playoffs,Upper Final,Team Vitality vs LOUD,Team Vitality,pick,Lotus
+Valorant Champions 2026,Playoffs,Upper Final,Team Vitality vs LOUD,LOUD,pick,Summit
+Valorant Champions 2026,Playoffs,Upper Final,Team Vitality vs LOUD,Team Vitality,ban,Abyss
+Valorant Champions 2026,Playoffs,Upper Final,Team Vitality vs LOUD,LOUD,ban,Split
+Valorant Champions 2026,Playoffs,Lower Round 3,100 Thieves vs G2 Esports,G2 Esports,ban,Haven
+Valorant Champions 2026,Playoffs,Lower Round 3,100 Thieves vs G2 Esports,100 Thieves,ban,Abyss
+Valorant Champions 2026,Playoffs,Lower Round 3,100 Thieves vs G2 Esports,G2 Esports,pick,Lotus
+Valorant Champions 2026,Playoffs,Lower Round 3,100 Thieves vs G2 Esports,100 Thieves,pick,Ascent
+Valorant Champions 2026,Playoffs,Lower Round 3,100 Thieves vs G2 Esports,G2 Esports,ban,Split
+Valorant Champions 2026,Playoffs,Lower Round 3,100 Thieves vs G2 Esports,100 Thieves,ban,Sunset
+Valorant Champions 2026,Playoffs,Lower Final,Team Vitality vs 100 Thieves,Team Vitality,ban,Sunset
+Valorant Champions 2026,Playoffs,Lower Final,Team Vitality vs 100 Thieves,100 Thieves,ban,Abyss
+Valorant Champions 2026,Playoffs,Lower Final,Team Vitality vs 100 Thieves,Team Vitality,pick,Split
+Valorant Champions 2026,Playoffs,Lower Final,Team Vitality vs 100 Thieves,100 Thieves,pick,Summit
+Valorant Champions 2026,Playoffs,Lower Final,Team Vitality vs 100 Thieves,Team Vitality,pick,Lotus
+Valorant Champions 2026,Playoffs,Lower Final,Team Vitality vs 100 Thieves,100 Thieves,pick,Ascent
+Valorant Champions 2026,Playoffs,Grand Final,LOUD vs Team Vitality,LOUD,ban,Ascent
+Valorant Champions 2026,Playoffs,Grand Final,LOUD vs Team Vitality,LOUD,ban,Split
+Valorant Champions 2026,Playoffs,Grand Final,LOUD vs Team Vitality,LOUD,pick,Summit
+Valorant Champions 2026,Playoffs,Grand Final,LOUD vs Team Vitality,Team Vitality,pick,Lotus
+Valorant Champions 2026,Playoffs,Grand Final,LOUD vs Team Vitality,LOUD,pick,Sunset
+Valorant Champions 2026,Playoffs,Grand Final,LOUD vs Team Vitality,Team Vitality,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 1,LEVIATÁN vs FURIA,LEVIATÁN,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 1,LEVIATÁN vs FURIA,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 1,LEVIATÁN vs FURIA,LEVIATÁN,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 1,LEVIATÁN vs FURIA,FURIA,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 1,LEVIATÁN vs FURIA,LEVIATÁN,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 1,LEVIATÁN vs FURIA,FURIA,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sentinels vs Cloud9,Cloud9,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sentinels vs Cloud9,Sentinels,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sentinels vs Cloud9,Cloud9,pick,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sentinels vs Cloud9,Sentinels,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sentinels vs Cloud9,Cloud9,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 1,Sentinels vs Cloud9,Sentinels,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 1,ENVY vs Evil Geniuses,ENVY,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 1,ENVY vs Evil Geniuses,Evil Geniuses,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 1,ENVY vs Evil Geniuses,ENVY,pick,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 1,ENVY vs Evil Geniuses,Evil Geniuses,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 1,ENVY vs Evil Geniuses,ENVY,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 1,ENVY vs Evil Geniuses,Evil Geniuses,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 1,KRÜ Esports vs LOUD,KRÜ Esports,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 1,KRÜ Esports vs LOUD,LOUD,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 1,KRÜ Esports vs LOUD,KRÜ Esports,pick,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 1,KRÜ Esports vs LOUD,LOUD,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 1,KRÜ Esports vs LOUD,KRÜ Esports,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 1,KRÜ Esports vs LOUD,LOUD,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 1,G2 Esports vs 100 Thieves,100 Thieves,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 1,G2 Esports vs 100 Thieves,G2 Esports,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 1,G2 Esports vs 100 Thieves,100 Thieves,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 1,G2 Esports vs 100 Thieves,G2 Esports,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 1,G2 Esports vs 100 Thieves,100 Thieves,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 1,G2 Esports vs 100 Thieves,G2 Esports,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 1,NRG vs MIBR,MIBR,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 1,NRG vs MIBR,Mega Minors,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 1,NRG vs MIBR,MIBR,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 1,NRG vs MIBR,Mega Minors,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 1,NRG vs MIBR,MIBR,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 1,NRG vs MIBR,Mega Minors,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Evil Geniuses vs LEVIATÁN,LEVIATÁN,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Evil Geniuses vs LEVIATÁN,Evil Geniuses,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Evil Geniuses vs LEVIATÁN,LEVIATÁN,pick,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Evil Geniuses vs LEVIATÁN,Evil Geniuses,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Evil Geniuses vs LEVIATÁN,LEVIATÁN,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Evil Geniuses vs LEVIATÁN,Evil Geniuses,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs MIBR,ENVY,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs MIBR,MIBR,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs MIBR,ENVY,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs MIBR,MIBR,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs MIBR,ENVY,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs MIBR,MIBR,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs NRG,Mega Minors,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs NRG,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs NRG,Mega Minors,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs NRG,FURIA,pick,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs NRG,Mega Minors,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs NRG,FURIA,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 2,100 Thieves vs KRÜ Esports,KRÜ Esports,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 2,100 Thieves vs KRÜ Esports,100 Thieves,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 2,100 Thieves vs KRÜ Esports,KRÜ Esports,pick,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 2,100 Thieves vs KRÜ Esports,100 Thieves,pick,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 2,100 Thieves vs KRÜ Esports,KRÜ Esports,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 2,100 Thieves vs KRÜ Esports,100 Thieves,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 2,G2 Esports vs Cloud9,Cloud9,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 2,G2 Esports vs Cloud9,G2 Esports,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 2,G2 Esports vs Cloud9,Cloud9,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 2,G2 Esports vs Cloud9,G2 Esports,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 2,G2 Esports vs Cloud9,Cloud9,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 2,G2 Esports vs Cloud9,G2 Esports,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Sentinels vs LOUD,LOUD,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Sentinels vs LOUD,Sentinels,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Sentinels vs LOUD,LOUD,pick,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Sentinels vs LOUD,Sentinels,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Sentinels vs LOUD,LOUD,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 2,Sentinels vs LOUD,Sentinels,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs LEVIATÁN,LEVIATÁN,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs LEVIATÁN,ENVY,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs LEVIATÁN,LEVIATÁN,pick,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs LEVIATÁN,ENVY,pick,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs LEVIATÁN,LEVIATÁN,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 2,ENVY vs LEVIATÁN,ENVY,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs MIBR,MIBR,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs MIBR,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs MIBR,MIBR,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs MIBR,FURIA,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs MIBR,MIBR,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 2,FURIA vs MIBR,FURIA,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 3,KRÜ Esports vs G2 Esports,KRÜ Esports,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 3,KRÜ Esports vs G2 Esports,G2 Esports,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 3,KRÜ Esports vs G2 Esports,KRÜ Esports,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 3,KRÜ Esports vs G2 Esports,G2 Esports,pick,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 3,KRÜ Esports vs G2 Esports,KRÜ Esports,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 3,KRÜ Esports vs G2 Esports,G2 Esports,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 3,100 Thieves vs Sentinels,100 Thieves,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 3,100 Thieves vs Sentinels,Sentinels,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 3,100 Thieves vs Sentinels,100 Thieves,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 3,100 Thieves vs Sentinels,Sentinels,pick,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 3,100 Thieves vs Sentinels,100 Thieves,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 3,100 Thieves vs Sentinels,Sentinels,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs LOUD,Cloud9,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs LOUD,LOUD,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs LOUD,Cloud9,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs LOUD,LOUD,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs LOUD,Cloud9,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs LOUD,LOUD,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Evil Geniuses vs MIBR,MIBR,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Evil Geniuses vs MIBR,Evil Geniuses,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Evil Geniuses vs MIBR,MIBR,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Evil Geniuses vs MIBR,Evil Geniuses,pick,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Evil Geniuses vs MIBR,MIBR,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Evil Geniuses vs MIBR,Evil Geniuses,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 3,ENVY vs FURIA,ENVY,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 3,ENVY vs FURIA,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 3,ENVY vs FURIA,ENVY,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 3,ENVY vs FURIA,FURIA,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 3,ENVY vs FURIA,ENVY,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 3,ENVY vs FURIA,FURIA,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 3,LEVIATÁN vs NRG,Mega Minors,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 3,LEVIATÁN vs NRG,LEVIATÁN,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 3,LEVIATÁN vs NRG,Mega Minors,pick,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 3,LEVIATÁN vs NRG,LEVIATÁN,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 3,LEVIATÁN vs NRG,Mega Minors,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 3,LEVIATÁN vs NRG,LEVIATÁN,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs KRÜ Esports,KRÜ Esports,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs KRÜ Esports,Cloud9,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs KRÜ Esports,KRÜ Esports,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs KRÜ Esports,Cloud9,pick,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs KRÜ Esports,KRÜ Esports,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 3,Cloud9 vs KRÜ Esports,Cloud9,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 3,G2 Esports vs Sentinels,Sentinels,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 3,G2 Esports vs Sentinels,G2 Esports,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 3,G2 Esports vs Sentinels,Sentinels,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 3,G2 Esports vs Sentinels,G2 Esports,pick,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 3,G2 Esports vs Sentinels,Sentinels,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 3,G2 Esports vs Sentinels,G2 Esports,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs FURIA,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs FURIA,Evil Geniuses,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs FURIA,FURIA,pick,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs FURIA,Evil Geniuses,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs FURIA,FURIA,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs FURIA,Evil Geniuses,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 4,ENVY vs NRG,Mega Minors,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 4,ENVY vs NRG,ENVY,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 4,ENVY vs NRG,Mega Minors,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 4,ENVY vs NRG,ENVY,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 4,ENVY vs NRG,Mega Minors,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 4,ENVY vs NRG,ENVY,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 4,100 Thieves vs Cloud9,Cloud9,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 4,100 Thieves vs Cloud9,100 Thieves,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 4,100 Thieves vs Cloud9,Cloud9,pick,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 4,100 Thieves vs Cloud9,100 Thieves,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 4,100 Thieves vs Cloud9,Cloud9,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 4,100 Thieves vs Cloud9,100 Thieves,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 4,G2 Esports vs LOUD,LOUD,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 4,G2 Esports vs LOUD,G2 Esports,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 4,G2 Esports vs LOUD,LOUD,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 4,G2 Esports vs LOUD,G2 Esports,pick,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 4,G2 Esports vs LOUD,LOUD,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 4,G2 Esports vs LOUD,G2 Esports,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 4,KRÜ Esports vs Sentinels,KRÜ Esports,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 4,KRÜ Esports vs Sentinels,Sentinels,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 4,KRÜ Esports vs Sentinels,KRÜ Esports,pick,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 4,KRÜ Esports vs Sentinels,Sentinels,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 4,KRÜ Esports vs Sentinels,KRÜ Esports,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 4,KRÜ Esports vs Sentinels,Sentinels,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LEVIATÁN vs MIBR,LEVIATÁN,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LEVIATÁN vs MIBR,MIBR,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LEVIATÁN vs MIBR,LEVIATÁN,pick,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LEVIATÁN vs MIBR,MIBR,pick,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LEVIATÁN vs MIBR,LEVIATÁN,ban,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LEVIATÁN vs MIBR,MIBR,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs NRG,Mega Minors,ban,Ascent
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs NRG,Evil Geniuses,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs NRG,Mega Minors,pick,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs NRG,Evil Geniuses,pick,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs NRG,Mega Minors,ban,Sunset
+VCT 2026: Americas Stage 2,Group Stage,Week 4,Evil Geniuses vs NRG,Evil Geniuses,ban,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LOUD vs 100 Thieves,LOUD,ban,Split
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LOUD vs 100 Thieves,100 Thieves,ban,Lotus
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LOUD vs 100 Thieves,LOUD,pick,Summit
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LOUD vs 100 Thieves,100 Thieves,pick,Haven
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LOUD vs 100 Thieves,LOUD,ban,Breeze
+VCT 2026: Americas Stage 2,Group Stage,Week 4,LOUD vs 100 Thieves,100 Thieves,ban,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,KRÜ Esports vs BESTIA,BESTIA,ban,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,KRÜ Esports vs BESTIA,KRÜ Esports,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,KRÜ Esports vs BESTIA,BESTIA,pick,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,KRÜ Esports vs BESTIA,KRÜ Esports,pick,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,KRÜ Esports vs BESTIA,BESTIA,ban,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,KRÜ Esports vs BESTIA,KRÜ Esports,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,ENVY vs M80,ENVY,ban,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,ENVY vs M80,M80,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,ENVY vs M80,ENVY,pick,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,ENVY vs M80,M80,pick,Split
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,ENVY vs M80,ENVY,ban,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,ENVY vs M80,M80,ban,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,FURIA vs 2Game Esports,2Game Esports,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,FURIA vs 2Game Esports,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,FURIA vs 2Game Esports,2Game Esports,pick,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,FURIA vs 2Game Esports,FURIA,pick,Split
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,FURIA vs 2Game Esports,2Game Esports,ban,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,FURIA vs 2Game Esports,FURIA,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Cloud9 vs Fluxo W7M,Fluxo W7M,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Cloud9 vs Fluxo W7M,Cloud9,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Cloud9 vs Fluxo W7M,Fluxo W7M,pick,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Cloud9 vs Fluxo W7M,Cloud9,pick,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Cloud9 vs Fluxo W7M,Fluxo W7M,ban,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Upper Round 1,Cloud9 vs Fluxo W7M,Cloud9,ban,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,MIBR vs KRÜ Esports,MIBR,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,MIBR vs KRÜ Esports,KRÜ Esports,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,MIBR vs KRÜ Esports,MIBR,pick,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,MIBR vs KRÜ Esports,KRÜ Esports,pick,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,MIBR vs KRÜ Esports,MIBR,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,MIBR vs KRÜ Esports,KRÜ Esports,ban,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Sentinels vs ENVY,ENVY,ban,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Sentinels vs ENVY,Sentinels,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Sentinels vs ENVY,ENVY,pick,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Sentinels vs ENVY,Sentinels,pick,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Sentinels vs ENVY,ENVY,ban,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Sentinels vs ENVY,Sentinels,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,G2 Esports vs FURIA,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,G2 Esports vs FURIA,G2 Esports,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,G2 Esports vs FURIA,FURIA,pick,Split
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,G2 Esports vs FURIA,G2 Esports,pick,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,G2 Esports vs FURIA,FURIA,ban,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,G2 Esports vs FURIA,G2 Esports,ban,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Evil Geniuses vs Cloud9,Cloud9,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Evil Geniuses vs Cloud9,Evil Geniuses,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Evil Geniuses vs Cloud9,Cloud9,pick,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Evil Geniuses vs Cloud9,Evil Geniuses,pick,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Evil Geniuses vs Cloud9,Cloud9,ban,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Quarterfinals,Evil Geniuses vs Cloud9,Evil Geniuses,ban,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Cloud9 vs BESTIA,BESTIA,ban,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Cloud9 vs BESTIA,Cloud9,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Cloud9 vs BESTIA,BESTIA,pick,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Cloud9 vs BESTIA,Cloud9,pick,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Cloud9 vs BESTIA,BESTIA,ban,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Cloud9 vs BESTIA,Cloud9,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,G2 Esports vs M80,M80,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,G2 Esports vs M80,G2 Esports,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,G2 Esports vs M80,M80,pick,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,G2 Esports vs M80,G2 Esports,pick,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,G2 Esports vs M80,M80,ban,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,G2 Esports vs M80,G2 Esports,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Sentinels vs 2Game Esports,2Game Esports,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Sentinels vs 2Game Esports,Sentinels,ban,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Sentinels vs 2Game Esports,2Game Esports,pick,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Sentinels vs 2Game Esports,Sentinels,pick,Split
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Sentinels vs 2Game Esports,2Game Esports,ban,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,Sentinels vs 2Game Esports,Sentinels,ban,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,KRÜ Esports vs Fluxo W7M,KRÜ Esports,ban,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,KRÜ Esports vs Fluxo W7M,Fluxo W7M,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,KRÜ Esports vs Fluxo W7M,KRÜ Esports,pick,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,KRÜ Esports vs Fluxo W7M,Fluxo W7M,pick,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,KRÜ Esports vs Fluxo W7M,KRÜ Esports,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 1,KRÜ Esports vs Fluxo W7M,Fluxo W7M,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,MIBR vs ENVY,MIBR,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,MIBR vs ENVY,ENVY,ban,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,MIBR vs ENVY,MIBR,pick,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,MIBR vs ENVY,ENVY,pick,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,MIBR vs ENVY,MIBR,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,MIBR vs ENVY,ENVY,ban,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,FURIA vs Evil Geniuses,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,FURIA vs Evil Geniuses,Evil Geniuses,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,FURIA vs Evil Geniuses,FURIA,pick,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,FURIA vs Evil Geniuses,Evil Geniuses,pick,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,FURIA vs Evil Geniuses,FURIA,ban,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Upper Semifinals,FURIA vs Evil Geniuses,Evil Geniuses,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,BESTIA vs G2 Esports,BESTIA,ban,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,BESTIA vs G2 Esports,G2 Esports,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,BESTIA vs G2 Esports,BESTIA,pick,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,BESTIA vs G2 Esports,G2 Esports,pick,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,BESTIA vs G2 Esports,BESTIA,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,BESTIA vs G2 Esports,G2 Esports,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,Sentinels vs KRÜ Esports,KRÜ Esports,ban,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,Sentinels vs KRÜ Esports,Sentinels,ban,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,Sentinels vs KRÜ Esports,KRÜ Esports,pick,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,Sentinels vs KRÜ Esports,Sentinels,pick,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,Sentinels vs KRÜ Esports,KRÜ Esports,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 2,Sentinels vs KRÜ Esports,Sentinels,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,ENVY vs G2 Esports,G2 Esports,ban,Summit
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,ENVY vs G2 Esports,ENVY,ban,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,ENVY vs G2 Esports,G2 Esports,pick,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,ENVY vs G2 Esports,ENVY,pick,Ascent
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,ENVY vs G2 Esports,G2 Esports,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,ENVY vs G2 Esports,ENVY,ban,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Evil Geniuses vs KRÜ Esports,KRÜ Esports,ban,Breeze
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Evil Geniuses vs KRÜ Esports,Evil Geniuses,ban,Split
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Evil Geniuses vs KRÜ Esports,KRÜ Esports,pick,Lotus
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Evil Geniuses vs KRÜ Esports,Evil Geniuses,pick,Sunset
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Evil Geniuses vs KRÜ Esports,KRÜ Esports,ban,Haven
+VCT 2026: Americas Stage 2,Play-Ins,Lower Round 3,Evil Geniuses vs KRÜ Esports,Evil Geniuses,ban,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LOUD vs FURIA,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LOUD vs FURIA,LOUD,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LOUD vs FURIA,FURIA,pick,Haven
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LOUD vs FURIA,LOUD,pick,Summit
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LOUD vs FURIA,FURIA,ban,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LOUD vs FURIA,LOUD,ban,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LEVIATÁN vs MIBR,LEVIATÁN,ban,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LEVIATÁN vs MIBR,MIBR,ban,Summit
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LEVIATÁN vs MIBR,LEVIATÁN,pick,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LEVIATÁN vs MIBR,MIBR,pick,Haven
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LEVIATÁN vs MIBR,LEVIATÁN,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Upper Round 1,LEVIATÁN vs MIBR,MIBR,ban,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,NRG vs LOUD,LOUD,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,NRG vs LOUD,Mega Minors,ban,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,NRG vs LOUD,LOUD,pick,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,NRG vs LOUD,Mega Minors,pick,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,NRG vs LOUD,LOUD,ban,Summit
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,NRG vs LOUD,Mega Minors,ban,Haven
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,100 Thieves vs LEVIATÁN,LEVIATÁN,ban,Haven
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,100 Thieves vs LEVIATÁN,100 Thieves,ban,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,100 Thieves vs LEVIATÁN,LEVIATÁN,pick,Lotus
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,100 Thieves vs LEVIATÁN,100 Thieves,pick,Summit
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,100 Thieves vs LEVIATÁN,LEVIATÁN,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Upper Semifinals,100 Thieves vs LEVIATÁN,100 Thieves,ban,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,FURIA vs G2 Esports,FURIA,ban,Lotus
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,FURIA vs G2 Esports,G2 Esports,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,FURIA vs G2 Esports,FURIA,pick,Haven
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,FURIA vs G2 Esports,G2 Esports,pick,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,FURIA vs G2 Esports,FURIA,ban,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,FURIA vs G2 Esports,G2 Esports,ban,Summit
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,MIBR vs Evil Geniuses,MIBR,ban,Summit
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,MIBR vs Evil Geniuses,Evil Geniuses,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,MIBR vs Evil Geniuses,MIBR,pick,Lotus
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,MIBR vs Evil Geniuses,Evil Geniuses,pick,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,MIBR vs Evil Geniuses,MIBR,ban,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 1,MIBR vs Evil Geniuses,Evil Geniuses,ban,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LEVIATÁN vs G2 Esports,LEVIATÁN,ban,Lotus
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LEVIATÁN vs G2 Esports,G2 Esports,ban,Haven
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LEVIATÁN vs G2 Esports,LEVIATÁN,pick,Split
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LEVIATÁN vs G2 Esports,G2 Esports,pick,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LEVIATÁN vs G2 Esports,LEVIATÁN,ban,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LEVIATÁN vs G2 Esports,G2 Esports,ban,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LOUD vs MIBR,MIBR,ban,Summit
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LOUD vs MIBR,LOUD,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LOUD vs MIBR,MIBR,pick,Lotus
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LOUD vs MIBR,LOUD,pick,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LOUD vs MIBR,MIBR,ban,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 2,LOUD vs MIBR,LOUD,ban,Haven
+VCT 2026: Americas Stage 2,Playoffs,Upper Final,NRG vs 100 Thieves,Mega Minors,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Upper Final,NRG vs 100 Thieves,100 Thieves,ban,Lotus
+VCT 2026: Americas Stage 2,Playoffs,Upper Final,NRG vs 100 Thieves,Mega Minors,pick,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Upper Final,NRG vs 100 Thieves,100 Thieves,pick,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Upper Final,NRG vs 100 Thieves,Mega Minors,ban,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Upper Final,NRG vs 100 Thieves,100 Thieves,ban,Haven
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 3,G2 Esports vs LOUD,G2 Esports,ban,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 3,G2 Esports vs LOUD,LOUD,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 3,G2 Esports vs LOUD,G2 Esports,pick,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 3,G2 Esports vs LOUD,LOUD,pick,Summit
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 3,G2 Esports vs LOUD,G2 Esports,ban,Haven
+VCT 2026: Americas Stage 2,Playoffs,Lower Round 3,G2 Esports vs LOUD,LOUD,ban,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Lower Final,NRG vs LOUD,Mega Minors,ban,Split
+VCT 2026: Americas Stage 2,Playoffs,Lower Final,NRG vs LOUD,LOUD,ban,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Lower Final,NRG vs LOUD,Mega Minors,pick,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Lower Final,NRG vs LOUD,LOUD,pick,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Lower Final,NRG vs LOUD,Mega Minors,pick,Summit
+VCT 2026: Americas Stage 2,Playoffs,Lower Final,NRG vs LOUD,LOUD,pick,Haven
+VCT 2026: Americas Stage 2,Playoffs,Grand Final,100 Thieves vs LOUD,100 Thieves,ban,Abyss
+VCT 2026: Americas Stage 2,Playoffs,Grand Final,100 Thieves vs LOUD,100 Thieves,ban,Lotus
+VCT 2026: Americas Stage 2,Playoffs,Grand Final,100 Thieves vs LOUD,100 Thieves,pick,Split
+VCT 2026: Americas Stage 2,Playoffs,Grand Final,100 Thieves vs LOUD,LOUD,pick,Sunset
+VCT 2026: Americas Stage 2,Playoffs,Grand Final,100 Thieves vs LOUD,100 Thieves,pick,Ascent
+VCT 2026: Americas Stage 2,Playoffs,Grand Final,100 Thieves vs LOUD,LOUD,pick,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Gen.G vs ZETA DIVISION,ZETA DIVISION,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Gen.G vs ZETA DIVISION,Gen.G,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Gen.G vs ZETA DIVISION,ZETA DIVISION,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Gen.G vs ZETA DIVISION,Gen.G,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Gen.G vs ZETA DIVISION,ZETA DIVISION,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Gen.G vs ZETA DIVISION,Gen.G,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Team Secret vs VARREL,VARREL,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Team Secret vs VARREL,Team Secret,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Team Secret vs VARREL,VARREL,pick,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Team Secret vs VARREL,Team Secret,pick,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Team Secret vs VARREL,VARREL,ban,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Team Secret vs VARREL,Team Secret,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,FULL SENSE vs Nongshim RedForce,FULL SENSE,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,FULL SENSE vs Nongshim RedForce,Nongshim RedForce,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,FULL SENSE vs Nongshim RedForce,FULL SENSE,pick,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,FULL SENSE vs Nongshim RedForce,Nongshim RedForce,pick,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,FULL SENSE vs Nongshim RedForce,FULL SENSE,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,FULL SENSE vs Nongshim RedForce,Nongshim RedForce,ban,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs DetonatioN FocusMe,KIWOOM DRX,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs DetonatioN FocusMe,KIWOOM DRX,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs DetonatioN FocusMe,KIWOOM DRX,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Rex Regum Qeon,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Global Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Rex Regum Qeon,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Global Esports,pick,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Rex Regum Qeon,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Rex Regum Qeon vs Global Esports,Global Esports,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Paper Rex vs T1,Paper Rex,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Paper Rex vs T1,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Paper Rex vs T1,Paper Rex,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Paper Rex vs T1,T1,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Paper Rex vs T1,Paper Rex,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Paper Rex vs T1,T1,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Nongshim RedForce vs Gen.G,Nongshim RedForce,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Nongshim RedForce vs Gen.G,Gen.G,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Nongshim RedForce vs Gen.G,Nongshim RedForce,pick,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Nongshim RedForce vs Gen.G,Gen.G,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Nongshim RedForce vs Gen.G,Nongshim RedForce,ban,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,Nongshim RedForce vs Gen.G,Gen.G,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Team Secret,KIWOOM DRX,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Team Secret,Team Secret,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Team Secret,KIWOOM DRX,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Team Secret,Team Secret,pick,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Team Secret,KIWOOM DRX,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 1,KIWOOM DRX vs Team Secret,Team Secret,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Global Esports vs FULL SENSE,FULL SENSE,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Global Esports vs FULL SENSE,Global Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Global Esports vs FULL SENSE,FULL SENSE,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Global Esports vs FULL SENSE,Global Esports,pick,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Global Esports vs FULL SENSE,FULL SENSE,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Global Esports vs FULL SENSE,Global Esports,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,T1 vs VARREL,VARREL,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,T1 vs VARREL,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,T1 vs VARREL,VARREL,pick,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,T1 vs VARREL,T1,pick,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,T1 vs VARREL,VARREL,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,T1 vs VARREL,T1,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs ZETA DIVISION,Rex Regum Qeon,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs ZETA DIVISION,ZETA DIVISION,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs ZETA DIVISION,Rex Regum Qeon,pick,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs ZETA DIVISION,ZETA DIVISION,pick,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs ZETA DIVISION,Rex Regum Qeon,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Rex Regum Qeon vs ZETA DIVISION,ZETA DIVISION,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,DetonatioN FocusMe vs Paper Rex,Paper Rex,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,DetonatioN FocusMe vs Paper Rex,DetonatioN FocusMe,ban,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,DetonatioN FocusMe vs Paper Rex,Paper Rex,pick,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,DetonatioN FocusMe vs Paper Rex,DetonatioN FocusMe,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,DetonatioN FocusMe vs Paper Rex,Paper Rex,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,DetonatioN FocusMe vs Paper Rex,DetonatioN FocusMe,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Nongshim RedForce vs Global Esports,Global Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Nongshim RedForce vs Global Esports,Nongshim RedForce,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Nongshim RedForce vs Global Esports,Global Esports,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Nongshim RedForce vs Global Esports,Nongshim RedForce,pick,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Nongshim RedForce vs Global Esports,Global Esports,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Nongshim RedForce vs Global Esports,Nongshim RedForce,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Team Secret vs T1,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Team Secret vs T1,Team Secret,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Team Secret vs T1,T1,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Team Secret vs T1,Team Secret,pick,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Team Secret vs T1,T1,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Team Secret vs T1,Team Secret,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Paper Rex vs KIWOOM DRX,Paper Rex,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Paper Rex vs KIWOOM DRX,KIWOOM DRX,ban,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Paper Rex vs KIWOOM DRX,Paper Rex,pick,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Paper Rex vs KIWOOM DRX,KIWOOM DRX,pick,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Paper Rex vs KIWOOM DRX,Paper Rex,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Paper Rex vs KIWOOM DRX,KIWOOM DRX,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Gen.G vs Rex Regum Qeon,Rex Regum Qeon,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Gen.G vs Rex Regum Qeon,Gen.G,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Gen.G vs Rex Regum Qeon,Rex Regum Qeon,pick,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Gen.G vs Rex Regum Qeon,Gen.G,pick,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Gen.G vs Rex Regum Qeon,Rex Regum Qeon,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 2,Gen.G vs Rex Regum Qeon,Gen.G,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs DetonatioN FocusMe,VARREL,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs DetonatioN FocusMe,VARREL,pick,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs DetonatioN FocusMe,VARREL,ban,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs ZETA DIVISION,ZETA DIVISION,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs ZETA DIVISION,FULL SENSE,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs ZETA DIVISION,ZETA DIVISION,pick,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs ZETA DIVISION,FULL SENSE,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs ZETA DIVISION,ZETA DIVISION,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs ZETA DIVISION,FULL SENSE,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Team Secret vs Paper Rex,Paper Rex,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Team Secret vs Paper Rex,Team Secret,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Team Secret vs Paper Rex,Paper Rex,pick,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Team Secret vs Paper Rex,Team Secret,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Team Secret vs Paper Rex,Paper Rex,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Team Secret vs Paper Rex,Team Secret,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Global Esports vs Gen.G,Global Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Global Esports vs Gen.G,Gen.G,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Global Esports vs Gen.G,Global Esports,pick,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Global Esports vs Gen.G,Gen.G,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Global Esports vs Gen.G,Global Esports,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,Global Esports vs Gen.G,Gen.G,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,T1 vs DetonatioN FocusMe,T1,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,T1 vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,T1 vs DetonatioN FocusMe,T1,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,T1 vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,T1 vs DetonatioN FocusMe,T1,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,T1 vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs Rex Regum Qeon,FULL SENSE,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs Rex Regum Qeon,Rex Regum Qeon,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs Rex Regum Qeon,FULL SENSE,pick,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs Rex Regum Qeon,Rex Regum Qeon,pick,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs Rex Regum Qeon,FULL SENSE,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,FULL SENSE vs Rex Regum Qeon,Rex Regum Qeon,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs KIWOOM DRX,VARREL,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs KIWOOM DRX,KIWOOM DRX,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs KIWOOM DRX,VARREL,pick,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs KIWOOM DRX,KIWOOM DRX,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs KIWOOM DRX,VARREL,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,VARREL vs KIWOOM DRX,KIWOOM DRX,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,ZETA DIVISION vs Nongshim RedForce,ZETA DIVISION,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,ZETA DIVISION vs Nongshim RedForce,Nongshim RedForce,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,ZETA DIVISION vs Nongshim RedForce,ZETA DIVISION,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,ZETA DIVISION vs Nongshim RedForce,Nongshim RedForce,pick,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,ZETA DIVISION vs Nongshim RedForce,ZETA DIVISION,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 3,ZETA DIVISION vs Nongshim RedForce,Nongshim RedForce,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Team Secret vs DetonatioN FocusMe,Team Secret,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Team Secret vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Team Secret vs DetonatioN FocusMe,Team Secret,pick,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Team Secret vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Team Secret vs DetonatioN FocusMe,Team Secret,ban,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Team Secret vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Gen.G vs FULL SENSE,Gen.G,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Gen.G vs FULL SENSE,FULL SENSE,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Gen.G vs FULL SENSE,Gen.G,pick,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Gen.G vs FULL SENSE,FULL SENSE,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Gen.G vs FULL SENSE,Gen.G,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Gen.G vs FULL SENSE,FULL SENSE,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs T1,KIWOOM DRX,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs T1,T1,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs T1,KIWOOM DRX,pick,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs T1,T1,pick,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs T1,KIWOOM DRX,ban,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,KIWOOM DRX vs T1,T1,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Global Esports vs ZETA DIVISION,Global Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Global Esports vs ZETA DIVISION,ZETA DIVISION,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Global Esports vs ZETA DIVISION,Global Esports,pick,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Global Esports vs ZETA DIVISION,ZETA DIVISION,pick,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Global Esports vs ZETA DIVISION,Global Esports,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Global Esports vs ZETA DIVISION,ZETA DIVISION,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,VARREL vs Paper Rex,VARREL,ban,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,VARREL vs Paper Rex,Paper Rex,ban,Haven
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,VARREL vs Paper Rex,VARREL,pick,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,VARREL vs Paper Rex,Paper Rex,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,VARREL vs Paper Rex,VARREL,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,VARREL vs Paper Rex,Paper Rex,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Nongshim RedForce vs Rex Regum Qeon,Nongshim RedForce,ban,Ascent
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Nongshim RedForce vs Rex Regum Qeon,Rex Regum Qeon,ban,Split
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Nongshim RedForce vs Rex Regum Qeon,Nongshim RedForce,pick,Breeze
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Nongshim RedForce vs Rex Regum Qeon,Rex Regum Qeon,pick,Sunset
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Nongshim RedForce vs Rex Regum Qeon,Nongshim RedForce,ban,Summit
+VCT 2026: Pacific Stage 2,Group Stage,Week 4,Nongshim RedForce vs Rex Regum Qeon,Rex Regum Qeon,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,KIWOOM DRX,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,ONSIDE GAMING,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,KIWOOM DRX,pick,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,ONSIDE GAMING,pick,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,KIWOOM DRX,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,KIWOOM DRX vs ONSIDE GAMING,ONSIDE GAMING,ban,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Rex Regum Qeon vs Sharper Esports,Rex Regum Qeon,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Rex Regum Qeon vs Sharper Esports,Sharper Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Rex Regum Qeon vs Sharper Esports,Rex Regum Qeon,pick,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Rex Regum Qeon vs Sharper Esports,Sharper Esports,pick,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Rex Regum Qeon vs Sharper Esports,Rex Regum Qeon,ban,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Rex Regum Qeon vs Sharper Esports,Sharper Esports,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,FULL SENSE vs QT DIG∞,FULL SENSE,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,FULL SENSE vs QT DIG∞,QT DIG∞,ban,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,FULL SENSE vs QT DIG∞,FULL SENSE,pick,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,FULL SENSE vs QT DIG∞,QT DIG∞,pick,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,FULL SENSE vs QT DIG∞,FULL SENSE,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,FULL SENSE vs QT DIG∞,QT DIG∞,ban,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Team Secret vs Xipto Esports,Team Secret,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Team Secret vs Xipto Esports,Xipto Esports,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Team Secret vs Xipto Esports,Team Secret,pick,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Team Secret vs Xipto Esports,Xipto Esports,pick,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Team Secret vs Xipto Esports,Team Secret,ban,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Round 1,Team Secret vs Xipto Esports,Xipto Esports,ban,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,KIWOOM DRX,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,ZETA DIVISION,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,KIWOOM DRX,pick,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,ZETA DIVISION,pick,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,KIWOOM DRX,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,ZETA DIVISION vs KIWOOM DRX,ZETA DIVISION,ban,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,Sharper Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,DetonatioN FocusMe,ban,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,Sharper Esports,pick,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,DetonatioN FocusMe,pick,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,Sharper Esports,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,DetonatioN FocusMe vs Sharper Esports,DetonatioN FocusMe,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,T1 vs FULL SENSE,T1,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,T1 vs FULL SENSE,FULL SENSE,ban,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,T1 vs FULL SENSE,T1,pick,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,T1 vs FULL SENSE,FULL SENSE,pick,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,T1 vs FULL SENSE,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,T1 vs FULL SENSE,FULL SENSE,ban,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,Nongshim RedForce vs Team Secret,Team Secret,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,Nongshim RedForce vs Team Secret,Nongshim RedForce,ban,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,Nongshim RedForce vs Team Secret,Team Secret,pick,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,Nongshim RedForce vs Team Secret,Nongshim RedForce,pick,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,Nongshim RedForce vs Team Secret,Team Secret,ban,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Quarterfinals,Nongshim RedForce vs Team Secret,Nongshim RedForce,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,Team Secret vs ONSIDE GAMING,Team Secret,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,Team Secret vs ONSIDE GAMING,ONSIDE GAMING,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,Team Secret vs ONSIDE GAMING,Team Secret,pick,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,Team Secret vs ONSIDE GAMING,ONSIDE GAMING,pick,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,Team Secret vs ONSIDE GAMING,Team Secret,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,Team Secret vs ONSIDE GAMING,ONSIDE GAMING,ban,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,FULL SENSE vs Rex Regum Qeon,FULL SENSE,ban,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,FULL SENSE vs Rex Regum Qeon,Rex Regum Qeon,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,FULL SENSE vs Rex Regum Qeon,FULL SENSE,pick,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,FULL SENSE vs Rex Regum Qeon,Rex Regum Qeon,pick,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,FULL SENSE vs Rex Regum Qeon,FULL SENSE,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,FULL SENSE vs Rex Regum Qeon,Rex Regum Qeon,ban,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,DetonatioN FocusMe,ban,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,QT DIG∞,ban,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,DetonatioN FocusMe,pick,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,QT DIG∞,pick,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,DetonatioN FocusMe,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,DetonatioN FocusMe vs QT DIG∞,QT DIG∞,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,ZETA DIVISION vs Xipto Esports,Xipto Esports,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,ZETA DIVISION vs Xipto Esports,ZETA DIVISION,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,ZETA DIVISION vs Xipto Esports,Xipto Esports,pick,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,ZETA DIVISION vs Xipto Esports,ZETA DIVISION,pick,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,ZETA DIVISION vs Xipto Esports,Xipto Esports,ban,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 1,ZETA DIVISION vs Xipto Esports,ZETA DIVISION,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,KIWOOM DRX vs Sharper Esports,KIWOOM DRX,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,KIWOOM DRX vs Sharper Esports,Sharper Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,KIWOOM DRX vs Sharper Esports,KIWOOM DRX,pick,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,KIWOOM DRX vs Sharper Esports,Sharper Esports,pick,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,KIWOOM DRX vs Sharper Esports,KIWOOM DRX,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,KIWOOM DRX vs Sharper Esports,Sharper Esports,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,T1 vs Nongshim RedForce,T1,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,T1 vs Nongshim RedForce,Nongshim RedForce,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,T1 vs Nongshim RedForce,T1,pick,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,T1 vs Nongshim RedForce,Nongshim RedForce,pick,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,T1 vs Nongshim RedForce,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Upper Semifinals,T1 vs Nongshim RedForce,Nongshim RedForce,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,ONSIDE GAMING vs FULL SENSE,FULL SENSE,ban,Breeze
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,ONSIDE GAMING vs FULL SENSE,ONSIDE GAMING,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,ONSIDE GAMING vs FULL SENSE,FULL SENSE,pick,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,ONSIDE GAMING vs FULL SENSE,ONSIDE GAMING,pick,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,ONSIDE GAMING vs FULL SENSE,FULL SENSE,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,ONSIDE GAMING vs FULL SENSE,ONSIDE GAMING,ban,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,DetonatioN FocusMe,ban,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,ZETA DIVISION,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,DetonatioN FocusMe,pick,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,ZETA DIVISION,pick,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,DetonatioN FocusMe,ban,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 2,DetonatioN FocusMe vs ZETA DIVISION,ZETA DIVISION,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,Sharper Esports vs ONSIDE GAMING,Sharper Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,Sharper Esports vs ONSIDE GAMING,ONSIDE GAMING,ban,Summit
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,Sharper Esports vs ONSIDE GAMING,Sharper Esports,pick,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,Sharper Esports vs ONSIDE GAMING,ONSIDE GAMING,pick,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,Sharper Esports vs ONSIDE GAMING,Sharper Esports,ban,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,Sharper Esports vs ONSIDE GAMING,ONSIDE GAMING,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,T1 vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Lotus
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,T1 vs DetonatioN FocusMe,T1,ban,Split
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,T1 vs DetonatioN FocusMe,DetonatioN FocusMe,pick,Ascent
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,T1 vs DetonatioN FocusMe,T1,pick,Haven
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,T1 vs DetonatioN FocusMe,DetonatioN FocusMe,ban,Sunset
+VCT 2026: Pacific Stage 2,Play-Ins,Lower Round 3,T1 vs DetonatioN FocusMe,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Paper Rex vs Nongshim RedForce,Nongshim RedForce,ban,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Paper Rex vs Nongshim RedForce,Paper Rex,ban,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Paper Rex vs Nongshim RedForce,Nongshim RedForce,pick,Abyss
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Paper Rex vs Nongshim RedForce,Paper Rex,pick,Split
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Paper Rex vs Nongshim RedForce,Nongshim RedForce,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Paper Rex vs Nongshim RedForce,Paper Rex,ban,Sunset
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Global Esports vs KIWOOM DRX,KIWOOM DRX,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Global Esports vs KIWOOM DRX,Global Esports,ban,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Global Esports vs KIWOOM DRX,KIWOOM DRX,pick,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Global Esports vs KIWOOM DRX,Global Esports,pick,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Global Esports vs KIWOOM DRX,KIWOOM DRX,ban,Split
+VCT 2026: Pacific Stage 2,Playoffs,Upper Round 1,Global Esports vs KIWOOM DRX,Global Esports,ban,Sunset
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,Gen.G vs Nongshim RedForce,Nongshim RedForce,ban,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,Gen.G vs Nongshim RedForce,Gen.G,ban,Split
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,Gen.G vs Nongshim RedForce,Nongshim RedForce,pick,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,Gen.G vs Nongshim RedForce,Gen.G,pick,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,Gen.G vs Nongshim RedForce,Nongshim RedForce,ban,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,Gen.G vs Nongshim RedForce,Gen.G,ban,Abyss
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,VARREL vs Global Esports,VARREL,ban,Abyss
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,VARREL vs Global Esports,Global Esports,ban,Sunset
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,VARREL vs Global Esports,VARREL,pick,Split
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,VARREL vs Global Esports,Global Esports,pick,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,VARREL vs Global Esports,VARREL,ban,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Upper Semifinals,VARREL vs Global Esports,Global Esports,ban,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,Paper Rex vs ONSIDE GAMING,ONSIDE GAMING,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,Paper Rex vs ONSIDE GAMING,Paper Rex,ban,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,Paper Rex vs ONSIDE GAMING,ONSIDE GAMING,pick,Abyss
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,Paper Rex vs ONSIDE GAMING,Paper Rex,pick,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,Paper Rex vs ONSIDE GAMING,ONSIDE GAMING,ban,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,Paper Rex vs ONSIDE GAMING,Paper Rex,ban,Sunset
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,KIWOOM DRX vs T1,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,KIWOOM DRX vs T1,KIWOOM DRX,ban,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,KIWOOM DRX vs T1,T1,pick,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,KIWOOM DRX vs T1,KIWOOM DRX,pick,Abyss
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,KIWOOM DRX vs T1,T1,ban,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 1,KIWOOM DRX vs T1,KIWOOM DRX,ban,Split
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,VARREL vs Paper Rex,Paper Rex,ban,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,VARREL vs Paper Rex,VARREL,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,VARREL vs Paper Rex,Paper Rex,pick,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,VARREL vs Paper Rex,VARREL,pick,Split
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,VARREL vs Paper Rex,Paper Rex,ban,Abyss
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,VARREL vs Paper Rex,VARREL,ban,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,Gen.G vs T1,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,Gen.G vs T1,Gen.G,ban,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,Gen.G vs T1,T1,pick,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,Gen.G vs T1,Gen.G,pick,Split
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,Gen.G vs T1,T1,ban,Sunset
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 2,Gen.G vs T1,Gen.G,ban,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Upper Final,Nongshim RedForce vs Global Esports,Nongshim RedForce,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Upper Final,Nongshim RedForce vs Global Esports,Global Esports,ban,Sunset
+VCT 2026: Pacific Stage 2,Playoffs,Upper Final,Nongshim RedForce vs Global Esports,Nongshim RedForce,pick,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Upper Final,Nongshim RedForce vs Global Esports,Global Esports,pick,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Upper Final,Nongshim RedForce vs Global Esports,Nongshim RedForce,ban,Split
+VCT 2026: Pacific Stage 2,Playoffs,Upper Final,Nongshim RedForce vs Global Esports,Global Esports,ban,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 3,VARREL vs T1,VARREL,ban,Abyss
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 3,VARREL vs T1,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 3,VARREL vs T1,VARREL,pick,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 3,VARREL vs T1,T1,pick,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 3,VARREL vs T1,VARREL,ban,Split
+VCT 2026: Pacific Stage 2,Playoffs,Lower Round 3,VARREL vs T1,T1,ban,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Lower Final,Global Esports vs T1,Global Esports,ban,Abyss
+VCT 2026: Pacific Stage 2,Playoffs,Lower Final,Global Esports vs T1,T1,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Lower Final,Global Esports vs T1,Global Esports,pick,Split
+VCT 2026: Pacific Stage 2,Playoffs,Lower Final,Global Esports vs T1,T1,pick,Lotus
+VCT 2026: Pacific Stage 2,Playoffs,Lower Final,Global Esports vs T1,Global Esports,pick,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Lower Final,Global Esports vs T1,T1,pick,Haven
+VCT 2026: Pacific Stage 2,Playoffs,Grand Final,Nongshim RedForce vs Global Esports,Nongshim RedForce,ban,Summit
+VCT 2026: Pacific Stage 2,Playoffs,Grand Final,Nongshim RedForce vs Global Esports,Nongshim RedForce,ban,Ascent
+VCT 2026: Pacific Stage 2,Playoffs,Grand Final,Nongshim RedForce vs Global Esports,Nongshim RedForce,pick,Sunset
+VCT 2026: Pacific Stage 2,Playoffs,Grand Final,Nongshim RedForce vs Global Esports,Global Esports,pick,Split
+VCT 2026: Pacific Stage 2,Playoffs,Grand Final,Nongshim RedForce vs Global Esports,Nongshim RedForce,pick,Abyss
+VCT 2026: Pacific Stage 2,Playoffs,Grand Final,Nongshim RedForce vs Global Esports,Global Esports,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FUT Esports vs Natus Vincere,Natus Vincere,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FUT Esports vs Natus Vincere,FUT Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FUT Esports vs Natus Vincere,Natus Vincere,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FUT Esports vs Natus Vincere,FUT Esports,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FUT Esports vs Natus Vincere,Natus Vincere,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FUT Esports vs Natus Vincere,FUT Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Liquid vs Eternal Fire,Team Liquid,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Liquid vs Eternal Fire,Eternal Fire,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Liquid vs Eternal Fire,Team Liquid,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Liquid vs Eternal Fire,Eternal Fire,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Liquid vs Eternal Fire,Team Liquid,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Liquid vs Eternal Fire,Eternal Fire,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FNATIC vs GIANTX,GIANTX,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FNATIC vs GIANTX,FNATIC,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FNATIC vs GIANTX,GIANTX,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FNATIC vs GIANTX,FNATIC,pick,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FNATIC vs GIANTX,GIANTX,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,FNATIC vs GIANTX,FNATIC,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,PCIFIC Esports vs Gentle Mates,PCIFIC Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,PCIFIC Esports vs Gentle Mates,Gentle Mates,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,PCIFIC Esports vs Gentle Mates,PCIFIC Esports,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,PCIFIC Esports vs Gentle Mates,Gentle Mates,pick,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,PCIFIC Esports vs Gentle Mates,PCIFIC Esports,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,PCIFIC Esports vs Gentle Mates,Gentle Mates,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Karmine Corp vs Eternal Fire,Karmine Corp,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Karmine Corp vs Eternal Fire,Eternal Fire,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Karmine Corp vs Eternal Fire,Karmine Corp,pick,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Karmine Corp vs Eternal Fire,Eternal Fire,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Karmine Corp vs Eternal Fire,Karmine Corp,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Karmine Corp vs Eternal Fire,Eternal Fire,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs Natus Vincere,Natus Vincere,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs Natus Vincere,Team Vitality,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs Natus Vincere,Natus Vincere,pick,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs Natus Vincere,Team Vitality,pick,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs Natus Vincere,Natus Vincere,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs Natus Vincere,Team Vitality,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Gentle Mates vs FUT Esports,Gentle Mates,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Gentle Mates vs FUT Esports,FUT Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Gentle Mates vs FUT Esports,Gentle Mates,pick,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Gentle Mates vs FUT Esports,FUT Esports,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Gentle Mates vs FUT Esports,Gentle Mates,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Gentle Mates vs FUT Esports,FUT Esports,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Heretics vs Team Liquid,Team Liquid,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Heretics vs Team Liquid,Team Heretics,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Heretics vs Team Liquid,Team Liquid,pick,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Heretics vs Team Liquid,Team Heretics,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Heretics vs Team Liquid,Team Liquid,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Heretics vs Team Liquid,Team Heretics,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,GIANTX vs Karmine Corp,Karmine Corp,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,GIANTX vs Karmine Corp,GIANTX,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,GIANTX vs Karmine Corp,Karmine Corp,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,GIANTX vs Karmine Corp,GIANTX,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,GIANTX vs Karmine Corp,Karmine Corp,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,GIANTX vs Karmine Corp,GIANTX,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs BBL Esports,BBL Esports,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs BBL Esports,Team Vitality,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs BBL Esports,BBL Esports,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs BBL Esports,Team Vitality,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs BBL Esports,BBL Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 1,Team Vitality vs BBL Esports,Team Vitality,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs PCIFIC Esports,PCIFIC Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs PCIFIC Esports,FUT Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs PCIFIC Esports,PCIFIC Esports,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs PCIFIC Esports,FUT Esports,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs PCIFIC Esports,PCIFIC Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs PCIFIC Esports,FUT Esports,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FNATIC vs Karmine Corp,Karmine Corp,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FNATIC vs Karmine Corp,FNATIC,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FNATIC vs Karmine Corp,Karmine Corp,pick,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FNATIC vs Karmine Corp,FNATIC,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FNATIC vs Karmine Corp,Karmine Corp,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FNATIC vs Karmine Corp,FNATIC,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs Team Heretics,Eternal Fire,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs Team Heretics,Team Heretics,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs Team Heretics,Eternal Fire,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs Team Heretics,Team Heretics,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs Team Heretics,Eternal Fire,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs Team Heretics,Team Heretics,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Gentle Mates vs Natus Vincere,Natus Vincere,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Gentle Mates vs Natus Vincere,Gentle Mates,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Gentle Mates vs Natus Vincere,Natus Vincere,pick,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Gentle Mates vs Natus Vincere,Gentle Mates,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Gentle Mates vs Natus Vincere,Natus Vincere,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Gentle Mates vs Natus Vincere,Gentle Mates,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs BBL Esports,BBL Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs BBL Esports,FUT Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs BBL Esports,BBL Esports,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs BBL Esports,FUT Esports,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs BBL Esports,BBL Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,FUT Esports vs BBL Esports,FUT Esports,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Liquid vs FNATIC,Team Liquid,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Liquid vs FNATIC,FNATIC,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Liquid vs FNATIC,Team Liquid,pick,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Liquid vs FNATIC,FNATIC,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Liquid vs FNATIC,Team Liquid,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Liquid vs FNATIC,FNATIC,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,PCIFIC Esports vs Team Vitality,Team Vitality,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,PCIFIC Esports vs Team Vitality,PCIFIC Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,PCIFIC Esports vs Team Vitality,Team Vitality,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,PCIFIC Esports vs Team Vitality,PCIFIC Esports,pick,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,PCIFIC Esports vs Team Vitality,Team Vitality,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,PCIFIC Esports vs Team Vitality,PCIFIC Esports,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs GIANTX,GIANTX,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs GIANTX,Eternal Fire,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs GIANTX,GIANTX,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs GIANTX,Eternal Fire,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs GIANTX,GIANTX,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Eternal Fire vs GIANTX,Eternal Fire,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,BBL Esports vs Natus Vincere,BBL Esports,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,BBL Esports vs Natus Vincere,Natus Vincere,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,BBL Esports vs Natus Vincere,BBL Esports,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,BBL Esports vs Natus Vincere,Natus Vincere,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,BBL Esports vs Natus Vincere,BBL Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,BBL Esports vs Natus Vincere,Natus Vincere,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Heretics vs Karmine Corp,Karmine Corp,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Heretics vs Karmine Corp,Team Heretics,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Heretics vs Karmine Corp,Karmine Corp,pick,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Heretics vs Karmine Corp,Team Heretics,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Heretics vs Karmine Corp,Karmine Corp,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 2,Team Heretics vs Karmine Corp,Team Heretics,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Liquid,Team Liquid,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Liquid,GIANTX,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Liquid,Team Liquid,pick,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Liquid,GIANTX,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Liquid,Team Liquid,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Liquid,GIANTX,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Gentle Mates vs Team Vitality,Gentle Mates,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Gentle Mates vs Team Vitality,Team Vitality,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Gentle Mates vs Team Vitality,Gentle Mates,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Gentle Mates vs Team Vitality,Team Vitality,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Gentle Mates vs Team Vitality,Gentle Mates,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Gentle Mates vs Team Vitality,Team Vitality,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Natus Vincere vs PCIFIC Esports,Natus Vincere,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Natus Vincere vs PCIFIC Esports,PCIFIC Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Natus Vincere vs PCIFIC Esports,Natus Vincere,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Natus Vincere vs PCIFIC Esports,PCIFIC Esports,pick,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Natus Vincere vs PCIFIC Esports,Natus Vincere,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Natus Vincere vs PCIFIC Esports,PCIFIC Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Eternal Fire vs FNATIC,Eternal Fire,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Eternal Fire vs FNATIC,FNATIC,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Eternal Fire vs FNATIC,Eternal Fire,pick,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Eternal Fire vs FNATIC,FNATIC,pick,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Eternal Fire vs FNATIC,Eternal Fire,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Eternal Fire vs FNATIC,FNATIC,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs Gentle Mates,BBL Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs Gentle Mates,Gentle Mates,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs Gentle Mates,BBL Esports,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs Gentle Mates,Gentle Mates,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs Gentle Mates,BBL Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs Gentle Mates,Gentle Mates,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Heretics,Team Heretics,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Heretics,GIANTX,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Heretics,Team Heretics,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Heretics,GIANTX,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Heretics,Team Heretics,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,GIANTX vs Team Heretics,GIANTX,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FUT Esports vs Team Vitality,Team Vitality,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FUT Esports vs Team Vitality,FUT Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FUT Esports vs Team Vitality,Team Vitality,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FUT Esports vs Team Vitality,FUT Esports,pick,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FUT Esports vs Team Vitality,Team Vitality,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FUT Esports vs Team Vitality,FUT Esports,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Karmine Corp vs Team Liquid,Karmine Corp,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Karmine Corp vs Team Liquid,Team Liquid,ban,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Karmine Corp vs Team Liquid,Karmine Corp,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Karmine Corp vs Team Liquid,Team Liquid,pick,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Karmine Corp vs Team Liquid,Karmine Corp,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,Karmine Corp vs Team Liquid,Team Liquid,ban,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs PCIFIC Esports,BBL Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs PCIFIC Esports,PCIFIC Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs PCIFIC Esports,BBL Esports,pick,Sunset
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs PCIFIC Esports,PCIFIC Esports,pick,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs PCIFIC Esports,BBL Esports,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,BBL Esports vs PCIFIC Esports,PCIFIC Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FNATIC vs Team Heretics,FNATIC,ban,Haven
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FNATIC vs Team Heretics,Team Heretics,ban,Split
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FNATIC vs Team Heretics,FNATIC,pick,Summit
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FNATIC vs Team Heretics,Team Heretics,pick,Ascent
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FNATIC vs Team Heretics,FNATIC,ban,Lotus
+VCT 2026: EMEA Stage 2,Group Stage,Week 3,FNATIC vs Team Heretics,Team Heretics,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,GIANTX vs Eintracht Frankfurt,Eintracht Frankfurt,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,GIANTX vs Eintracht Frankfurt,GIANTX,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,GIANTX vs Eintracht Frankfurt,Eintracht Frankfurt,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,GIANTX vs Eintracht Frankfurt,GIANTX,pick,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,GIANTX vs Eintracht Frankfurt,Eintracht Frankfurt,ban,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,GIANTX vs Eintracht Frankfurt,GIANTX,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,Natus Vincere vs Joblife,Joblife,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,Natus Vincere vs Joblife,Natus Vincere,ban,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,Natus Vincere vs Joblife,Joblife,pick,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,Natus Vincere vs Joblife,Natus Vincere,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,Natus Vincere vs Joblife,Joblife,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,Natus Vincere vs Joblife,Natus Vincere,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,PCIFIC Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,Fire Flux Esports,ban,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,PCIFIC Esports,pick,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,Fire Flux Esports,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,PCIFIC Esports,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,PCIFIC Esports vs Fire Flux Esports,Fire Flux Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,FNATIC vs Enterprise Esports,Enterprise Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,FNATIC vs Enterprise Esports,FNATIC,ban,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,FNATIC vs Enterprise Esports,Enterprise Esports,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,FNATIC vs Enterprise Esports,FNATIC,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,FNATIC vs Enterprise Esports,Enterprise Esports,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Round 1,FNATIC vs Enterprise Esports,FNATIC,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,FUT Esports vs GIANTX,GIANTX,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,FUT Esports vs GIANTX,FUT Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,FUT Esports vs GIANTX,GIANTX,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,FUT Esports vs GIANTX,FUT Esports,pick,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,FUT Esports vs GIANTX,GIANTX,ban,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,FUT Esports vs GIANTX,FUT Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Eternal Fire vs Joblife,Joblife,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Eternal Fire vs Joblife,Eternal Fire,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Eternal Fire vs Joblife,Joblife,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Eternal Fire vs Joblife,Eternal Fire,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Eternal Fire vs Joblife,Joblife,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Eternal Fire vs Joblife,Eternal Fire,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,Fire Flux Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,Team Heretics,ban,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,Fire Flux Esports,pick,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,Team Heretics,pick,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,Fire Flux Esports,ban,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Team Heretics vs Fire Flux Esports,Team Heretics,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,Enterprise Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,Gentle Mates,ban,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,Enterprise Esports,pick,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,Gentle Mates,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,Enterprise Esports,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Quarterfinals,Gentle Mates vs Enterprise Esports,Gentle Mates,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,Eintracht Frankfurt,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,Gentle Mates,ban,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,Eintracht Frankfurt,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,Gentle Mates,pick,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,Eintracht Frankfurt,ban,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Gentle Mates vs Eintracht Frankfurt,Gentle Mates,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Team Heretics vs Natus Vincere,Natus Vincere,ban,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Team Heretics vs Natus Vincere,Team Heretics,ban,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Team Heretics vs Natus Vincere,Natus Vincere,pick,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Team Heretics vs Natus Vincere,Team Heretics,pick,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Team Heretics vs Natus Vincere,Natus Vincere,ban,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Team Heretics vs Natus Vincere,Team Heretics,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Joblife vs PCIFIC Esports,PCIFIC Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Joblife vs PCIFIC Esports,Joblife,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Joblife vs PCIFIC Esports,PCIFIC Esports,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Joblife vs PCIFIC Esports,Joblife,pick,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Joblife vs PCIFIC Esports,PCIFIC Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,Joblife vs PCIFIC Esports,Joblife,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,GIANTX vs FNATIC,FNATIC,ban,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,GIANTX vs FNATIC,GIANTX,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,GIANTX vs FNATIC,FNATIC,pick,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,GIANTX vs FNATIC,GIANTX,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,GIANTX vs FNATIC,FNATIC,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 1,GIANTX vs FNATIC,GIANTX,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Eintracht Frankfurt vs Team Heretics,Eintracht Frankfurt,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Eintracht Frankfurt vs Team Heretics,Team Heretics,ban,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Eintracht Frankfurt vs Team Heretics,Eintracht Frankfurt,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Eintracht Frankfurt vs Team Heretics,Team Heretics,pick,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Eintracht Frankfurt vs Team Heretics,Eintracht Frankfurt,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Eintracht Frankfurt vs Team Heretics,Team Heretics,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Joblife vs FNATIC,Joblife,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Joblife vs FNATIC,FNATIC,ban,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Joblife vs FNATIC,Joblife,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Joblife vs FNATIC,FNATIC,pick,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Joblife vs FNATIC,Joblife,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 2,Joblife vs FNATIC,FNATIC,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,Enterprise Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,Fire Flux Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,Enterprise Esports,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,Fire Flux Esports,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,Enterprise Esports,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,Fire Flux Esports vs Enterprise Esports,Fire Flux Esports,ban,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,FUT Esports vs Eternal Fire,Eternal Fire,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,FUT Esports vs Eternal Fire,FUT Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,FUT Esports vs Eternal Fire,Eternal Fire,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,FUT Esports vs Eternal Fire,FUT Esports,pick,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,FUT Esports vs Eternal Fire,Eternal Fire,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Upper Semifinals,FUT Esports vs Eternal Fire,FUT Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,Eintracht Frankfurt,ban,Summit
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,Eternal Fire,ban,Haven
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,Eintracht Frankfurt,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,Eternal Fire,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,Eintracht Frankfurt,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Eternal Fire vs Eintracht Frankfurt,Eternal Fire,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Fire Flux Esports vs Joblife,Fire Flux Esports,ban,Breeze
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Fire Flux Esports vs Joblife,Joblife,ban,Sunset
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Fire Flux Esports vs Joblife,Fire Flux Esports,pick,Split
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Fire Flux Esports vs Joblife,Joblife,pick,Lotus
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Fire Flux Esports vs Joblife,Fire Flux Esports,ban,Ascent
+VCT 2026: EMEA Stage 2,Play-Ins,Lower Round 3,Fire Flux Esports vs Joblife,Joblife,ban,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Vitality vs Enterprise Esports,Enterprise Esports,ban,Split
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Vitality vs Enterprise Esports,Team Vitality,ban,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Vitality vs Enterprise Esports,Enterprise Esports,pick,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Vitality vs Enterprise Esports,Team Vitality,pick,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Vitality vs Enterprise Esports,Enterprise Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Vitality vs Enterprise Esports,Team Vitality,ban,Ascent
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Liquid vs FUT Esports,FUT Esports,ban,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Liquid vs FUT Esports,Team Liquid,ban,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Liquid vs FUT Esports,FUT Esports,pick,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Liquid vs FUT Esports,Team Liquid,pick,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Liquid vs FUT Esports,FUT Esports,ban,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Upper Round 1,Team Liquid vs FUT Esports,Team Liquid,ban,Split
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,Karmine Corp vs Enterprise Esports,Karmine Corp,ban,Split
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,Karmine Corp vs Enterprise Esports,Enterprise Esports,ban,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,Karmine Corp vs Enterprise Esports,Karmine Corp,pick,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,Karmine Corp vs Enterprise Esports,Enterprise Esports,pick,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,Karmine Corp vs Enterprise Esports,Karmine Corp,ban,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,Karmine Corp vs Enterprise Esports,Enterprise Esports,ban,Ascent
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,BBL Esports vs FUT Esports,BBL Esports,ban,Split
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,BBL Esports vs FUT Esports,FUT Esports,ban,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,BBL Esports vs FUT Esports,BBL Esports,pick,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,BBL Esports vs FUT Esports,FUT Esports,pick,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,BBL Esports vs FUT Esports,BBL Esports,ban,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Upper Semifinals,BBL Esports vs FUT Esports,FUT Esports,ban,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Liquid vs Eintracht Frankfurt,Eintracht Frankfurt,ban,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Liquid vs Eintracht Frankfurt,Team Liquid,ban,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Liquid vs Eintracht Frankfurt,Eintracht Frankfurt,pick,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Liquid vs Eintracht Frankfurt,Team Liquid,pick,Split
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Liquid vs Eintracht Frankfurt,Eintracht Frankfurt,ban,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Liquid vs Eintracht Frankfurt,Team Liquid,ban,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Vitality vs Fire Flux Esports,Fire Flux Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Vitality vs Fire Flux Esports,Team Vitality,ban,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Vitality vs Fire Flux Esports,Fire Flux Esports,pick,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Vitality vs Fire Flux Esports,Team Vitality,pick,Ascent
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Vitality vs Fire Flux Esports,Fire Flux Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 1,Team Vitality vs Fire Flux Esports,Team Vitality,ban,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,Enterprise Esports vs Team Liquid,Enterprise Esports,ban,Split
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,Enterprise Esports vs Team Liquid,Team Liquid,ban,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,Enterprise Esports vs Team Liquid,Enterprise Esports,pick,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,Enterprise Esports vs Team Liquid,Team Liquid,pick,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,Enterprise Esports vs Team Liquid,Enterprise Esports,ban,Ascent
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,Enterprise Esports vs Team Liquid,Team Liquid,ban,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,BBL Esports vs Fire Flux Esports,Fire Flux Esports,ban,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,BBL Esports vs Fire Flux Esports,BBL Esports,ban,Split
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,BBL Esports vs Fire Flux Esports,Fire Flux Esports,pick,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,BBL Esports vs Fire Flux Esports,BBL Esports,pick,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,BBL Esports vs Fire Flux Esports,Fire Flux Esports,ban,Ascent
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 2,BBL Esports vs Fire Flux Esports,BBL Esports,ban,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Upper Final,FUT Esports vs Karmine Corp,Karmine Corp,ban,Split
+VCT 2026: EMEA Stage 2,Playoffs,Upper Final,FUT Esports vs Karmine Corp,FUT Esports,ban,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Upper Final,FUT Esports vs Karmine Corp,Karmine Corp,pick,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Upper Final,FUT Esports vs Karmine Corp,FUT Esports,pick,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Upper Final,FUT Esports vs Karmine Corp,Karmine Corp,ban,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Upper Final,FUT Esports vs Karmine Corp,FUT Esports,ban,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 3,Team Liquid vs Fire Flux Esports,Fire Flux Esports,ban,Ascent
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 3,Team Liquid vs Fire Flux Esports,Team Liquid,ban,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 3,Team Liquid vs Fire Flux Esports,Fire Flux Esports,pick,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 3,Team Liquid vs Fire Flux Esports,Team Liquid,pick,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 3,Team Liquid vs Fire Flux Esports,Fire Flux Esports,ban,Summit
+VCT 2026: EMEA Stage 2,Playoffs,Lower Round 3,Team Liquid vs Fire Flux Esports,Team Liquid,ban,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Lower Final,FUT Esports vs Team Liquid,Team Liquid,ban,Haven
+VCT 2026: EMEA Stage 2,Playoffs,Lower Final,FUT Esports vs Team Liquid,FUT Esports,ban,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Lower Final,FUT Esports vs Team Liquid,Team Liquid,pick,Split
+VCT 2026: EMEA Stage 2,Playoffs,Lower Final,FUT Esports vs Team Liquid,FUT Esports,pick,Ascent
+VCT 2026: EMEA Stage 2,Playoffs,Lower Final,FUT Esports vs Team Liquid,Team Liquid,pick,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Lower Final,FUT Esports vs Team Liquid,FUT Esports,pick,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Grand Final,Karmine Corp vs Team Liquid,Karmine Corp,ban,Split
+VCT 2026: EMEA Stage 2,Playoffs,Grand Final,Karmine Corp vs Team Liquid,Karmine Corp,ban,Abyss
+VCT 2026: EMEA Stage 2,Playoffs,Grand Final,Karmine Corp vs Team Liquid,Karmine Corp,pick,Sunset
+VCT 2026: EMEA Stage 2,Playoffs,Grand Final,Karmine Corp vs Team Liquid,Team Liquid,pick,Ascent
+VCT 2026: EMEA Stage 2,Playoffs,Grand Final,Karmine Corp vs Team Liquid,Karmine Corp,pick,Lotus
+VCT 2026: EMEA Stage 2,Playoffs,Grand Final,Karmine Corp vs Team Liquid,Team Liquid,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 1,Wolves Esports vs Titan Esports Club,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 1,Wolves Esports vs Titan Esports Club,Wolves Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 1,Wolves Esports vs Titan Esports Club,Titan Esports Club,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 1,Wolves Esports vs Titan Esports Club,Wolves Esports,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Week 1,Wolves Esports vs Titan Esports Club,Titan Esports Club,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 1,Wolves Esports vs Titan Esports Club,Wolves Esports,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,Dragon Ranger Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,Bilibili Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,Dragon Ranger Gaming,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,Bilibili Gaming,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,Dragon Ranger Gaming,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Bilibili Gaming,Bilibili Gaming,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 1,FunPlus Phoenix vs Trace Esports,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 1,FunPlus Phoenix vs Trace Esports,FunPlus Phoenix,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 1,FunPlus Phoenix vs Trace Esports,Trace Esports,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 1,FunPlus Phoenix vs Trace Esports,FunPlus Phoenix,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 1,FunPlus Phoenix vs Trace Esports,Trace Esports,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 1,FunPlus Phoenix vs Trace Esports,FunPlus Phoenix,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 1,JD Gaming vs TYLOO,TYLOO,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 1,JD Gaming vs TYLOO,JD Gaming,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 1,JD Gaming vs TYLOO,TYLOO,pick,Split
+VCT 2026: China Stage 2,Group Stage,Week 1,JD Gaming vs TYLOO,JD Gaming,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 1,JD Gaming vs TYLOO,TYLOO,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 1,JD Gaming vs TYLOO,JD Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Titan Esports Club,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Titan Esports Club,Dragon Ranger Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Titan Esports Club,Titan Esports Club,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Titan Esports Club,Dragon Ranger Gaming,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Titan Esports Club,Titan Esports Club,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 1,Dragon Ranger Gaming vs Titan Esports Club,Dragon Ranger Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 1,Bilibili Gaming vs Wolves Esports,Wolves Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 1,Bilibili Gaming vs Wolves Esports,Bilibili Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 1,Bilibili Gaming vs Wolves Esports,Wolves Esports,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 1,Bilibili Gaming vs Wolves Esports,Bilibili Gaming,pick,Split
+VCT 2026: China Stage 2,Group Stage,Week 1,Bilibili Gaming vs Wolves Esports,Wolves Esports,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 1,Bilibili Gaming vs Wolves Esports,Bilibili Gaming,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 1,Nova Esports vs FunPlus Phoenix,Nova Esports,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 1,Nova Esports vs FunPlus Phoenix,FunPlus Phoenix,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 1,Nova Esports vs FunPlus Phoenix,Nova Esports,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 1,Nova Esports vs FunPlus Phoenix,FunPlus Phoenix,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 1,Nova Esports vs FunPlus Phoenix,Nova Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 1,Nova Esports vs FunPlus Phoenix,FunPlus Phoenix,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 1,TYLOO vs Trace Esports,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 1,TYLOO vs Trace Esports,TYLOO,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 1,TYLOO vs Trace Esports,Trace Esports,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 1,TYLOO vs Trace Esports,TYLOO,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 1,TYLOO vs Trace Esports,Trace Esports,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 1,TYLOO vs Trace Esports,TYLOO,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,Wolves Esports vs All Gamers,All Gamers,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,Wolves Esports vs All Gamers,Wolves Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,Wolves Esports vs All Gamers,All Gamers,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,Wolves Esports vs All Gamers,Wolves Esports,pick,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,Wolves Esports vs All Gamers,All Gamers,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,Wolves Esports vs All Gamers,Wolves Esports,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Titan Esports Club,Xi Lai Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Titan Esports Club,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Titan Esports Club,Xi Lai Gaming,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Titan Esports Club,Titan Esports Club,pick,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Titan Esports Club,Xi Lai Gaming,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Titan Esports Club,Titan Esports Club,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,JD Gaming vs FunPlus Phoenix,JD Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,JD Gaming vs FunPlus Phoenix,FunPlus Phoenix,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,JD Gaming vs FunPlus Phoenix,JD Gaming,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,JD Gaming vs FunPlus Phoenix,FunPlus Phoenix,pick,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,JD Gaming vs FunPlus Phoenix,JD Gaming,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,JD Gaming vs FunPlus Phoenix,FunPlus Phoenix,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs TYLOO,EDward Gaming,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs TYLOO,TYLOO,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs TYLOO,EDward Gaming,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs TYLOO,TYLOO,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs TYLOO,EDward Gaming,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs TYLOO,TYLOO,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Bilibili Gaming,Bilibili Gaming,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Bilibili Gaming,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Bilibili Gaming,Bilibili Gaming,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Bilibili Gaming,All Gamers,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Bilibili Gaming,Bilibili Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Bilibili Gaming,All Gamers,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,Xi Lai Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,Xi Lai Gaming,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,Xi Lai Gaming,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,Xi Lai Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,Nova Esports vs JD Gaming,JD Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,Nova Esports vs JD Gaming,Nova Esports,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,Nova Esports vs JD Gaming,JD Gaming,pick,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,Nova Esports vs JD Gaming,Nova Esports,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,Nova Esports vs JD Gaming,JD Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,Nova Esports vs JD Gaming,Nova Esports,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,TYLOO vs FunPlus Phoenix,FunPlus Phoenix,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,TYLOO vs FunPlus Phoenix,TYLOO,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,TYLOO vs FunPlus Phoenix,FunPlus Phoenix,pick,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,TYLOO vs FunPlus Phoenix,TYLOO,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,TYLOO vs FunPlus Phoenix,FunPlus Phoenix,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,TYLOO vs FunPlus Phoenix,TYLOO,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs EDward Gaming,EDward Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs EDward Gaming,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs EDward Gaming,EDward Gaming,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs EDward Gaming,Trace Esports,pick,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs EDward Gaming,EDward Gaming,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs EDward Gaming,Trace Esports,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,Titan Esports Club vs Bilibili Gaming,Bilibili Gaming,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,Titan Esports Club vs Bilibili Gaming,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,Titan Esports Club vs Bilibili Gaming,Bilibili Gaming,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,Titan Esports Club vs Bilibili Gaming,Titan Esports Club,pick,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,Titan Esports Club vs Bilibili Gaming,Bilibili Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,Titan Esports Club vs Bilibili Gaming,Titan Esports Club,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Xi Lai Gaming,Xi Lai Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Xi Lai Gaming,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Xi Lai Gaming,Xi Lai Gaming,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Xi Lai Gaming,All Gamers,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Xi Lai Gaming,Xi Lai Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,All Gamers vs Xi Lai Gaming,All Gamers,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs Nova Esports,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs Nova Esports,Nova Esports,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs Nova Esports,Trace Esports,pick,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs Nova Esports,Nova Esports,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs Nova Esports,Trace Esports,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,Trace Esports vs Nova Esports,Nova Esports,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Dragon Ranger Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Wolves Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Dragon Ranger Gaming,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Wolves Esports,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Dragon Ranger Gaming,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Wolves Esports,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs JD Gaming,EDward Gaming,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs JD Gaming,JD Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs JD Gaming,EDward Gaming,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs JD Gaming,JD Gaming,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs JD Gaming,EDward Gaming,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 2,EDward Gaming vs JD Gaming,JD Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 3,Titan Esports Club vs All Gamers,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 3,Titan Esports Club vs All Gamers,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 3,Titan Esports Club vs All Gamers,All Gamers,pick,Split
+VCT 2026: China Stage 2,Group Stage,Week 3,Titan Esports Club vs All Gamers,Titan Esports Club,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 3,Titan Esports Club vs All Gamers,All Gamers,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 3,Titan Esports Club vs All Gamers,Titan Esports Club,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Xi Lai Gaming,Xi Lai Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Xi Lai Gaming,Bilibili Gaming,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Xi Lai Gaming,Xi Lai Gaming,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Xi Lai Gaming,Bilibili Gaming,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Xi Lai Gaming,Xi Lai Gaming,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 3,Bilibili Gaming vs Xi Lai Gaming,Bilibili Gaming,ban,Split
+VCT 2026: China Stage 2,Group Stage,Week 3,JD Gaming vs Trace Esports,JD Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 3,JD Gaming vs Trace Esports,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 3,JD Gaming vs Trace Esports,JD Gaming,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 3,JD Gaming vs Trace Esports,Trace Esports,pick,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 3,JD Gaming vs Trace Esports,JD Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 3,JD Gaming vs Trace Esports,Trace Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 3,EDward Gaming vs Nova Esports,EDward Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 3,EDward Gaming vs Nova Esports,Nova Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 3,EDward Gaming vs Nova Esports,EDward Gaming,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 3,EDward Gaming vs Nova Esports,Nova Esports,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 3,EDward Gaming vs Nova Esports,EDward Gaming,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 3,EDward Gaming vs Nova Esports,Nova Esports,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 3,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 3,Xi Lai Gaming vs Wolves Esports,Wolves Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 3,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 3,Xi Lai Gaming vs Wolves Esports,Wolves Esports,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 3,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 3,Xi Lai Gaming vs Wolves Esports,Wolves Esports,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 3,All Gamers vs Dragon Ranger Gaming,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 3,All Gamers vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 3,All Gamers vs Dragon Ranger Gaming,All Gamers,pick,Split
+VCT 2026: China Stage 2,Group Stage,Week 3,All Gamers vs Dragon Ranger Gaming,Dragon Ranger Gaming,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Week 3,All Gamers vs Dragon Ranger Gaming,All Gamers,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 3,All Gamers vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 3,TYLOO vs Nova Esports,TYLOO,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 3,TYLOO vs Nova Esports,Nova Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 3,TYLOO vs Nova Esports,TYLOO,pick,Split
+VCT 2026: China Stage 2,Group Stage,Week 3,TYLOO vs Nova Esports,Nova Esports,pick,Summit
+VCT 2026: China Stage 2,Group Stage,Week 3,TYLOO vs Nova Esports,TYLOO,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 3,TYLOO vs Nova Esports,Nova Esports,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Week 3,FunPlus Phoenix vs EDward Gaming,EDward Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Week 3,FunPlus Phoenix vs EDward Gaming,FunPlus Phoenix,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Week 3,FunPlus Phoenix vs EDward Gaming,EDward Gaming,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Week 3,FunPlus Phoenix vs EDward Gaming,FunPlus Phoenix,pick,Ascent
+VCT 2026: China Stage 2,Group Stage,Week 3,FunPlus Phoenix vs EDward Gaming,EDward Gaming,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Week 3,FunPlus Phoenix vs EDward Gaming,FunPlus Phoenix,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Seeding,Trace Esports vs Titan Esports Club,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Seeding,Trace Esports vs Titan Esports Club,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Seeding,Trace Esports vs Titan Esports Club,Titan Esports Club,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Seeding,Trace Esports vs Titan Esports Club,Trace Esports,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Seeding,Trace Esports vs Titan Esports Club,Titan Esports Club,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Seeding,Trace Esports vs Titan Esports Club,Trace Esports,ban,Split
+VCT 2026: China Stage 2,Group Stage,Seeding,EDward Gaming vs All Gamers,EDward Gaming,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Seeding,EDward Gaming vs All Gamers,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Seeding,EDward Gaming vs All Gamers,EDward Gaming,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Seeding,EDward Gaming vs All Gamers,All Gamers,pick,Haven
+VCT 2026: China Stage 2,Group Stage,Seeding,EDward Gaming vs All Gamers,EDward Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Seeding,EDward Gaming vs All Gamers,All Gamers,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Seeding,JD Gaming vs Dragon Ranger Gaming,JD Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Seeding,JD Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Seeding,JD Gaming vs Dragon Ranger Gaming,JD Gaming,pick,Split
+VCT 2026: China Stage 2,Group Stage,Seeding,JD Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Seeding,JD Gaming vs Dragon Ranger Gaming,JD Gaming,ban,Lotus
+VCT 2026: China Stage 2,Group Stage,Seeding,JD Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Seeding,TYLOO vs Xi Lai Gaming,Xi Lai Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Seeding,TYLOO vs Xi Lai Gaming,TYLOO,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Seeding,TYLOO vs Xi Lai Gaming,Xi Lai Gaming,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Seeding,TYLOO vs Xi Lai Gaming,TYLOO,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Seeding,TYLOO vs Xi Lai Gaming,Xi Lai Gaming,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Seeding,TYLOO vs Xi Lai Gaming,TYLOO,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Seeding,FunPlus Phoenix vs Wolves Esports,FunPlus Phoenix,ban,Haven
+VCT 2026: China Stage 2,Group Stage,Seeding,FunPlus Phoenix vs Wolves Esports,Wolves Esports,ban,Breeze
+VCT 2026: China Stage 2,Group Stage,Seeding,FunPlus Phoenix vs Wolves Esports,FunPlus Phoenix,pick,Sunset
+VCT 2026: China Stage 2,Group Stage,Seeding,FunPlus Phoenix vs Wolves Esports,Wolves Esports,pick,Lotus
+VCT 2026: China Stage 2,Group Stage,Seeding,FunPlus Phoenix vs Wolves Esports,FunPlus Phoenix,ban,Split
+VCT 2026: China Stage 2,Group Stage,Seeding,FunPlus Phoenix vs Wolves Esports,Wolves Esports,ban,Ascent
+VCT 2026: China Stage 2,Group Stage,Seeding,Nova Esports vs Bilibili Gaming,Bilibili Gaming,ban,Split
+VCT 2026: China Stage 2,Group Stage,Seeding,Nova Esports vs Bilibili Gaming,Nova Esports,ban,Summit
+VCT 2026: China Stage 2,Group Stage,Seeding,Nova Esports vs Bilibili Gaming,Bilibili Gaming,pick,Breeze
+VCT 2026: China Stage 2,Group Stage,Seeding,Nova Esports vs Bilibili Gaming,Nova Esports,pick,Ascent
+VCT 2026: China Stage 2,Group Stage,Seeding,Nova Esports vs Bilibili Gaming,Bilibili Gaming,ban,Sunset
+VCT 2026: China Stage 2,Group Stage,Seeding,Nova Esports vs Bilibili Gaming,Nova Esports,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Trace Esports vs A Team,A Team,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Trace Esports vs A Team,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Trace Esports vs A Team,A Team,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Trace Esports vs A Team,Trace Esports,pick,Lotus
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Trace Esports vs A Team,A Team,ban,Ascent
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Trace Esports vs A Team,Trace Esports,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Titan Esports Club vs KeepBest Gaming,KeepBest Gaming,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Titan Esports Club vs KeepBest Gaming,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Titan Esports Club vs KeepBest Gaming,KeepBest Gaming,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Titan Esports Club vs KeepBest Gaming,Titan Esports Club,pick,Summit
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Titan Esports Club vs KeepBest Gaming,KeepBest Gaming,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Upper Round 1,Titan Esports Club vs KeepBest Gaming,Titan Esports Club,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,JD Gaming,ban,Ascent
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,FunPlus Phoenix,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,JD Gaming,pick,Summit
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,FunPlus Phoenix,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,JD Gaming,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,FunPlus Phoenix vs JD Gaming,FunPlus Phoenix,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,Wolves Esports,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Sunset
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,Wolves Esports,pick,Lotus
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,pick,Haven
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,Wolves Esports,ban,Ascent
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,Wolves Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,All Gamers vs Trace Esports,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,All Gamers vs Trace Esports,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,All Gamers vs Trace Esports,Trace Esports,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,All Gamers vs Trace Esports,All Gamers,pick,Split
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,All Gamers vs Trace Esports,Trace Esports,ban,Ascent
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,All Gamers vs Trace Esports,All Gamers,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,EDward Gaming,ban,Summit
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,EDward Gaming,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,Titan Esports Club,pick,Split
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,EDward Gaming,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Upper Quarterfinals,EDward Gaming vs Titan Esports Club,Titan Esports Club,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,A Team vs Wolves Esports,Wolves Esports,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,A Team vs Wolves Esports,A Team,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,A Team vs Wolves Esports,Wolves Esports,pick,Haven
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,A Team vs Wolves Esports,A Team,pick,Ascent
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,A Team vs Wolves Esports,Wolves Esports,ban,Sunset
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,A Team vs Wolves Esports,A Team,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,KeepBest Gaming,ban,Ascent
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,FunPlus Phoenix,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,KeepBest Gaming,pick,Breeze
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,FunPlus Phoenix,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,KeepBest Gaming,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Lower Round 1,KeepBest Gaming vs FunPlus Phoenix,FunPlus Phoenix,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,EDward Gaming vs Wolves Esports,Wolves Esports,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,EDward Gaming vs Wolves Esports,EDward Gaming,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,EDward Gaming vs Wolves Esports,Wolves Esports,pick,Ascent
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,EDward Gaming vs Wolves Esports,EDward Gaming,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,EDward Gaming vs Wolves Esports,Wolves Esports,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,EDward Gaming vs Wolves Esports,EDward Gaming,ban,Summit
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,Trace Esports vs FunPlus Phoenix,FunPlus Phoenix,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,Trace Esports vs FunPlus Phoenix,Trace Esports,ban,Summit
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,Trace Esports vs FunPlus Phoenix,FunPlus Phoenix,pick,Ascent
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,Trace Esports vs FunPlus Phoenix,Trace Esports,pick,Lotus
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,Trace Esports vs FunPlus Phoenix,FunPlus Phoenix,ban,Sunset
+VCT 2026: China Stage 2,Play-Ins,Lower Round 2,Trace Esports vs FunPlus Phoenix,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,All Gamers vs JD Gaming,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,All Gamers vs JD Gaming,JD Gaming,ban,Ascent
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,All Gamers vs JD Gaming,All Gamers,pick,Summit
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,All Gamers vs JD Gaming,JD Gaming,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,All Gamers vs JD Gaming,All Gamers,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,All Gamers vs JD Gaming,JD Gaming,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,Dragon Ranger Gaming,pick,Summit
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,Titan Esports Club,pick,Ascent
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Upper Semifinals,Titan Esports Club vs Dragon Ranger Gaming,Titan Esports Club,ban,Sunset
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,JD Gaming vs EDward Gaming,EDward Gaming,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,JD Gaming vs EDward Gaming,JD Gaming,ban,Ascent
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,JD Gaming vs EDward Gaming,EDward Gaming,pick,Breeze
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,JD Gaming vs EDward Gaming,JD Gaming,pick,Summit
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,JD Gaming vs EDward Gaming,EDward Gaming,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,JD Gaming vs EDward Gaming,JD Gaming,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,Dragon Ranger Gaming,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,Trace Esports,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,Dragon Ranger Gaming,pick,Ascent
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,Trace Esports,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Lower Round 3,Dragon Ranger Gaming vs Trace Esports,Dragon Ranger Gaming,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Upper Final,All Gamers vs Titan Esports Club,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Upper Final,All Gamers vs Titan Esports Club,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Play-Ins,Upper Final,All Gamers vs Titan Esports Club,Titan Esports Club,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Upper Final,All Gamers vs Titan Esports Club,All Gamers,pick,Ascent
+VCT 2026: China Stage 2,Play-Ins,Upper Final,All Gamers vs Titan Esports Club,Titan Esports Club,ban,Split
+VCT 2026: China Stage 2,Play-Ins,Upper Final,All Gamers vs Titan Esports Club,All Gamers,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Lower Final,JD Gaming vs Trace Esports,JD Gaming,ban,Ascent
+VCT 2026: China Stage 2,Play-Ins,Lower Final,JD Gaming vs Trace Esports,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Play-Ins,Lower Final,JD Gaming vs Trace Esports,JD Gaming,pick,Split
+VCT 2026: China Stage 2,Play-Ins,Lower Final,JD Gaming vs Trace Esports,Trace Esports,pick,Sunset
+VCT 2026: China Stage 2,Play-Ins,Lower Final,JD Gaming vs Trace Esports,JD Gaming,ban,Lotus
+VCT 2026: China Stage 2,Play-Ins,Lower Final,JD Gaming vs Trace Esports,Trace Esports,ban,Summit
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Nova Esports vs JD Gaming,JD Gaming,ban,Ascent
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Nova Esports vs JD Gaming,Nova Esports,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Nova Esports vs JD Gaming,JD Gaming,pick,Summit
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Nova Esports vs JD Gaming,Nova Esports,pick,Split
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Nova Esports vs JD Gaming,JD Gaming,ban,Sunset
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Nova Esports vs JD Gaming,Nova Esports,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,TYLOO vs Titan Esports Club,TYLOO,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,TYLOO vs Titan Esports Club,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,TYLOO vs Titan Esports Club,TYLOO,pick,Sunset
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,TYLOO vs Titan Esports Club,Titan Esports Club,pick,Haven
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,TYLOO vs Titan Esports Club,TYLOO,ban,Split
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,TYLOO vs Titan Esports Club,Titan Esports Club,ban,Summit
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,Bilibili Gaming,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,Bilibili Gaming,pick,Lotus
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,Trace Esports,pick,Sunset
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,Bilibili Gaming,ban,Ascent
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Bilibili Gaming vs Trace Esports,Trace Esports,ban,Summit
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,Xi Lai Gaming,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,All Gamers,pick,Split
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,Xi Lai Gaming,pick,Lotus
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,All Gamers,ban,Ascent
+VCT 2026: China Stage 2,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs All Gamers,Xi Lai Gaming,ban,Summit
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,Titan Esports Club vs Nova Esports,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,Titan Esports Club vs Nova Esports,Nova Esports,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,Titan Esports Club vs Nova Esports,Titan Esports Club,pick,Summit
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,Titan Esports Club vs Nova Esports,Nova Esports,pick,Sunset
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,Titan Esports Club vs Nova Esports,Titan Esports Club,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,Titan Esports Club vs Nova Esports,Nova Esports,ban,Split
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,All Gamers vs Trace Esports,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,All Gamers vs Trace Esports,Trace Esports,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,All Gamers vs Trace Esports,All Gamers,pick,Split
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,All Gamers vs Trace Esports,Trace Esports,pick,Lotus
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,All Gamers vs Trace Esports,All Gamers,ban,Sunset
+VCT 2026: China Stage 2,Playoffs,Lower Round 1,All Gamers vs Trace Esports,Trace Esports,ban,Summit
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,TYLOO vs JD Gaming,TYLOO,ban,Split
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,TYLOO vs JD Gaming,JD Gaming,ban,Sunset
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,TYLOO vs JD Gaming,TYLOO,pick,Breeze
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,TYLOO vs JD Gaming,JD Gaming,pick,Summit
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,TYLOO vs JD Gaming,TYLOO,ban,Lotus
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,TYLOO vs JD Gaming,JD Gaming,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,Xi Lai Gaming,ban,Summit
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,Bilibili Gaming,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,Xi Lai Gaming,pick,Lotus
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,Bilibili Gaming,pick,Split
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,Xi Lai Gaming,ban,Ascent
+VCT 2026: China Stage 2,Playoffs,Upper Semifinals,Xi Lai Gaming vs Bilibili Gaming,Bilibili Gaming,ban,Sunset
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,TYLOO vs All Gamers,All Gamers,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,TYLOO vs All Gamers,TYLOO,ban,Ascent
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,TYLOO vs All Gamers,All Gamers,pick,Split
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,TYLOO vs All Gamers,TYLOO,pick,Sunset
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,TYLOO vs All Gamers,All Gamers,ban,Lotus
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,TYLOO vs All Gamers,TYLOO,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs Nova Esports,Nova Esports,ban,Summit
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs Nova Esports,Xi Lai Gaming,ban,Ascent
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs Nova Esports,Nova Esports,pick,Split
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs Nova Esports,Xi Lai Gaming,pick,Lotus
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs Nova Esports,Nova Esports,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Lower Round 2,Xi Lai Gaming vs Nova Esports,Xi Lai Gaming,ban,Sunset
+VCT 2026: China Stage 2,Playoffs,Upper Final,JD Gaming vs Bilibili Gaming,Bilibili Gaming,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Upper Final,JD Gaming vs Bilibili Gaming,JD Gaming,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Upper Final,JD Gaming vs Bilibili Gaming,Bilibili Gaming,pick,Lotus
+VCT 2026: China Stage 2,Playoffs,Upper Final,JD Gaming vs Bilibili Gaming,JD Gaming,pick,Split
+VCT 2026: China Stage 2,Playoffs,Upper Final,JD Gaming vs Bilibili Gaming,Bilibili Gaming,ban,Ascent
+VCT 2026: China Stage 2,Playoffs,Upper Final,JD Gaming vs Bilibili Gaming,JD Gaming,ban,Sunset
+VCT 2026: China Stage 2,Playoffs,Lower Round 3,Nova Esports vs TYLOO,Nova Esports,ban,Sunset
+VCT 2026: China Stage 2,Playoffs,Lower Round 3,Nova Esports vs TYLOO,TYLOO,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Lower Round 3,Nova Esports vs TYLOO,Nova Esports,pick,Ascent
+VCT 2026: China Stage 2,Playoffs,Lower Round 3,Nova Esports vs TYLOO,TYLOO,pick,Summit
+VCT 2026: China Stage 2,Playoffs,Lower Round 3,Nova Esports vs TYLOO,Nova Esports,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Lower Round 3,Nova Esports vs TYLOO,TYLOO,ban,Split
+VCT 2026: China Stage 2,Playoffs,Lower Final,Bilibili Gaming vs TYLOO,TYLOO,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Lower Final,Bilibili Gaming vs TYLOO,Bilibili Gaming,ban,Breeze
+VCT 2026: China Stage 2,Playoffs,Lower Final,Bilibili Gaming vs TYLOO,TYLOO,pick,Sunset
+VCT 2026: China Stage 2,Playoffs,Lower Final,Bilibili Gaming vs TYLOO,Bilibili Gaming,pick,Summit
+VCT 2026: China Stage 2,Playoffs,Lower Final,Bilibili Gaming vs TYLOO,TYLOO,pick,Split
+VCT 2026: China Stage 2,Playoffs,Lower Final,Bilibili Gaming vs TYLOO,Bilibili Gaming,pick,Lotus
+VCT 2026: China Stage 2,Playoffs,Grand Final,JD Gaming vs TYLOO,JD Gaming,ban,Haven
+VCT 2026: China Stage 2,Playoffs,Grand Final,JD Gaming vs TYLOO,JD Gaming,ban,Sunset
+VCT 2026: China Stage 2,Playoffs,Grand Final,JD Gaming vs TYLOO,JD Gaming,pick,Lotus
+VCT 2026: China Stage 2,Playoffs,Grand Final,JD Gaming vs TYLOO,TYLOO,pick,Split
+VCT 2026: China Stage 2,Playoffs,Grand Final,JD Gaming vs TYLOO,JD Gaming,pick,Breeze
+VCT 2026: China Stage 2,Playoffs,Grand Final,JD Gaming vs TYLOO,TYLOO,pick,Summit
 Valorant Masters London 2026,Swiss Stage,Round 1,Xi Lai Gaming vs NRG,Mega Minors,ban,Split
 Valorant Masters London 2026,Swiss Stage,Round 1,Xi Lai Gaming vs NRG,Xi Lai Gaming,ban,Breeze
 Valorant Masters London 2026,Swiss Stage,Round 1,Xi Lai Gaming vs NRG,Mega Minors,pick,Pearl
@@ -911,12 +2591,12 @@ VCT 2026: China Stage 1,Group Stage,Week 1,Nova Esports vs EDward Gaming,EDward 
 VCT 2026: China Stage 1,Group Stage,Week 1,Nova Esports vs EDward Gaming,Nova Esports,pick,Breeze
 VCT 2026: China Stage 1,Group Stage,Week 1,Nova Esports vs EDward Gaming,EDward Gaming,ban,Lotus
 VCT 2026: China Stage 1,Group Stage,Week 1,Nova Esports vs EDward Gaming,Nova Esports,ban,Bind
-VCT 2026: China Stage 1,Group Stage,Week 1,JDG Esports vs FunPlus Phoenix,JDG Esports,ban,Breeze
-VCT 2026: China Stage 1,Group Stage,Week 1,JDG Esports vs FunPlus Phoenix,FunPlus Phoenix,ban,Haven
-VCT 2026: China Stage 1,Group Stage,Week 1,JDG Esports vs FunPlus Phoenix,JDG Esports,pick,Lotus
-VCT 2026: China Stage 1,Group Stage,Week 1,JDG Esports vs FunPlus Phoenix,FunPlus Phoenix,pick,Pearl
-VCT 2026: China Stage 1,Group Stage,Week 1,JDG Esports vs FunPlus Phoenix,JDG Esports,ban,Fracture
-VCT 2026: China Stage 1,Group Stage,Week 1,JDG Esports vs FunPlus Phoenix,FunPlus Phoenix,ban,Bind
+VCT 2026: China Stage 1,Group Stage,Week 1,JD Gaming vs FunPlus Phoenix,JD Gaming,ban,Breeze
+VCT 2026: China Stage 1,Group Stage,Week 1,JD Gaming vs FunPlus Phoenix,FunPlus Phoenix,ban,Haven
+VCT 2026: China Stage 1,Group Stage,Week 1,JD Gaming vs FunPlus Phoenix,JD Gaming,pick,Lotus
+VCT 2026: China Stage 1,Group Stage,Week 1,JD Gaming vs FunPlus Phoenix,FunPlus Phoenix,pick,Pearl
+VCT 2026: China Stage 1,Group Stage,Week 1,JD Gaming vs FunPlus Phoenix,JD Gaming,ban,Fracture
+VCT 2026: China Stage 1,Group Stage,Week 1,JD Gaming vs FunPlus Phoenix,FunPlus Phoenix,ban,Bind
 VCT 2026: China Stage 1,Group Stage,Week 1,Dragon Ranger Gaming vs Xi Lai Gaming,Dragon Ranger Gaming,ban,Fracture
 VCT 2026: China Stage 1,Group Stage,Week 1,Dragon Ranger Gaming vs Xi Lai Gaming,Xi Lai Gaming,ban,Pearl
 VCT 2026: China Stage 1,Group Stage,Week 1,Dragon Ranger Gaming vs Xi Lai Gaming,Dragon Ranger Gaming,pick,Lotus
@@ -965,12 +2645,12 @@ VCT 2026: China Stage 1,Group Stage,Week 1,Trace Esports vs Xi Lai Gaming,Trace 
 VCT 2026: China Stage 1,Group Stage,Week 1,Trace Esports vs Xi Lai Gaming,Xi Lai Gaming,pick,Lotus
 VCT 2026: China Stage 1,Group Stage,Week 1,Trace Esports vs Xi Lai Gaming,Trace Esports,ban,Fracture
 VCT 2026: China Stage 1,Group Stage,Week 1,Trace Esports vs Xi Lai Gaming,Xi Lai Gaming,ban,Haven
-VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JDG Esports,JDG Esports,ban,Pearl
-VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JDG Esports,Bilibili Gaming,ban,Split
-VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JDG Esports,JDG Esports,pick,Haven
-VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JDG Esports,Bilibili Gaming,pick,Fracture
-VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JDG Esports,JDG Esports,ban,Breeze
-VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JDG Esports,Bilibili Gaming,ban,Bind
+VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JD Gaming,JD Gaming,ban,Pearl
+VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JD Gaming,Bilibili Gaming,ban,Split
+VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JD Gaming,JD Gaming,pick,Haven
+VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JD Gaming,Bilibili Gaming,pick,Fracture
+VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JD Gaming,JD Gaming,ban,Breeze
+VCT 2026: China Stage 1,Group Stage,Week 1,Bilibili Gaming vs JD Gaming,Bilibili Gaming,ban,Bind
 VCT 2026: China Stage 1,Group Stage,Week 2,FunPlus Phoenix vs TYLOO,TYLOO,ban,Lotus
 VCT 2026: China Stage 1,Group Stage,Week 2,FunPlus Phoenix vs TYLOO,FunPlus Phoenix,ban,Breeze
 VCT 2026: China Stage 1,Group Stage,Week 2,FunPlus Phoenix vs TYLOO,TYLOO,pick,Bind
@@ -995,12 +2675,12 @@ VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Trace Esports,Trace 
 VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Trace Esports,EDward Gaming,pick,Haven
 VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Trace Esports,Trace Esports,ban,Breeze
 VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Trace Esports,EDward Gaming,ban,Split
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs All Gamers,JDG Esports,ban,Breeze
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs All Gamers,All Gamers,ban,Fracture
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs All Gamers,JDG Esports,pick,Lotus
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs All Gamers,All Gamers,pick,Haven
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs All Gamers,JDG Esports,ban,Pearl
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs All Gamers,All Gamers,ban,Split
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs All Gamers,JD Gaming,ban,Breeze
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs All Gamers,All Gamers,ban,Fracture
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs All Gamers,JD Gaming,pick,Lotus
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs All Gamers,All Gamers,pick,Haven
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs All Gamers,JD Gaming,ban,Pearl
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs All Gamers,All Gamers,ban,Split
 VCT 2026: China Stage 1,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Dragon Ranger Gaming,ban,Fracture
 VCT 2026: China Stage 1,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Wolves Esports,ban,Split
 VCT 2026: China Stage 1,Group Stage,Week 2,Dragon Ranger Gaming vs Wolves Esports,Dragon Ranger Gaming,pick,Breeze
@@ -1031,24 +2711,24 @@ VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Dragon Ranger Gaming
 VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Dragon Ranger Gaming,EDward Gaming,pick,Lotus
 VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Bind
 VCT 2026: China Stage 1,Group Stage,Week 2,EDward Gaming vs Dragon Ranger Gaming,EDward Gaming,ban,Haven
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs Titan Esports Club,Titan Esports Club,ban,Lotus
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs Titan Esports Club,JDG Esports,ban,Breeze
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs Titan Esports Club,Titan Esports Club,pick,Fracture
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs Titan Esports Club,JDG Esports,pick,Haven
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs Titan Esports Club,Titan Esports Club,ban,Bind
-VCT 2026: China Stage 1,Group Stage,Week 2,JDG Esports vs Titan Esports Club,JDG Esports,ban,Pearl
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs Titan Esports Club,Titan Esports Club,ban,Lotus
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs Titan Esports Club,JD Gaming,ban,Breeze
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs Titan Esports Club,Titan Esports Club,pick,Fracture
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs Titan Esports Club,JD Gaming,pick,Haven
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs Titan Esports Club,Titan Esports Club,ban,Bind
+VCT 2026: China Stage 1,Group Stage,Week 2,JD Gaming vs Titan Esports Club,JD Gaming,ban,Pearl
 VCT 2026: China Stage 1,Group Stage,Week 2,Xi Lai Gaming vs Wolves Esports,Wolves Esports,ban,Breeze
 VCT 2026: China Stage 1,Group Stage,Week 2,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,ban,Pearl
 VCT 2026: China Stage 1,Group Stage,Week 2,Xi Lai Gaming vs Wolves Esports,Wolves Esports,pick,Fracture
 VCT 2026: China Stage 1,Group Stage,Week 2,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,pick,Bind
 VCT 2026: China Stage 1,Group Stage,Week 2,Xi Lai Gaming vs Wolves Esports,Wolves Esports,ban,Haven
 VCT 2026: China Stage 1,Group Stage,Week 2,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,ban,Split
-VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JDG Esports,TYLOO,ban,Lotus
-VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JDG Esports,JDG Esports,ban,Breeze
-VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JDG Esports,TYLOO,pick,Bind
-VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JDG Esports,JDG Esports,pick,Haven
-VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JDG Esports,TYLOO,ban,Fracture
-VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JDG Esports,JDG Esports,ban,Pearl
+VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JD Gaming,TYLOO,ban,Lotus
+VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JD Gaming,JD Gaming,ban,Breeze
+VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JD Gaming,TYLOO,pick,Bind
+VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JD Gaming,JD Gaming,pick,Haven
+VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JD Gaming,TYLOO,ban,Fracture
+VCT 2026: China Stage 1,Group Stage,Week 3,TYLOO vs JD Gaming,JD Gaming,ban,Pearl
 VCT 2026: China Stage 1,Group Stage,Week 3,Trace Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Fracture
 VCT 2026: China Stage 1,Group Stage,Week 3,Trace Esports vs Dragon Ranger Gaming,Trace Esports,ban,Pearl
 VCT 2026: China Stage 1,Group Stage,Week 3,Trace Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,pick,Lotus
@@ -1085,12 +2765,12 @@ VCT 2026: China Stage 1,Group Stage,Seeding,TYLOO vs Dragon Ranger Gaming,Dragon
 VCT 2026: China Stage 1,Group Stage,Seeding,TYLOO vs Dragon Ranger Gaming,TYLOO,pick,Breeze
 VCT 2026: China Stage 1,Group Stage,Seeding,TYLOO vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Pearl
 VCT 2026: China Stage 1,Group Stage,Seeding,TYLOO vs Dragon Ranger Gaming,TYLOO,ban,Fracture
-VCT 2026: China Stage 1,Group Stage,Seeding,JDG Esports vs EDward Gaming,EDward Gaming,ban,Pearl
-VCT 2026: China Stage 1,Group Stage,Seeding,JDG Esports vs EDward Gaming,JDG Esports,ban,Breeze
-VCT 2026: China Stage 1,Group Stage,Seeding,JDG Esports vs EDward Gaming,EDward Gaming,pick,Fracture
-VCT 2026: China Stage 1,Group Stage,Seeding,JDG Esports vs EDward Gaming,JDG Esports,pick,Haven
-VCT 2026: China Stage 1,Group Stage,Seeding,JDG Esports vs EDward Gaming,EDward Gaming,ban,Split
-VCT 2026: China Stage 1,Group Stage,Seeding,JDG Esports vs EDward Gaming,JDG Esports,ban,Lotus
+VCT 2026: China Stage 1,Group Stage,Seeding,JD Gaming vs EDward Gaming,EDward Gaming,ban,Pearl
+VCT 2026: China Stage 1,Group Stage,Seeding,JD Gaming vs EDward Gaming,JD Gaming,ban,Breeze
+VCT 2026: China Stage 1,Group Stage,Seeding,JD Gaming vs EDward Gaming,EDward Gaming,pick,Fracture
+VCT 2026: China Stage 1,Group Stage,Seeding,JD Gaming vs EDward Gaming,JD Gaming,pick,Haven
+VCT 2026: China Stage 1,Group Stage,Seeding,JD Gaming vs EDward Gaming,EDward Gaming,ban,Split
+VCT 2026: China Stage 1,Group Stage,Seeding,JD Gaming vs EDward Gaming,JD Gaming,ban,Lotus
 VCT 2026: China Stage 1,Group Stage,Seeding,Titan Esports Club vs Trace Esports,Titan Esports Club,ban,Haven
 VCT 2026: China Stage 1,Group Stage,Seeding,Titan Esports Club vs Trace Esports,Trace Esports,ban,Pearl
 VCT 2026: China Stage 1,Group Stage,Seeding,Titan Esports Club vs Trace Esports,Titan Esports Club,pick,Fracture
@@ -1109,12 +2789,12 @@ VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs Titan Espo
 VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs Titan Esports Club,Xi Lai Gaming,pick,Lotus
 VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs Titan Esports Club,Titan Esports Club,ban,Ascent
 VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,Xi Lai Gaming vs Titan Esports Club,Xi Lai Gaming,ban,Pearl
-VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JDG Esports vs TYLOO,JDG Esports,ban,Breeze
-VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JDG Esports vs TYLOO,TYLOO,ban,Lotus
-VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JDG Esports vs TYLOO,JDG Esports,pick,Haven
-VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JDG Esports vs TYLOO,TYLOO,pick,Fracture
-VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JDG Esports vs TYLOO,JDG Esports,ban,Split
-VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JDG Esports vs TYLOO,TYLOO,ban,Ascent
+VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JD Gaming vs TYLOO,JD Gaming,ban,Breeze
+VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JD Gaming vs TYLOO,TYLOO,ban,Lotus
+VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JD Gaming vs TYLOO,JD Gaming,pick,Haven
+VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JD Gaming vs TYLOO,TYLOO,pick,Fracture
+VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JD Gaming vs TYLOO,JD Gaming,ban,Split
+VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,JD Gaming vs TYLOO,TYLOO,ban,Ascent
 VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,All Gamers vs Trace Esports,Trace Esports,ban,Haven
 VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,All Gamers vs Trace Esports,All Gamers,ban,Breeze
 VCT 2026: China Stage 1,Playoffs,Upper Quarterfinals,All Gamers vs Trace Esports,Trace Esports,pick,Split
@@ -1139,24 +2819,24 @@ VCT 2026: China Stage 1,Playoffs,Lower Round 1,Trace Esports vs Dragon Ranger Ga
 VCT 2026: China Stage 1,Playoffs,Lower Round 1,Trace Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,pick,Lotus
 VCT 2026: China Stage 1,Playoffs,Lower Round 1,Trace Esports vs Dragon Ranger Gaming,Trace Esports,ban,Pearl
 VCT 2026: China Stage 1,Playoffs,Lower Round 1,Trace Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Split
-VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JDG Esports,Xi Lai Gaming,ban,Fracture
-VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JDG Esports,JDG Esports,ban,Breeze
-VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JDG Esports,Xi Lai Gaming,pick,Lotus
-VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JDG Esports,JDG Esports,pick,Pearl
-VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JDG Esports,Xi Lai Gaming,ban,Bind
-VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JDG Esports,JDG Esports,ban,Split
+VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JD Gaming,Xi Lai Gaming,ban,Fracture
+VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JD Gaming,JD Gaming,ban,Breeze
+VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JD Gaming,Xi Lai Gaming,pick,Lotus
+VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JD Gaming,JD Gaming,pick,Pearl
+VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JD Gaming,Xi Lai Gaming,ban,Bind
+VCT 2026: China Stage 1,Playoffs,Upper Semifinals,Xi Lai Gaming vs JD Gaming,JD Gaming,ban,Split
 VCT 2026: China Stage 1,Playoffs,Upper Semifinals,All Gamers vs EDward Gaming,EDward Gaming,ban,Pearl
 VCT 2026: China Stage 1,Playoffs,Upper Semifinals,All Gamers vs EDward Gaming,All Gamers,ban,Breeze
 VCT 2026: China Stage 1,Playoffs,Upper Semifinals,All Gamers vs EDward Gaming,EDward Gaming,pick,Fracture
 VCT 2026: China Stage 1,Playoffs,Upper Semifinals,All Gamers vs EDward Gaming,All Gamers,pick,Lotus
 VCT 2026: China Stage 1,Playoffs,Upper Semifinals,All Gamers vs EDward Gaming,EDward Gaming,ban,Ascent
 VCT 2026: China Stage 1,Playoffs,Upper Semifinals,All Gamers vs EDward Gaming,All Gamers,ban,Haven
-VCT 2026: China Stage 1,Playoffs,Lower Round 2,JDG Esports vs Dragon Ranger Gaming,JDG Esports,ban,Breeze
-VCT 2026: China Stage 1,Playoffs,Lower Round 2,JDG Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Fracture
-VCT 2026: China Stage 1,Playoffs,Lower Round 2,JDG Esports vs Dragon Ranger Gaming,JDG Esports,pick,Haven
-VCT 2026: China Stage 1,Playoffs,Lower Round 2,JDG Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,pick,Lotus
-VCT 2026: China Stage 1,Playoffs,Lower Round 2,JDG Esports vs Dragon Ranger Gaming,JDG Esports,ban,Split
-VCT 2026: China Stage 1,Playoffs,Lower Round 2,JDG Esports vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Pearl
+VCT 2026: China Stage 1,Playoffs,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,JD Gaming,ban,Breeze
+VCT 2026: China Stage 1,Playoffs,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Fracture
+VCT 2026: China Stage 1,Playoffs,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,JD Gaming,pick,Haven
+VCT 2026: China Stage 1,Playoffs,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,pick,Lotus
+VCT 2026: China Stage 1,Playoffs,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,JD Gaming,ban,Split
+VCT 2026: China Stage 1,Playoffs,Lower Round 2,JD Gaming vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Pearl
 VCT 2026: China Stage 1,Playoffs,Lower Round 2,All Gamers vs TYLOO,TYLOO,ban,Lotus
 VCT 2026: China Stage 1,Playoffs,Lower Round 2,All Gamers vs TYLOO,All Gamers,ban,Breeze
 VCT 2026: China Stage 1,Playoffs,Lower Round 2,All Gamers vs TYLOO,TYLOO,pick,Fracture
@@ -1889,12 +3569,12 @@ VCT 2026: China Kickoff,Main Event,Upper Round 1,All Gamers vs Nova Esports,All 
 VCT 2026: China Kickoff,Main Event,Upper Round 1,All Gamers vs Nova Esports,Nova Esports,pick,Pearl
 VCT 2026: China Kickoff,Main Event,Upper Round 1,All Gamers vs Nova Esports,All Gamers,ban,Haven
 VCT 2026: China Kickoff,Main Event,Upper Round 1,All Gamers vs Nova Esports,Nova Esports,ban,Abyss
-VCT 2026: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Titan Esports Club,Titan Esports Club,ban,Pearl
-VCT 2026: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Titan Esports Club,JDG Esports,ban,Split
-VCT 2026: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Titan Esports Club,Titan Esports Club,pick,Corrode
-VCT 2026: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Titan Esports Club,JDG Esports,pick,Haven
-VCT 2026: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Titan Esports Club,Titan Esports Club,ban,Breeze
-VCT 2026: China Kickoff,Main Event,Upper Round 1,JDG Esports vs Titan Esports Club,JDG Esports,ban,Bind
+VCT 2026: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Titan Esports Club,Titan Esports Club,ban,Pearl
+VCT 2026: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Titan Esports Club,JD Gaming,ban,Split
+VCT 2026: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Titan Esports Club,Titan Esports Club,pick,Corrode
+VCT 2026: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Titan Esports Club,JD Gaming,pick,Haven
+VCT 2026: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Titan Esports Club,Titan Esports Club,ban,Breeze
+VCT 2026: China Kickoff,Main Event,Upper Round 1,JD Gaming vs Titan Esports Club,JD Gaming,ban,Bind
 VCT 2026: China Kickoff,Main Event,Upper Round 2,Xi Lai Gaming vs Wolves Esports,Wolves Esports,ban,Corrode
 VCT 2026: China Kickoff,Main Event,Upper Round 2,Xi Lai Gaming vs Wolves Esports,Xi Lai Gaming,ban,Split
 VCT 2026: China Kickoff,Main Event,Upper Round 2,Xi Lai Gaming vs Wolves Esports,Wolves Esports,pick,Breeze
@@ -1913,12 +3593,12 @@ VCT 2026: China Kickoff,Main Event,Upper Round 2,Bilibili Gaming vs All Gamers,A
 VCT 2026: China Kickoff,Main Event,Upper Round 2,Bilibili Gaming vs All Gamers,Bilibili Gaming,pick,Abyss
 VCT 2026: China Kickoff,Main Event,Upper Round 2,Bilibili Gaming vs All Gamers,All Gamers,ban,Haven
 VCT 2026: China Kickoff,Main Event,Upper Round 2,Bilibili Gaming vs All Gamers,Bilibili Gaming,ban,Pearl
-VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,Dragon Ranger Gaming,ban,Haven
-VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,JDG Esports,ban,Pearl
-VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,Dragon Ranger Gaming,pick,Abyss
-VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,JDG Esports,pick,Breeze
-VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,Dragon Ranger Gaming,ban,Split
-VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JDG Esports,JDG Esports,ban,Bind
+VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,Dragon Ranger Gaming,ban,Haven
+VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,JD Gaming,ban,Pearl
+VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,Dragon Ranger Gaming,pick,Abyss
+VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,JD Gaming,pick,Breeze
+VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,Dragon Ranger Gaming,ban,Split
+VCT 2026: China Kickoff,Main Event,Upper Round 2,Dragon Ranger Gaming vs JD Gaming,JD Gaming,ban,Bind
 VCT 2026: China Kickoff,Main Event,Middle Round 1,Nova Esports vs TYLOO,TYLOO,ban,Pearl
 VCT 2026: China Kickoff,Main Event,Middle Round 1,Nova Esports vs TYLOO,Nova Esports,ban,Bind
 VCT 2026: China Kickoff,Main Event,Middle Round 1,Nova Esports vs TYLOO,TYLOO,pick,Split
@@ -1931,12 +3611,12 @@ VCT 2026: China Kickoff,Main Event,Middle Round 1,Titan Esports Club vs Wolves E
 VCT 2026: China Kickoff,Main Event,Middle Round 1,Titan Esports Club vs Wolves Esports,Wolves Esports,pick,Bind
 VCT 2026: China Kickoff,Main Event,Middle Round 1,Titan Esports Club vs Wolves Esports,Titan Esports Club,ban,Abyss
 VCT 2026: China Kickoff,Main Event,Middle Round 1,Titan Esports Club vs Wolves Esports,Wolves Esports,ban,Split
-VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JDG Esports,Trace Esports,ban,Breeze
-VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JDG Esports,JDG Esports,ban,Abyss
-VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JDG Esports,Trace Esports,pick,Split
-VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JDG Esports,JDG Esports,pick,Pearl
-VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JDG Esports,Trace Esports,ban,Bind
-VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JDG Esports,JDG Esports,ban,Haven
+VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JD Gaming,Trace Esports,ban,Breeze
+VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JD Gaming,JD Gaming,ban,Abyss
+VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JD Gaming,Trace Esports,pick,Split
+VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JD Gaming,JD Gaming,pick,Pearl
+VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JD Gaming,Trace Esports,ban,Bind
+VCT 2026: China Kickoff,Main Event,Middle Round 1,Trace Esports vs JD Gaming,JD Gaming,ban,Haven
 VCT 2026: China Kickoff,Main Event,Middle Round 1,FunPlus Phoenix vs Bilibili Gaming,Bilibili Gaming,ban,Corrode
 VCT 2026: China Kickoff,Main Event,Middle Round 1,FunPlus Phoenix vs Bilibili Gaming,FunPlus Phoenix,ban,Split
 VCT 2026: China Kickoff,Main Event,Middle Round 1,FunPlus Phoenix vs Bilibili Gaming,Bilibili Gaming,pick,Pearl
@@ -1967,12 +3647,12 @@ VCT 2026: China Kickoff,Main Event,Upper Round 3,All Gamers vs Dragon Ranger Gam
 VCT 2026: China Kickoff,Main Event,Upper Round 3,All Gamers vs Dragon Ranger Gaming,All Gamers,pick,Bind
 VCT 2026: China Kickoff,Main Event,Upper Round 3,All Gamers vs Dragon Ranger Gaming,Dragon Ranger Gaming,ban,Split
 VCT 2026: China Kickoff,Main Event,Upper Round 3,All Gamers vs Dragon Ranger Gaming,All Gamers,ban,Pearl
-VCT 2026: China Kickoff,Main Event,Lower Round 1,JDG Esports vs FunPlus Phoenix,JDG Esports,ban,Breeze
-VCT 2026: China Kickoff,Main Event,Lower Round 1,JDG Esports vs FunPlus Phoenix,FunPlus Phoenix,ban,Split
-VCT 2026: China Kickoff,Main Event,Lower Round 1,JDG Esports vs FunPlus Phoenix,JDG Esports,pick,Pearl
-VCT 2026: China Kickoff,Main Event,Lower Round 1,JDG Esports vs FunPlus Phoenix,FunPlus Phoenix,pick,Bind
-VCT 2026: China Kickoff,Main Event,Lower Round 1,JDG Esports vs FunPlus Phoenix,JDG Esports,ban,Corrode
-VCT 2026: China Kickoff,Main Event,Lower Round 1,JDG Esports vs FunPlus Phoenix,FunPlus Phoenix,ban,Abyss
+VCT 2026: China Kickoff,Main Event,Lower Round 1,JD Gaming vs FunPlus Phoenix,JD Gaming,ban,Breeze
+VCT 2026: China Kickoff,Main Event,Lower Round 1,JD Gaming vs FunPlus Phoenix,FunPlus Phoenix,ban,Split
+VCT 2026: China Kickoff,Main Event,Lower Round 1,JD Gaming vs FunPlus Phoenix,JD Gaming,pick,Pearl
+VCT 2026: China Kickoff,Main Event,Lower Round 1,JD Gaming vs FunPlus Phoenix,FunPlus Phoenix,pick,Bind
+VCT 2026: China Kickoff,Main Event,Lower Round 1,JD Gaming vs FunPlus Phoenix,JD Gaming,ban,Corrode
+VCT 2026: China Kickoff,Main Event,Lower Round 1,JD Gaming vs FunPlus Phoenix,FunPlus Phoenix,ban,Abyss
 VCT 2026: China Kickoff,Main Event,Upper Round 3,Xi Lai Gaming vs EDward Gaming,EDward Gaming,ban,Breeze
 VCT 2026: China Kickoff,Main Event,Upper Round 3,Xi Lai Gaming vs EDward Gaming,Xi Lai Gaming,ban,Corrode
 VCT 2026: China Kickoff,Main Event,Upper Round 3,Xi Lai Gaming vs EDward Gaming,EDward Gaming,pick,Split
@@ -1991,12 +3671,12 @@ VCT 2026: China Kickoff,Main Event,Middle Round 3,Dragon Ranger Gaming vs TYLOO,
 VCT 2026: China Kickoff,Main Event,Middle Round 3,Dragon Ranger Gaming vs TYLOO,TYLOO,pick,Split
 VCT 2026: China Kickoff,Main Event,Middle Round 3,Dragon Ranger Gaming vs TYLOO,Dragon Ranger Gaming,ban,Bind
 VCT 2026: China Kickoff,Main Event,Middle Round 3,Dragon Ranger Gaming vs TYLOO,TYLOO,ban,Breeze
-VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JDG Esports,JDG Esports,ban,Breeze
-VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JDG Esports,Titan Esports Club,ban,Pearl
-VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JDG Esports,JDG Esports,pick,Bind
-VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JDG Esports,Titan Esports Club,pick,Haven
-VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JDG Esports,JDG Esports,ban,Corrode
-VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JDG Esports,Titan Esports Club,ban,Abyss
+VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JD Gaming,JD Gaming,ban,Breeze
+VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JD Gaming,Titan Esports Club,ban,Pearl
+VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JD Gaming,JD Gaming,pick,Bind
+VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JD Gaming,Titan Esports Club,pick,Haven
+VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JD Gaming,JD Gaming,ban,Corrode
+VCT 2026: China Kickoff,Main Event,Lower Round 2,Titan Esports Club vs JD Gaming,Titan Esports Club,ban,Abyss
 VCT 2026: China Kickoff,Main Event,Middle Round 3,EDward Gaming vs Bilibili Gaming,Bilibili Gaming,ban,Corrode
 VCT 2026: China Kickoff,Main Event,Middle Round 3,EDward Gaming vs Bilibili Gaming,EDward Gaming,ban,Pearl
 VCT 2026: China Kickoff,Main Event,Middle Round 3,EDward Gaming vs Bilibili Gaming,Bilibili Gaming,pick,Abyss
@@ -2009,12 +3689,12 @@ VCT 2026: China Kickoff,Main Event,Lower Round 3,TYLOO vs Trace Esports,TYLOO,pi
 VCT 2026: China Kickoff,Main Event,Lower Round 3,TYLOO vs Trace Esports,Trace Esports,pick,Abyss
 VCT 2026: China Kickoff,Main Event,Lower Round 3,TYLOO vs Trace Esports,TYLOO,ban,Corrode
 VCT 2026: China Kickoff,Main Event,Lower Round 3,TYLOO vs Trace Esports,Trace Esports,ban,Bind
-VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JDG Esports,JDG Esports,ban,Breeze
-VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JDG Esports,EDward Gaming,ban,Pearl
-VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JDG Esports,JDG Esports,pick,Abyss
-VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JDG Esports,EDward Gaming,pick,Haven
-VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JDG Esports,JDG Esports,ban,Bind
-VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JDG Esports,EDward Gaming,ban,Split
+VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JD Gaming,JD Gaming,ban,Breeze
+VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JD Gaming,EDward Gaming,ban,Pearl
+VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JD Gaming,JD Gaming,pick,Abyss
+VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JD Gaming,EDward Gaming,pick,Haven
+VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JD Gaming,JD Gaming,ban,Bind
+VCT 2026: China Kickoff,Main Event,Lower Round 3,EDward Gaming vs JD Gaming,EDward Gaming,ban,Split
 VCT 2026: China Kickoff,Main Event,Middle Round 4,Dragon Ranger Gaming vs Bilibili Gaming,Dragon Ranger Gaming,ban,Haven
 VCT 2026: China Kickoff,Main Event,Middle Round 4,Dragon Ranger Gaming vs Bilibili Gaming,Bilibili Gaming,ban,Corrode
 VCT 2026: China Kickoff,Main Event,Middle Round 4,Dragon Ranger Gaming vs Bilibili Gaming,Dragon Ranger Gaming,pick,Split
