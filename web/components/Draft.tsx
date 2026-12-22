@@ -118,7 +118,7 @@ export function Draft() {
   const cur = recs[focus] ?? recs[0];
   const curAgent = cur ? agents[cur.id] : null;
   const pickedNames = picks.map((i) => displayName(agents[i].nama));
-  const lead = picks.length >= 5 ? `Your lineup on ${mapInfo.nama} is complete.`
+  const lead = picks.length >= 5 ? `Your lineup on ${mapInfo.nama} is complete:`
     : picks.length ? `Your lineup on ${mapInfo.nama} has ${listNames(pickedNames)}. Pro teams picked next:`
     : `No agents yet. Pro teams on ${mapInfo.nama} picked first:`;
   const last = cur?.examples[0];
@@ -154,28 +154,45 @@ export function Draft() {
             transition={{ duration: 0.5, ease: EASE }}>{mapInfo.nama}</motion.p>
         </AnimatePresence>
         <AnimatePresence initial={false}>
-          {curAgent && (
+          {curAgent && picks.length < 5 && (
             <motion.img key={curAgent.nama} className="hero-portrait" src={portrait(curAgent.nama)} alt=""
               initial={reduced ? false : { opacity: 0, x: 40 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -30 }}
               transition={{ duration: 0.45, ease: EASE }} />
           )}
         </AnimatePresence>
 
-        <div className="hero-body">
+        <div className={`hero-body${picks.length >= 5 ? " is-full" : ""}`}>
           <p className="hero-lead">{lead}</p>
           {!mapInfo.aktif && <p className="pool-note">{mapInfo.nama} is out of the pro map pool, so these picks rely on older games.</p>}
           {!ready ? <p className="muted">Loading {mapInfo.nama}</p> : picks.length >= 5 ? (
-            <p className="hero-done">Remove an agent to see other picks, or copy the link to share this lineup.</p>
+            <>
+              <ol className="team" aria-label={`Your lineup on ${mapInfo.nama}`}>
+                {picks.map((id, i) => {
+                  const a = agents[id];
+                  return (
+                    <motion.li key={id} className="team-card" style={{ "--role": ROLE_COLOR[a.peran] } as CSSProperties}
+                      initial={reduced ? false : { opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.5, ease: EASE, delay: reduced ? 0 : i * 0.08 }}>
+                      <img src={portrait(a.nama)} alt="" />
+                      <span className="team-name">{displayName(a.nama)}</span>
+                      <span className="team-role">{a.peran}</span>
+                    </motion.li>
+                  );
+                })}
+              </ol>
+              <p className="hero-done">Click an agent in your lineup to swap it out, or copy the link to share this lineup.</p>
+            </>
           ) : (
             <>
-              <ol className="ranks" onPointerLeave={() => setFocus(0)}>
+              <ol className="ranks">
                 {recs.map((r, i) => {
                   const a = agents[r.id];
                   return (
                     <li key={r.id}>
                       <button className={`rank-row${i === focus ? " is-on" : ""}`} style={{ "--role": ROLE_COLOR[a.peran] } as CSSProperties}
-                        onPointerEnter={() => { if (i !== focus) sfx.hover(); setFocus(i); }} onFocus={() => setFocus(i)} onPointerDown={ripple} onClick={() => pick(r.id)}
-                        aria-label={`Lock in ${displayName(a.nama)}, ranked ${i + 1}, ${Math.round(r.p * 100)} percent`}>
+                        onPointerEnter={sfx.hover} onPointerDown={ripple} onClick={() => { if (i !== focus) sfx.click(); setFocus(i); }}
+                        aria-pressed={i === focus}
+                        aria-label={`Show ${displayName(a.nama)}, ranked ${i + 1}, ${Math.round(r.p * 100)} percent`}>
                         <span className="rank-n">{i + 1}</span>
                         <span className="rank-name">{displayName(a.nama)}</span>
                         {i === focus && <span className="rank-role">{a.peran}</span>}

@@ -21,8 +21,14 @@ function audio() {
     if (!AC) return null;
     ctx = new AC();
     master = ctx.createGain();
-    master.gain.value = 0.5;
-    master.connect(ctx.destination);
+    master.gain.value = 0.6;
+    const comp = ctx.createDynamicsCompressor();
+    comp.threshold.value = -18;
+    comp.knee.value = 6;
+    comp.ratio.value = 4;
+    comp.attack.value = 0.002;
+    comp.release.value = 0.12;
+    master.connect(comp).connect(ctx.destination);
   }
   if (ctx.state === "suspended") void ctx.resume();
   return ctx;
@@ -45,54 +51,71 @@ function tone(freq: number, end: number, dur: number, type: OscillatorType, vol:
   o.stop(t + dur + 0.02);
 }
 
-function noise(dur: number, vol: number, from: number, to: number) {
+function noise(dur: number, vol: number, from: number, to: number, type: BiquadFilterType = "bandpass", delay = 0) {
   const a = audio();
   if (!a || !master) return;
-  const t = a.currentTime;
+  const t = a.currentTime + delay;
   const buf = a.createBuffer(1, Math.ceil(a.sampleRate * dur), a.sampleRate);
   const d = buf.getChannelData(0);
   for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
   const src = a.createBufferSource();
   src.buffer = buf;
   const f = a.createBiquadFilter();
-  f.type = "bandpass";
+  f.type = type;
   f.Q.value = 1.2;
   f.frequency.setValueAtTime(from, t);
   f.frequency.exponentialRampToValueAtTime(to, t + dur);
   const g = a.createGain();
-  g.gain.setValueAtTime(vol, t);
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(vol, t + 0.004);
   g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
   src.connect(f).connect(g).connect(master);
   src.start(t);
 }
 
+/** Dentuman bass: nada turun cepat, terasa seperti hentakan */
+function thump(from: number, to: number, dur: number, vol: number, delay = 0) {
+  tone(from, to, dur, "sine", vol, delay);
+  tone(from * 2, to * 2, dur * 0.4, "triangle", vol * 0.25, delay);
+}
+
+/** Bunyi logam: beberapa nada tak harmonis yang hilang cepat */
+function metal(base: number, dur: number, vol: number, delay = 0) {
+  for (const [r, v] of [[1, 1], [2.76, 0.6], [5.4, 0.35], [8.93, 0.2]]) tone(base * r, base * r * 0.98, dur / r ** 0.3, "sine", vol * v, delay);
+}
+
 export const sfx = {
-  /** Tik halus saat kursor masuk ke tile atau kartu */
+  /** Tik tajam saat kursor masuk ke tile atau kartu */
   hover() {
     const now = performance.now();
     if (now - lastHover < 45) return;
     lastHover = now;
-    tone(2400, 1800, 0.04, "triangle", 0.035);
+    noise(0.025, 0.12, 6000, 4000, "highpass");
+    tone(3200, 2600, 0.03, "square", 0.025);
   },
-  /** Klik tombol biasa */
+  /** Klik tombol: transien tegas + ketukan pendek */
   click() {
-    tone(900, 520, 0.07, "square", 0.05);
+    noise(0.04, 0.3, 3500, 1800, "bandpass");
+    thump(260, 120, 0.08, 0.35);
   },
-  /** Ganti map: desis pendek */
+  /** Ganti map: sapuan udara lalu hentakan */
   map() {
-    noise(0.28, 0.12, 600, 3200);
-    tone(220, 330, 0.25, "sine", 0.06);
+    noise(0.32, 0.22, 400, 4500, "bandpass");
+    thump(140, 50, 0.4, 0.55, 0.22);
+    metal(420, 0.35, 0.05, 0.22);
   },
-  /** Lock in: sapuan naik lalu hentakan */
+  /** Lock in: tarikan naik, hentakan berat, dan dentang logam */
   lock() {
-    noise(0.22, 0.14, 800, 5000);
-    tone(180, 720, 0.18, "sawtooth", 0.05);
-    tone(110, 55, 0.35, "sine", 0.22, 0.16);
-    tone(1320, 1320, 0.25, "triangle", 0.05, 0.17);
+    noise(0.16, 0.25, 900, 7000, "bandpass");
+    tone(160, 900, 0.14, "sawtooth", 0.07);
+    thump(150, 42, 0.5, 0.9, 0.13);
+    noise(0.09, 0.45, 2600, 900, "bandpass", 0.13);
+    metal(610, 0.6, 0.09, 0.14);
   },
-  /** Agent dikeluarkan dari lineup */
+  /** Agent dikeluarkan: ketukan turun */
   remove() {
-    tone(520, 180, 0.16, "triangle", 0.07);
+    noise(0.05, 0.25, 2200, 700, "bandpass");
+    thump(320, 90, 0.18, 0.4);
   },
 };
 
