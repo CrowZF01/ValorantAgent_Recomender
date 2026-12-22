@@ -1,259 +1,118 @@
-# Valorant AI Agent Draft Recommender
+<div align="center">
 
-> **Sistem Rekomendasi Komposisi Agent Valorant Berbasis Machine Learning (VCT 2023–2026)**
+# VLR Agent
 
-Aplikasi **Streamlit** yang merekomendasikan agent berikutnya saat tim menyusun komposisi di sebuah map. Pengguna memilih map dan agent yang sudah diambil rekan setim (0–4 agent). Sistem lalu menampilkan **3 agent teratas** untuk slot berikutnya dan dapat melengkapi lineup sampai 5 agent.
+**Draft Valorant agents like the pros.**
 
-Rekomendasi berasal dari model **Random Forest** yang dilatih pada **8.192 komposisi tim** di turnamen resmi Valorant Champions Tour (VCT) 2023–2026. Model dievaluasi secara *out-of-time*: dilatih dengan data 2023–2025, lalu diuji dengan data 2026.
+Pick a map and the agents your team already has. VLR Agent shows the agent pro teams most often picked next, based on 9,588 lineups from VCT 2023–2026.
 
----
+<!-- Ganti dengan link Vercel setelah deploy -->
+**[Open the live site](https://vlr-agent.vercel.app)** · [How it works](#how-it-works) · [Run it locally](#run-it-locally)
 
-## Daftar Isi
+![VLR Agent draft screen on Lotus, recommending Neon after Omen and Sova](docs/preview.jpg)
 
-- [Ringkasan Hasil](#ringkasan-hasil)
-- [Cara Kerja Sistem](#cara-kerja-sistem)
-- [Dataset](#dataset)
-- [Hasil Evaluasi](#hasil-evaluasi)
-- [Instalasi](#instalasi)
-- [Menjalankan Aplikasi](#menjalankan-aplikasi)
-- [Mereproduksi Pemodelan](#mereproduksi-pemodelan)
-- [Struktur Direktori](#struktur-direktori)
-- [Keterbatasan](#keterbatasan)
+</div>
 
----
+## What it does
 
-## Ringkasan Hasil
+Valorant teams draft five agents for every map. VLR Agent answers one question during that draft: **given this map and the agents we already have, what did pro teams pick next?**
 
-Evaluasi pada data uji VCT 2026 (54.932 situasi draft):
+- **Ranked next picks.** The top 3 agents with how often pro teams picked each one in the same situation.
+- **Reasons you can check.** For example "Your lineup has no Duelist yet", how many recent pro lineups share your picks, and the last pro match where it happened.
+- **Complete the lineup.** Fills the remaining slots one pick at a time.
+- **Shareable drafts.** The map and agents live in the URL, so a draft can be sent as a link.
+- **All 13 maps,** including Summit, with maps outside the current pro pool marked "Off pool".
 
-| Metode | Top-1 | Top-3 | Avg Win Rate | Peran Seimbang |
-|---|---|---|---|---|
-| Tebakan acak (teori) | 10,9% | 29,6% | – | – |
-| Baseline 1 (terpopuler umum) | 34,9% | 57,4% | – | – |
-| Baseline 2 (terpopuler per map) | 54,5% | 79,0% | 50,23% | 89,9% |
-| **Random Forest (model murni)** | **65,2%** | **85,1%** | – | – |
-| **Sistem lengkap (RF + win rate + aturan peran)** | – | **85,4%** | **50,33%** | **100,0%** |
-| Pilihan asli pemain pro | – | – | 50,31% | 99,5% |
+The percentage is how often pros made that pick. It is not a win rate.
 
----
+## How it works
 
-## Cara Kerja Sistem
+```
+Kaggle VCT data  →  pipeline/ (Python)  →  web/public/model  →  web/ (Next.js, runs in the browser)
+```
 
-Sistem bekerja dalam **dua tahap**.
+1. **Data.** Match data from every VCT 2023–2026 event, Kickoff to Champions: 55 tournaments, 9,588 five-agent lineups, 29 agents, 13 maps.
+2. **Draft situations.** Each lineup is split into the 31 ways a team can know 0–4 of its agents. The agents still missing are the correct answers.
+3. **Model.** A Random Forest over 46 features: the map, the agents already picked, how many are picked, and how many of each role. Recent games count more, since a game from 3 months ago carries half the weight of today's.
+4. **Static export.** Scores for all 27,841 possible drafts on each map are computed ahead of time and stored as compressed files of about 460 KB per map. The website reads them in the browser, so it needs no server and answers instantly.
 
-### 1. Model Machine Learning (46 fitur)
+### Accuracy
 
-Setiap situasi draft diubah menjadi vektor 46 fitur:
+Tested walk-forward on every VCT 2026 event: the model only learns from matches played before the event it is tested on (5,812 lineups in total).
 
-| Kelompok fitur | Jumlah | Keterangan |
-|---|---|---|
-| `map_*` | 12 | One-hot map yang dimainkan |
-| `ada_*` | 29 | Multi-hot agent yang sudah dipilih |
-| `jumlah_diketahui` | 1 | Banyaknya agent yang sudah dipilih (0–4) |
-| `peran_*` | 4 | Jumlah Duelist, Initiator, Controller, Sentinel yang sudah ada |
-
-Random Forest (`n_estimators=100`, `min_samples_leaf=10`) menghasilkan probabilitas untuk setiap agent.
-
-### 2. Re-ranking dan Aturan Peran (`rekomendasi.py`)
-
-Probabilitas model digabung dengan *Bayesian smoothed win rate* agent di map tersebut (K=10):
-
-$$\text{Skor} = (1 - \alpha)\cdot\text{Skala}(P_\text{model}) + \alpha\cdot\text{Skala}(\text{Win Rate}_\text{map})$$
-
-- **α = 0,20** (80% model, 20% win rate). Nilai ini dipilih pada data validasi 2025 tanpa melihat data 2026. Kriterianya: α terbesar yang menurunkan Top-3 tidak lebih dari 0,5 poin persen.
-- Win rate hanya dipakai bila agent sudah dimainkan **minimal 15 kali** di map tersebut. Di bawah itu, win rate dianggap netral (50%).
-
-Aturan peran diambil dari temuan EDA:
-
-| Aturan | Dasar dari EDA |
-|---|---|
-| Controller ≥ 1 | Ada di 100% komposisi pro |
-| Initiator ≥ 1 | Ada di 99,8% komposisi pro |
-| Duelist ≥ 1 | Hanya 1,7% komposisi pro tanpa Duelist |
-| Duelist ≤ 2 | Tidak ada komposisi pro dengan 3 Duelist atau lebih |
-| Sentinel opsional | 22,9% komposisi pro tanpa Sentinel |
-
----
-
-## Dataset
-
-Sumber data adalah statistik pertandingan VCT per tahun di folder `vct_<tahun>/`. Yang dipakai terutama:
-
-- `matches/overview.csv`, untuk menyusun komposisi 5 agent per tim per map.
-- `agents/teams_picked_agents.csv`, untuk menghitung win rate agent per map.
-
-| Tahun | Turnamen | Komposisi valid | Agent | Peran |
-|---|---|---|---|---|
-| 2023 | 10 | 1.660 | 21 | Latih |
-| 2024 | 15 | 2.208 | 24 | Latih |
-| 2025 | 15 | 2.552 | 27 | Latih |
-| 2026 | 10 | 1.772 | 29 | Uji |
-| **Total** | | **8.192** | **29** | |
-
-Data 2021–2022 tidak dipakai. Isinya sangat banyak turnamen regional dan kualifikasi (142 dan 58 turnamen), sedangkan agent yang tersedia masih sedikit (16 dan 19). Hal ini diverifikasi di `1_CekData_vct.ipynb`.
-
-**Ekspansi situasi draft.** Dari satu komposisi dibuat 31 situasi, yaitu semua kemungkinan 0–4 agent yang sudah diketahui. Agent yang tersisa menjadi jawaban yang benar.
-
-- Data latih: 6.420 komposisi → 199.020 situasi → **513.600 sampel latih** (satu baris per agent sisa).
-- Data uji: 1.772 komposisi → **54.932 situasi**. Setiap situasi dinilai benar bila rekomendasi ada di antara agent sisa.
-
----
-
-## Hasil Evaluasi
-
-### Pemilihan hyperparameter (validasi bergulir)
-
-| Fold | Latih | Validasi |
-|---|---|---|
-| 1 | 2023 | 2024 |
-| 2 | 2023–2024 | 2025 |
-
-| Model | Kandidat | Top-3 validasi | Terpilih |
+| Method | Top pick right | Right pick in top 3 | Top 3, last slot only |
 |---|---|---|---|
-| Logistic Regression | C = 0,1 / 1,0 | 0,855 / 0,857 | C = 1,0 |
-| Random Forest | leaf = 10 / 20 / 50 | 0,848 / 0,847 / 0,839 | leaf = 10 |
-| MLP | hidden = (32,) / (64,) | 0,844 / 0,842 | (32,) |
+| Most picked agent on the map | 62.2% | 78.6% | 52.7% |
+| Notebook model, never updated | 65.8% | 84.8% | 65.1% |
+| Notebook model, retrained each event | 71.1% | 89.0% | 75.3% |
+| **VLR Agent** | **74.0%** | **91.1%** | **80.1%** |
 
-Seleksi fitur juga diuji pada validasi 2025. Fitur lengkap (46) menghasilkan Top-3 0,847, sedangkan SelectKBest ANOVA k=35 menghasilkan 0,843. Karena itu semua fitur dipertahankan.
+"Last slot only" is the hardest case: four agents are known and exactly one pick is correct.
 
-### Akurasi per jumlah agent diketahui (uji 2026)
+## Built with
 
-**Top-3**
+| Part | Tools |
+|---|---|
+| Model and data | Python, pandas, scikit-learn, pytest |
+| Website | Next.js 16 (static export), React 19, TypeScript, Motion |
+| Visuals | Canvas background that reacts to the cursor, Web Audio sound effects and an original ambient track (no audio files) |
 
-| Model | 0 | 1 | 2 | 3 | 4 | Semua |
-|---|---|---|---|---|---|---|
-| Baseline 2 (per map) | 0,970 | 0,938 | 0,875 | 0,752 | 0,515 | 0,790 |
-| Logistic Regression | 0,972 | 0,941 | 0,900 | 0,826 | 0,641 | 0,843 |
-| **Random Forest** | 0,970 | 0,941 | 0,896 | **0,845** | **0,661** | **0,851** |
-| MLP | 0,968 | 0,934 | 0,886 | 0,819 | 0,635 | 0,834 |
+## Project structure
 
-**Top-1**
+```
+├── pipeline/            Data checks, features, model, evaluation and export (python -m pipeline …)
+├── tests/               13 pytest tests for the pipeline
+├── web/                 The VLR Agent website (Next.js)
+│   ├── app/             Pages: draft and "How it works"
+│   ├── components/      Draft screen, header, background, sound
+│   ├── lib/             Score decoding and pick reasons
+│   ├── scripts/         HD image downloader (npm run images)
+│   └── public/model/    Exported model files used by the site
+├── hasil/               Research results, models and evaluation tables
+├── 1_…4_*.ipynb         Research notebooks: data audit, EDA, features, modelling
+├── app.py               First version of the recommender (Streamlit)
+└── vct_2023 … vct_2026/ Raw VCT data
+```
 
-| Model | 0 | 1 | 2 | 3 | 4 | Semua |
-|---|---|---|---|---|---|---|
-| Baseline 2 (per map) | 0,748 | 0,703 | 0,620 | 0,492 | 0,301 | 0,545 |
-| Logistic Regression | 0,693 | 0,701 | 0,667 | 0,605 | 0,416 | 0,613 |
-| **Random Forest** | 0,748 | 0,739 | **0,710** | **0,630** | **0,473** | **0,652** |
-| MLP | **0,817** | **0,749** | 0,638 | 0,543 | 0,412 | 0,595 |
+## Run it locally
 
-**Macro-F1** pada situasi 4 agent diketahui: RF **0,263**, MLP 0,238, LR 0,232.
+**Website** (Node.js 20 or newer):
 
-Akurasi menurun seiring bertambahnya agent yang diketahui. Hal ini wajar karena jawaban benar menyusut dari 5 agent menjadi tinggal 1 agent spesifik.
+```bash
+cd web
+npm install
+npm run images   # once: downloads HD agent and map art
+npm run dev      # http://localhost:3000
+```
 
-Semua tabel tersimpan di `hasil/hasil_top1.csv`, `hasil/hasil_top3.csv`, dan `hasil/hasil_kualitas_rekomendasi.csv`.
-
----
-
-## Instalasi
-
-**Prasyarat:** Python 3.10 atau lebih baru (disarankan 3.11/3.12) dan `pip`.
+**Pipeline** (Python 3.10 or newer):
 
 ```bash
 pip install -r requirements.txt
+python -m pipeline periksa    # check the raw data
+python -m pytest tests        # run the tests
+python -m pipeline evaluasi   # walk-forward evaluation per 2026 event
+python -m pipeline ekspor     # write the model files for the website
 ```
 
-Isi `requirements.txt`:
+**First version (Streamlit):** `streamlit run app.py`
 
-```
-streamlit>=1.35.0
-scikit-learn>=1.4.0
-pandas>=2.0.0
-numpy>=1.24.0
-joblib>=1.3.0
-matplotlib>=3.7.0
-Pillow>=10.0.0
-```
+## Updating the data
 
-> Model `.joblib` disimpan dengan scikit-learn. Bila muncul peringatan versi saat memuat model, samakan versi scikit-learn dengan versi yang dipakai saat pelatihan, atau jalankan ulang `4_Valo_Model.ipynb`.
+1. Download the latest version of the [Kaggle dataset](https://www.kaggle.com/datasets/ryanluong1/valorant-champion-tour-2021-2023-data) and replace the `vct_<year>` folders.
+2. Add any new tournament to `pipeline/kalender.json`. Add a new map or agent to `MAP_BARU` or `AGENT_BARU` in `pipeline/data.py`.
+3. Run `periksa`, the tests, `evaluasi` and `ekspor`, then `npm run images` for new art.
+4. Commit and push. The site redeploys with the new data.
 
----
+## Research background
 
-## Menjalankan Aplikasi
+The project started as a research study, in Indonesian, in the four notebooks. It compares baselines, Logistic Regression, Random Forest and MLP with an out-of-time split (train 2023–2025, test 2026). It also tests re-ranking by map win rate and role rules taken from the EDA, for example "every pro lineup has a Controller". The pipeline and website build on the Random Forest chosen there.
 
-Dari folder proyek:
+**Limits:** recommendations follow what pros pick. They do not take the enemy team, team style or patch changes into account. New agents such as Hush appear only after they have been played in VCT.
 
-```bash
-streamlit run app.py
-```
+## Credits
 
-Aplikasi akan terbuka di `http://localhost:8501` dan berisi tiga tab:
+- **Match data:** [Valorant Champion Tour 2021–2026 Data](https://www.kaggle.com/datasets/ryanluong1/valorant-champion-tour-2021-2023-data) by Ryan Luong on Kaggle.
+- **Made by** Felix Benedictus Setiawan ([@CrowZF01](https://github.com/CrowZF01)), Informatics, Universitas Kristen Duta Wacana.
 
-1. **Draft Recommender**: pilih map dan agent rekan setim, lalu lihat 3 rekomendasi teratas beserta skor model dan win rate. Tab ini juga bisa melengkapi lineup sampai 5 agent. Bobot α dan aturan peran dapat diatur.
-2. **Map Agent Tier & WR**: peringkat win rate agent di tiap map, dengan filter jumlah match minimum.
-3. **Agent Performance**: profil agent, berisi total match, win rate global, dan rincian win rate per map.
-
-Aplikasi membutuhkan file berikut di folder `hasil/`:
-
-- `meta_model.json`
-- `model_final_2023_2026.joblib` (bila tidak ada, aplikasi memakai `model_terbaik_2023_2025.joblib`)
-- `config_rekomendasi.json`
-- `matriks_final.npz`
-- `winrate_agent_per_map.csv`
-- `peran_agent.csv`
-- `gambar_valorant_local.json`
-
-Aplikasi juga membutuhkan gambar di folder `assets/images/`.
-
----
-
-## Mereproduksi Pemodelan
-
-Jalankan notebook secara berurutan dari folder proyek. Setiap notebook membaca output notebook sebelumnya dari folder `hasil/`.
-
-| No | Notebook | Fungsi | Output utama |
-|---|---|---|---|
-| 1 | `1_CekData_vct.ipynb` | Audit struktur dan integritas data mentah 2021–2026 | – |
-| 2 | `2_EDAvct_2023-2026_Ori.ipynb` | EDA: distribusi agent dan map, pick rate, win rate, pola peran | `komposisi_valid_2023_2026.csv`, `winrate_agent_per_map.csv` |
-| 3 | `3_Preprocess_fiture.ipynb` | Split waktu, 46 fitur, ekspansi situasi draft, win rate halus data latih | `data_model.npz`, `meta_model.json`, `peran_agent.csv`, `winrate_halus_train.csv` |
-| 4 | `4_Valo_Model.ipynb` | Baseline, validasi bergulir, pelatihan LR/RF/MLP, pemilihan α, evaluasi, pelatihan ulang model final | Model `.joblib`, `matriks_final.npz`, `config_rekomendasi.json`, tabel hasil |
-
-> Folder `vct_2021/` dan `vct_2022/` hanya dibutuhkan notebook 1. Folder ini diabaikan Git karena beberapa file berukuran lebih dari 100 MB. Ekstrak dari `vct_2021.zip` dan `vct_2022.zip` bila diperlukan.
-
----
-
-## Struktur Direktori
-
-```text
-Project_Valorant_Agent/
-├── app.py                             # Aplikasi web Streamlit
-├── rekomendasi.py                     # Modul bersama: skor gabungan, aturan peran, pengisian lineup
-├── 1_CekData_vct.ipynb                # Audit integritas data mentah VCT
-├── 2_EDAvct_2023-2026_Ori.ipynb       # Exploratory Data Analysis & aturan peran
-├── 3_Preprocess_fiture.ipynb          # Feature engineering (46 fitur) & ekspansi situasi draft
-├── 4_Valo_Model.ipynb                 # Validasi, pemodelan, evaluasi, ekspor artefak
-├── requirements.txt                   # Dependensi Python
-├── README.md
-├── .gitignore
-├── assets/
-│   └── images/
-│       ├── agents/icons/              # Ikon agent (.webp)
-│       ├── agents/portraits/          # Portrait agent (.webp)
-│       └── maps/                      # Gambar map (.webp)
-├── hasil/
-│   ├── model_final_2023_2026.joblib   # RF final (latih 2023–2026), dipakai aplikasi
-│   ├── model_terbaik_2023_2025.joblib # RF evaluasi (latih 2023–2025)
-│   ├── matriks_final.npz              # Matriks win rate halus & jumlah match (2023–2026)
-│   ├── config_rekomendasi.json        # Konfigurasi model, alpha, min_match, aturan peran
-│   ├── meta_model.json                # Daftar AGENTS, MAPS, PERAN, FITUR, ROLE
-│   ├── data_model.npz                 # Data latih & uji hasil ekspansi
-│   ├── komposisi_valid_2023_2026.csv  # Komposisi 5 agent bersih hasil EDA
-│   ├── peran_agent.csv                # Pemetaan agent → peran
-│   ├── winrate_agent_per_map.csv      # Win rate agent per map (2023–2026)
-│   ├── winrate_halus_train.csv        # Win rate halus data latih (2023–2025)
-│   ├── hasil_top1.csv                 # Top-1 per jumlah agent diketahui (uji 2026)
-│   ├── hasil_top3.csv                 # Top-3 per jumlah agent diketahui (uji 2026)
-│   ├── hasil_kualitas_rekomendasi.csv # Sistem lengkap vs Baseline 2 vs pilihan pro
-│   ├── gambar_valorant.json           # Referensi URL gambar
-│   └── gambar_valorant_local.json     # Referensi path gambar lokal
-├── all_ids/                           # Tabel ID gabungan (tim, pemain, turnamen, match)
-└── vct_2021/ … vct_2026/              # Dataset mentah VCT per tahun
-```
-
----
-
-## Keterbatasan
-
-- **Win rate rekomendasi praktis sama dengan pilihan pro.** Sistem menghasilkan 50,33%, pilihan pro 50,31%, dan Baseline 2 50,23%. Sistem ini menyamai pola pemain pro, bukan meningkatkan peluang menang secara nyata. Win rate di level pro memang selalu dekat 50% karena tim yang bertanding relatif seimbang.
-- **Agent jarang dan agent baru sulit direkomendasikan.** Pada situasi 4 agent diketahui, recall Chamber, Harbor, Phoenix, Sage, dan Veto adalah 0%, dan Waylay hanya 1,7%. Miks dan Veto baru muncul pada 2026, jadi model evaluasi belum pernah melihatnya. Model final untuk aplikasi sudah dilatih ulang dengan data 2026.
-- **Pemilihan model akhir.** Pada validasi bergulir, Top-3 Logistic Regression sedikit lebih tinggi dari RF (0,857 vs 0,848). RF dipilih karena Top-1 dan Macro-F1-nya lebih baik pada data uji 2026.
-- **Tidak mempertimbangkan komposisi lawan, gaya tim, atau patch game.** Rekomendasi hanya berdasarkan map dan agent rekan setim.
+VLR Agent is not affiliated with VLR.gg. It was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
