@@ -8,7 +8,7 @@ Pick a map and the agents your team already has. VLR Agent shows the agent pro t
 
 **[Open the live site](https://vlr-agent.vercel.app)** · [How it works](#how-it-works) · [Run it locally](#run-it-locally)
 
-![VLR Agent draft screen on Lotus, recommending Neon after Omen and Sova](docs/preview.jpg)
+![VLR Agent draft screen on Lotus, recommending Neon after Omen and Sova](docs/preview.webp)
 
 </div>
 
